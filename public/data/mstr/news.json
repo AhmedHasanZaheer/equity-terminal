@@ -1,0 +1,374 @@
+{
+  "_meta": {
+    "source": "Yahoo Finance RSS + SEC EDGAR Filings",
+    "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSTR&region=US&lang=en-US",
+    "fetched_at": "2026-11-30T17:49:25Z",
+    "filing_accession": "0001193125-26-480940",
+    "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
+    "status": "LIVE",
+    "stale_reason": null,
+    "last_attempted_at": null
+  },
+  "data": [
+    {
+      "id": "sec-0001193125-26-480940",
+      "published_at": "2026-11-30T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-480940)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm",
+      "summary": "Report date: 2026-11-30"
+    },
+    {
+      "id": "rss-0-11237",
+      "published_at": "2026-11-30T17:00:00Z",
+      "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/video/bitcoin-closes-worst-month-since-170000861.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-76537",
+      "published_at": "2026-11-30T16:31:35Z",
+      "title": "Michael Saylor's Strategy buys $71.5M in bitcoin this week",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/video/michael-saylors-strategy-buys-715m-in-bitcoin-this-week-163135489.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-13-7463",
+      "published_at": "2026-11-30T16:13:12Z",
+      "title": "This Fund Exited Alarm.com Holdings (ALRM) amid Moderating Growth",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fund-exited-alarm-com-holdings-161312012.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-18958",
+      "published_at": "2026-11-30T16:07:22Z",
+      "title": "Deteriorating Growth Prospects Prompt Energy Recovery (ERII) Exit",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/energy/articles/deteriorating-growth-prospects-prompt-energy-160722102.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-82022",
+      "published_at": "2026-11-30T16:00:10Z",
+      "title": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://unchainedcrypto.com/strategy-scoops-up-more-bitcoin-taking-its-total-to-852500-btc/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-26441",
+      "published_at": "2026-11-30T15:06:40Z",
+      "title": "PPG Industries (PPG) Offsets Oil-Driven Cost Concerns With Pricing Power and Margin Discipline",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ppg-industries-ppg-offsets-oil-150640895.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-85594",
+      "published_at": "2026-11-30T15:02:28Z",
+      "title": "Permian Efficiency and Buybacks Lifed APA Corporation (APA) in Q3",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/energy/articles/permian-efficiency-buybacks-lifed-apa-150228946.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-6121",
+      "published_at": "2026-11-30T14:57:28Z",
+      "title": "Cyber Monday and the fight inside the White House over Nvidia",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/video/cyber-monday-and-the-fight-inside-the-white-house-over-nvidia-145728103.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-8804",
+      "published_at": "2026-11-30T14:48:00Z",
+      "title": "Strategy Buys $71.5 Million Of Bitcoin As Price Slips",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.cryptoprowl.com/releases/strategy-buys-715-million-of-bitcoin-as-price-slips-8132?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-14-53750",
+      "published_at": "2026-11-30T14:42:02Z",
+      "title": "Security Expert Warns AI May Break “Many, if Not All” Encryption Schemes. That’s a Big Risk for Coinbase",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/security-expert-warns-ai-may-break-many-if-not-all-encryption-schemes-thats-a-big-risk-for-coinbase?ref=yahoofinance&tlnk=yf-261130-7c3p7x4m&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-7-54613",
+      "published_at": "2026-11-30T14:24:42Z",
+      "title": "MSTR Stock Drops Ahead Of MSCI Exit, While Michael Saylor’s Strategy Adds Bitcoin Amid $14B Paper Loss",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mstr-stock-drops-ahead-of-msci-exit-while-michael-saylor-strategy-adds-bitcoin-amid-14-b-paper-loss/cNR40DGR9Fw?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-8-76952",
+      "published_at": "2026-11-30T13:37:59Z",
+      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-mcsi-stock-indexes?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-9-58775",
+      "published_at": "2026-11-30T11:55:00Z",
+      "title": "YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/options/articles/yieldmax-etfs-announces-distributions-msst-115500729.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-17-59328",
+      "published_at": "2026-11-30T11:24:44Z",
+      "title": "Nvidia-Backed CoreWeave, Nebius Face Nasdaq 100 Axe — Today",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-coreweave%2C.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-10-57759",
+      "published_at": "2026-11-30T11:09:45Z",
+      "title": "Saylor Wants Stretch’s 12.2% Yield to Be “the Three-Month Benchmark” for Credit. Here’s Who Pays for It",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/saylor-wants-stretchs-12-2-yield-to-be-the-three-month-benchmark-for-credit-heres-who-pays-for-it?ref=yahoofinance&tlnk=yf-261130-fj9xfqxf&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-18-61709",
+      "published_at": "2026-11-29T19:13:53Z",
+      "title": "Ethereum vs Bitcoin: Which Could Recover Faster in 2027?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/11/29/ethereum-vs-bitcoin-which-could-recover-faster-in-2027/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-19-22892",
+      "published_at": "2026-11-28T17:05:00Z",
+      "title": "Trump Account Contributions Are Coming Soon. Is Your Company on the List?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/m/9072178d-e869-3e6b-b9f4-dc0e62d4e1b6/trump-account-contributions.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-15-44726",
+      "published_at": "2026-11-28T15:02:00Z",
+      "title": "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027.",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/11/28/the-tech-market-correction-is-over-according-to-mo/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-11-17499",
+      "published_at": "2026-11-28T14:32:01Z",
+      "title": "Strategy Just Dropped 42% in a Month. Saylor’s “Gentle, Continuous Auction” Comes at a Price",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/strategy-just-dropped-42-in-a-month-saylors-gentle-continuous-auction-comes-at-a-price?ref=yahoofinance&tlnk=yf-261128-w5hq2gm8&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-12-25913",
+      "published_at": "2026-11-28T09:08:26Z",
+      "title": "Learn Why The Bull Case For Strategy (MSTR) Could Change Following Bitcoin Buying ادامه",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/learn-why-bull-case-strategy-090826309.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "sec-0001193125-26-470961",
+      "published_at": "2026-11-23T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-470961)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm",
+      "summary": "Report date: 2026-11-23"
+    },
+    {
+      "id": "sec-0001193125-26-462151",
+      "published_at": "2026-11-16T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-462151)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+      "summary": "Report date: 2026-11-16"
+    },
+    {
+      "id": "sec-0001193125-26-452693",
+      "published_at": "2026-11-09T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-452693)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526452693/mstr-20261109.htm",
+      "summary": "Report date: 2026-11-09"
+    },
+    {
+      "id": "sec-0001193125-26-451813",
+      "published_at": "2026-11-06T20:00:00Z",
+      "title": "Form 4: SEC Form 4 (0001193125-26-451813)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526451813/xslF345X06/ownership.xml",
+      "summary": "Report date: 2026-11-04"
+    },
+    {
+      "id": "sec-0001193125-26-447181",
+      "published_at": "2026-11-04T20:00:00Z",
+      "title": "Form 4: SEC Form 4 (0001193125-26-447181)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526447181/xslF345X06/ownership.xml",
+      "summary": "Report date: 2026-11-03"
+    },
+    {
+      "id": "sec-0001050446-26-000060",
+      "published_at": "2026-11-02T20:00:00Z",
+      "title": "Form 10-Q: SEC Form 10-Q (0001050446-26-000060)",
+      "tag": "Earnings",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm",
+      "summary": "Report date: 2026-09-30"
+    },
+    {
+      "id": "sec-0001193125-26-442707",
+      "published_at": "2026-11-02T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-442707)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526442707/mstr-20261102.htm",
+      "summary": "Report date: 2026-11-02"
+    },
+    {
+      "id": "sec-0001193125-26-437776",
+      "published_at": "2026-10-29T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-437776)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526437776/mstr-20261028.htm",
+      "summary": "Report date: 2026-10-28"
+    },
+    {
+      "id": "sec-0001050446-26-000047",
+      "published_at": "2026-10-29T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001050446-26-000047)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000047/mstr-20261026.htm",
+      "summary": "Report date: 2026-10-26"
+    },
+    {
+      "id": "sec-0001193125-26-435451",
+      "published_at": "2026-10-28T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-435451)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526435451/mstr-20261028.htm",
+      "summary": "Report date: 2026-10-28"
+    },
+    {
+      "id": "sec-0001193125-26-431146",
+      "published_at": "2026-10-26T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-431146)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526431146/mstr-20261026.htm",
+      "summary": "Report date: 2026-10-26"
+    },
+    {
+      "id": "sec-0001193125-26-424688",
+      "published_at": "2026-10-19T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-424688)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526424688/mstr-20261019.htm",
+      "summary": "Report date: 2026-10-19"
+    },
+    {
+      "id": "sec-0001193125-26-423400",
+      "published_at": "2026-10-16T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-423400)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+      "summary": "Report date: 2026-10-15"
+    },
+    {
+      "id": "sec-0001193125-26-420388",
+      "published_at": "2026-10-13T20:00:00Z",
+      "title": "Form 4: SEC Form 4 (0001193125-26-420388)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526420388/xslF345X06/ownership.xml",
+      "summary": "Report date: 2026-10-08"
+    },
+    {
+      "id": "sec-0001193125-26-419726",
+      "published_at": "2026-10-13T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-419726)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526419726/mstr-20261012.htm",
+      "summary": "Report date: 2026-10-12"
+    },
+    {
+      "id": "sec-0001193125-26-413164",
+      "published_at": "2026-10-05T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-413164)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526413164/mstr-20261005.htm",
+      "summary": "Report date: 2026-10-05"
+    },
+    {
+      "id": "sec-0001193125-26-413159",
+      "published_at": "2026-10-05T20:00:00Z",
+      "title": "Form DEF 14A: SEC Form DEF 14A (0001193125-26-413159)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526413159/d503578ddef14a.htm",
+      "summary": "Report date: 2026-10-28"
+    },
+    {
+      "id": "sec-0001193125-26-409863",
+      "published_at": "2026-10-01T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-409863)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526409863/mstr-20260930.htm",
+      "summary": "Report date: 2026-09-30"
+    },
+    {
+      "id": "sec-0001193125-26-403417",
+      "published_at": "2026-09-28T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-403417)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526403417/mstr-20260914.htm",
+      "summary": "Report date: 2026-09-14"
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "_meta": {
+    "source": "Local Ticker Manifest Configuration",
+    "source_url": "config/tickers/mstr.json",
+    "fetched_at": "2026-11-30T17:49:11Z",
+    "filing_accession": null,
+    "formula_notes": null,
+    "status": "LIVE",
+    "stale_reason": null,
+    "last_attempted_at": null
+  },
+  "manifest": {
+    "ticker": "MSTR",
+    "name": "Strategy Inc.",
+    "exchange": "NASDAQ",
+    "cik": "0001050446",
+    "sic": "6199",
+    "naics": "523999",
+    "naics_label": "Bitcoin Treasury & Enterprise Analytics",
+    "sector": "Financial Services / Digital Asset Treasury",
+    "default_flagship": false,
+    "common_cusip": "594972408",
+    "drs_disclosure": null,
+    "description": "Bitcoin treasury operating company holding 851,305 BTC (as of Nov 22, 2026 Form 8-K) alongside an enterprise BI analytics software division, funded via $6.71B convertible senior notes and $14.11B perpetual preferred liquidation preference.",
+    "sotp": {
+      "cash_tags": [
+        "CashAndCashEquivalentsAtCarryingValue",
+        "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      ],
+      "marketable_securities_tags": [
+        "MarketableSecuritiesCurrent",
+        "MarketableSecuritiesNoncurrent"
+      ],
+      "post_filing_cash_adjustment_usd": 0.0,
+      "post_filing_cash_note": null,
+      "default_capital_structure": "pro_forma",
+      "live_assets": [
+        {
+          "id": "btc_treasury",
+          "label": "Bitcoin Treasury Reserve (851,305 BTC)",
+          "asset_type": "crypto",
+          "quote_symbol": "BTC-USD",
+          "units_fallback": 851305.0,
+          "carrying_fallback_usd": 70824007000.0,
+          "xbrl_carrying_tag": "CryptoAssetFairValue",
+          "xbrl_units_tag": null,
+          "filing_accession": "0001193125-26-470961",
+          "notes": "851,305 BTC as of Nov 22, 2026 ($64.23B aggregate cost basis, avg $75,446/BTC per Form 8-K 0001193125-26-470961; Q3 2026 10-Q 0001050446-26-000060 carried 847,666 BTC at $70.82B)."
+        }
+      ],
+      "debt_items": [
+        {
+          "id": "mstr_conv_2030a",
+          "label": "0.625% Convertible Senior Notes due 2030 (Series A)",
+          "xbrl_tags": [
+            "ConvertibleLongTermNotesPayable",
+            "LongTermDebt"
+          ],
+          "par_value_usd": 800000000.0,
+          "carrying_value_fallback_usd": 800000000.0,
+          "post_filing_adjustment_usd": 0.0,
+          "post_filing_carrying_adjustment_usd": null,
+          "coupon_pct": 0.625,
+          "maturity_date": "2030-03-15",
+          "put_date": null,
+          "call_date": null,
+          "conversion_rate": 6.677,
+          "conversion_price": 149.77,
+          "cusip_or_ref": "Convertible Notes (2030A)",
+          "edgar_url": null,
+          "post_filing_note": null,
+          "filing_accession": "0001050446-26-000060"
+        },
+        {
+          "id": "mstr_conv_2028",
+          "label": "0.625% Convertible Senior Notes due 2028",
+          "xbrl_tags": [
+            "ConvertibleLongTermNotesPayable",
+            "LongTermDebt"
+          ],
+          "par_value_usd": 1010000000.0,
+          "carrying_value_fallback_usd": 1010000000.0,
+          "post_filing_adjustment_usd": 0.0,
+          "post_filing_carrying_adjustment_usd": null,
+          "coupon_pct": 0.625,
+          "maturity_date": "2028-09-15",
+          "put_date": "2027-09-15",
+          "call_date": null,
+          "conversion_rate": 5.4588,
+          "conversion_price": 183.19,
+          "cusip_or_ref": "Convertible Notes (2028)",
+          "edgar_url": null,
+          "post_filing_note": null,
+          "filing_accession": "0001050446-26-000060"
+        },
+        {
+          "id": "mstr_conv_2032",
+          "label": "2.250% Convertible Senior Notes due 2032",
+          "xbrl_tags": [
+            "ConvertibleLongTermNotesPayable",
+            "LongTermDebt"
+          ],
+          "par_value_usd": 800000000.0,
+          "carrying_value_fallback_usd": 800000000.0,
+          "post_filing_adjustment_usd": 0.0,
+          "post_filing_carrying_adjustment_usd": null,
+          "coupon_pct": 2.25,
+          "maturity_date": "2032-06-15",
+          "put_date": null,
+          "call_date": null,
+          "conversion_rate": 4.894,
+          "conversion_price": 204.33,
+          "cusip_or_ref": "Convertible Notes (2032)",
+          "edgar_url": null,
+          "post_filing_note": null,
+          "filing_accession": "0001050446-26-000060"
+        },
+        {
+          "id": "mstr_conv_2031",
+          "label": "0.875% Convertible Senior Notes due 2031",
+          "xbrl_tags": [
+            "ConvertibleLongTermNotesPayable",
+            "LongTermDebt"
+          ],
+          "par_value_usd": 604000000.0,
+          "carrying_value_fallback_usd": 604000000.0,
+          "post_filing_adjustment_usd": 0.0,
+          "post_filing_carrying_adjustment_usd": null,
+          "coupon_pct": 0.875,
+          "maturity_date": "2031-03-15",
+          "put_date": null,
+          "call_date": null,
+          "conversion_rate": 4.297,
+          "conversion_price": 232.72,
+          "cusip_or_ref": "Convertible Notes (2031)",
+          "edgar_url": null,
+          "post_filing_note": null,
+          "filing_accession": "0001050446-26-000060"
+        },
+        {
+          "id": "mstr_conv_2030b",
+          "label": "0.000% Convertible Senior Notes due 2030 (Series B)",
+          "xbrl_tags": [
+            "ConvertibleLongTermNotesPayable",
+            "LongTermDebt"
+          ],
+          "par_value_usd": 2000000000.0,
+          "carrying_value_fallback_usd": 2000000000.0,
+          "post_filing_adjustment_usd": 0.0,
+          "post_filing_carrying_adjustment_usd": null,
+          "coupon_pct": 0.0,
+          "maturity_date": "2030-03-01",
+          "put_date": null,
+          "call_date": null,
+          "conversion_rate": 2.3072,
+          "conversion_price": 433.43,
+          "cusip_or_ref": "Convertible Notes (2030B)",
+          "edgar_url": null,
+          "post_filing_note": null,
+          "filing_accession": "0001050446-26-000060"
+        },
+        {
+          "id": "mstr_conv_2029",
+          "label": "0.000% Convertible Senior Notes due 2029",
+          "xbrl_tags": [
+            "ConvertibleLongTermNotesPayable",
+            "LongTermDebt"
+          ],
+          "par_value_usd": 1500000000.0,
+          "carrying_value_fallback_usd": 1500000000.0,
+          "post_filing_adjustment_usd": 0.0,
+          "post_filing_carrying_adjustment_usd": null,
+          "coupon_pct": 0.0,
+          "maturity_date": "2029-12-01",
+          "put_date": "2028-06-01",
+          "call_date": null,
+          "conversion_rate": 1.4872,
+          "conversion_price": 672.4,
+          "cusip_or_ref": "Convertible Notes (2029)",
+          "edgar_url": null,
+          "post_filing_note": null,
+          "filing_accession": "0001050446-26-000060"
+        },
+        {
+          "id": "mstr_pref_liquidation",
+          "label": "Perpetual Preferred Stock (Liquidation Pref.)",
+          "xbrl_tags": [
+            "TemporaryEquityLiquidationPreference"
+          ],
+          "par_value_usd": 14109839000.0,
+          "carrying_value_fallback_usd": 13056250000.0,
+          "post_filing_adjustment_usd": 0.0,
+          "post_filing_carrying_adjustment_usd": null,
+          "coupon_pct": null,
+          "maturity_date": null,
+          "put_date": null,
+          "call_date": null,
+          "conversion_rate": null,
+          "conversion_price": null,
+          "cusip_or_ref": "Senior Digital Credit Pref",
+          "edgar_url": null,
+          "post_filing_note": "Perpetual preferred liquidation preference deducted ahead of common equity SOTP floor per Q3 2026 10-Q (0001050446-26-000060).",
+          "filing_accession": "0001050446-26-000060"
+        }
+      ],
+      "opco": {
+        "label": "Enterprise Analytics Software OpCo",
+        "metric": "revenue_ttm",
+        "default_multiple": 2.0,
+        "min_multiple": 0.0,
+        "max_multiple": 6.0,
+        "liquidation_floor_multiple": 0.0
+      },
+      "share_count": {
+        "dei_tag": "EntityCommonStockSharesOutstanding",
+        "basic_tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+        "diluted_tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+      }
+    },
+    "revenue_segments": [],
+    "thesis": {
+      "bull": [
+        "851,305 BTC treasury reserve provides liquid institutional-scale Bitcoin leverage funded by long-dated low-coupon convertibles ($6.71B, 2028-2032).",
+        "USD cash reserve ($2.50B Q3 10-Q) buffers preferred dividend & debt coupon service without forced BTC sales.",
+        "High options implied volatility generates elevated covered-call & convertible-arbitrage yield opportunities."
+      ],
+      "bear": [
+        "$20.82B combined convertible debt and perpetual preferred liquidation claims sit senior to common equity.",
+        "GAAP operating income and EPS exhibit extreme fair-value sensitivity under ASU 2023-08 BTC mark-to-market accounting ($20.9B Q3 swing).",
+        "Ongoing ATM equity and preferred issuance introduce common dilution sensitivity relative to mNAV."
+      ]
+    },
+    "naics_benchmarks": [
+      {
+        "metric": "mNAV Premium / Discount to BTC Net Equity",
+        "peer_median": "1.00x",
+        "peer_range": "0.85x – 1.80x",
+        "note": "Spot / Net Bitcoin SOTP Floor per share tracks market capitalization relative to levered BTC NAV."
+      },
+      {
+        "metric": "Enterprise BI Software Gross Margin",
+        "peer_median": "72.0%",
+        "peer_range": "65.0% – 82.0%",
+        "note": "Legacy enterprise analytics division valued on TTM revenue multiple (excluding ASU 2023-08 BTC MTM gains)."
+      }
+    ],
+    "sector_kpis": [
+      {
+        "id": "gross_margin",
+        "label": "TTM Software Gross Margin",
+        "formula_key": "gross_margin_pct",
+        "benchmark_range": "65.0% - 80.0%",
+        "naics_reference": "NAICS 513210 Enterprise BI Software",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "cash_investments_pct_mcap",
+        "label": "Gross BTC & Cash / Market Cap",
+        "formula_key": "gross_assets_pct_mcap",
+        "benchmark_range": "90% - 140%",
+        "naics_reference": "Digital Asset Treasury Coverage",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "net_floor_coverage",
+        "label": "Net Common SOTP Floor / Spot",
+        "formula_key": "sotp_to_spot_pct",
+        "benchmark_range": "60% - 105% (1 / mNAV)",
+        "naics_reference": "Post-Senior-Claims Equity NAV",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "convertible_overhang",
+        "label": "Convertible Note Share Overhang",
+        "formula_key": "dilution_overhang_pct",
+        "benchmark_range": "0% - 15%",
+        "naics_reference": "Capital Structure / Convertibles",
+        "format": "percent",
+        "higher_is_better": false
+      }
+    ],
+    "earnings": {
+      "next_earnings_date": "2027-02-04",
+      "fiscal_quarter_label": "Q4 FY26",
+      "consensus_eps": -0.94,
+      "consensus_revenue_usd": 128286210.0,
+      "source_note": "yfinance next earnings estimate Feb 4, 2027; Software revenue ~$128.3M est., GAAP EPS dominated by ASU 2023-08 quarter-end BTC MTM."
+    },
+    "analyst_coverage": {
+      "consensus_rating": "Strong Buy",
+      "target_mean_usd": 233.27,
+      "target_low_usd": 165.0,
+      "target_high_usd": 435.0,
+      "analyst_count": 15,
+      "notable_calls": [
+        {
+          "firm": "Wall Street Consensus (15 Analysts)",
+          "rating": "Strong Buy",
+          "target_usd": 233.27,
+          "date": "2026-11",
+          "note": "Mean $233.27 target ($165 low / $435 high) modeling BTC treasury accumulation, ATM capital velocity, and preferred leverage."
+        }
+      ],
+      "source": "yfinance Analyst Consensus",
+      "source_url": "https://finance.yahoo.com/quote/MSTR",
+      "updated_at": "2026-11-28"
+    },
+    "supply_chain_shield": {
+      "title": "Custody, Capital Markets & ASU 2023-08 Risk Profile",
+      "summary": "Pure-play digital asset treasury model carries zero physical manufacturing tariff risk; primary exposures stem from institutional BTC custody, ATM equity markets, and quarterly mark-to-market volatility.",
+      "factors": [
+        {
+          "category": "Physical Tariff & Inventory Exposure",
+          "exposure_level": "SHIELDED",
+          "detail": "Software subscriptions and digital BTC custody carry zero physical goods tariffs or port logistics bottlenecks.",
+          "source": "Q3 2026 Form 10-Q (0001050446-26-000060)"
+        },
+        {
+          "category": "Institutional Multi-Custodian BTC Storage",
+          "exposure_level": "MODERATE",
+          "detail": "851,305 BTC secured across institutional US qualified custodians, mitigated via cold-storage segregation.",
+          "source": "Nov 23, 2026 Form 8-K (0001193125-26-470961)"
+        },
+        {
+          "category": "ATM Issuance & Preferred Service Liquidity",
+          "exposure_level": "MODERATE",
+          "detail": "$2.50B cash reserve supports preferred dividends and debt interest through prolonged crypto drawdowns.",
+          "source": "Q3 2026 Form 10-Q"
+        }
+      ],
+      "vendors": [
+        {
+          "name": "Coinbase Prime & Fidelity Digital",
+          "role": "Institutional Bitcoin Custody & Execution",
+          "concentration_risk": "HIGH",
+          "region": "Domestic (USA)",
+          "source": "Form 10-K Custody Disclosures"
+        },
+        {
+          "name": "TD Cowen / Barclays / Jefferies",
+          "role": "ATM Equity & Preferred Stock Syndicate Agents",
+          "concentration_risk": "MODERATE",
+          "region": "USA / Global",
+          "source": "Form 8-K ATM Sales Agreements"
+        },
+        {
+          "name": "AWS / Microsoft Azure",
+          "role": "Strategy One Cloud BI Hosting Infrastructure",
+          "concentration_risk": "LOW",
+          "region": "Global",
+          "source": "Q3 2026 Form 10-Q"
+        }
+      ],
+      "footprint_metrics": [
+        {
+          "label": "BTC Holdings Reserve",
+          "value": "851,305 BTC",
+          "note": "Nov 22, 2026 Form 8-K reported holdings ($64.23B cost basis)",
+          "source": "0001193125-26-470961"
+        },
+        {
+          "label": "Perpetual Preferred Stack",
+          "value": "$14.11B Liq. Pref.",
+          "note": "STRK, STRF, STRD, STRC & STRE senior capital layers",
+          "source": "Q3 2026 Form 10-Q"
+        },
+        {
+          "label": "Software Recurring Rev",
+          "value": "~$465M Run-Rate",
+          "note": "Enterprise BI analytics legacy software cash flow",
+          "source": "Q3 2026 Form 10-Q"
+        }
+      ],
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060",
+      "updated_at": "2026-11-28"
+    }
+  }
+}

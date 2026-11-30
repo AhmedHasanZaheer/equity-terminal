@@ -1,0 +1,319 @@
+{
+  "_meta": {
+    "source": "Local Ticker Manifest Configuration",
+    "source_url": "config/tickers/aapl.json",
+    "fetched_at": "2026-11-30T17:48:59Z",
+    "filing_accession": null,
+    "formula_notes": null,
+    "status": "LIVE",
+    "stale_reason": null,
+    "last_attempted_at": null
+  },
+  "manifest": {
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "exchange": "NASDAQ",
+    "cik": "0000320193",
+    "sic": "3571",
+    "naics": "334220",
+    "naics_label": "Radio & Television Broadcasting & Wireless Communications Equipment Manufacturing",
+    "sector": "Technology / Consumer Hardware & Services",
+    "default_flagship": false,
+    "common_cusip": "037833100",
+    "drs_disclosure": null,
+    "description": "Designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories, paired with recurring digital services and global capital return.",
+    "sotp": {
+      "cash_tags": [
+        "CashAndCashEquivalentsAtCarryingValue",
+        "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      ],
+      "marketable_securities_tags": [
+        "MarketableSecuritiesCurrent",
+        "MarketableSecuritiesNoncurrent"
+      ],
+      "post_filing_cash_adjustment_usd": 0.0,
+      "post_filing_cash_note": null,
+      "default_capital_structure": "reported",
+      "live_assets": [],
+      "debt_items": [
+        {
+          "id": "term_debt_noncurrent",
+          "label": "Long-Term Debt (Non-Current)",
+          "xbrl_tags": [
+            "LongTermDebtNoncurrent",
+            "LongTermDebt"
+          ],
+          "par_value_usd": null,
+          "carrying_value_fallback_usd": null,
+          "post_filing_adjustment_usd": 0.0,
+          "post_filing_carrying_adjustment_usd": null,
+          "coupon_pct": null,
+          "maturity_date": null,
+          "put_date": null,
+          "call_date": null,
+          "conversion_rate": null,
+          "conversion_price": null,
+          "cusip_or_ref": null,
+          "edgar_url": null,
+          "post_filing_note": null,
+          "filing_accession": null
+        },
+        {
+          "id": "term_debt_current",
+          "label": "Current Maturities of Long-Term Debt",
+          "xbrl_tags": [
+            "LongTermDebtCurrent"
+          ],
+          "par_value_usd": null,
+          "carrying_value_fallback_usd": null,
+          "post_filing_adjustment_usd": 0.0,
+          "post_filing_carrying_adjustment_usd": null,
+          "coupon_pct": null,
+          "maturity_date": null,
+          "put_date": null,
+          "call_date": null,
+          "conversion_rate": null,
+          "conversion_price": null,
+          "cusip_or_ref": null,
+          "edgar_url": null,
+          "post_filing_note": null,
+          "filing_accession": null
+        },
+        {
+          "id": "commercial_paper",
+          "label": "Commercial Paper",
+          "xbrl_tags": [
+            "CommercialPaper"
+          ],
+          "par_value_usd": null,
+          "carrying_value_fallback_usd": null,
+          "post_filing_adjustment_usd": 0.0,
+          "post_filing_carrying_adjustment_usd": null,
+          "coupon_pct": null,
+          "maturity_date": null,
+          "put_date": null,
+          "call_date": null,
+          "conversion_rate": null,
+          "conversion_price": null,
+          "cusip_or_ref": null,
+          "edgar_url": null,
+          "post_filing_note": null,
+          "filing_accession": null
+        }
+      ],
+      "opco": {
+        "label": "Core Hardware & Services OpCo",
+        "metric": "operating_income_ttm",
+        "default_multiple": 28.0,
+        "min_multiple": 8.0,
+        "max_multiple": 45.0,
+        "liquidation_floor_multiple": 12.0
+      },
+      "share_count": {
+        "dei_tag": "EntityCommonStockSharesOutstanding",
+        "basic_tag": "CommonStockSharesOutstanding",
+        "diluted_tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+      }
+    },
+    "revenue_segments": [
+      {
+        "name": "iPhone",
+        "revenue_usd": 254098000000.0,
+        "period_label": "FY26 10-K (ended 2026-09-26)",
+        "filing_accession": "0000320193-26-000026"
+      },
+      {
+        "name": "Services",
+        "revenue_usd": 123301000000.0,
+        "period_label": "FY26 10-K (ended 2026-09-26)",
+        "filing_accession": "0000320193-26-000026"
+      },
+      {
+        "name": "Mac",
+        "revenue_usd": 37929000000.0,
+        "period_label": "FY26 10-K (ended 2026-09-26)",
+        "filing_accession": "0000320193-26-000026"
+      },
+      {
+        "name": "Wearables, Home & Accessories",
+        "revenue_usd": 35577000000.0,
+        "period_label": "FY26 10-K (ended 2026-09-26)",
+        "filing_accession": "0000320193-26-000026"
+      },
+      {
+        "name": "iPad",
+        "revenue_usd": 27929000000.0,
+        "period_label": "FY26 10-K (ended 2026-09-26)",
+        "filing_accession": "0000320193-26-000026"
+      }
+    ],
+    "thesis": {
+      "bull": [
+        "Services revenue hit $123.3B (+13% YoY) in FY26, driving consolidated gross margin expansion toward 48.8% with high recurring margin visibility.",
+        "iPhone Pro cycle lifted FY26 iPhone revenue 21% YoY to $254.1B while generating $136.1B in annual Free Cash Flow.",
+        "Net cash position of ~$56.8B ($136.9B cash & marketable securities vs $80.1B debt) supports ongoing share repurchases."
+      ],
+      "bear": [
+        "Rich valuation (~33x trailing EBIT) leaves limited margin of safety if global smartphone replacement cycles lengthen.",
+        "App Store / regulatory scrutiny across US and EU jurisdictions threatens high-margin Services take rates.",
+        "Supply-chain geopolitical concentration exposes hardware margins to tariff or trade disruptions."
+      ]
+    },
+    "naics_benchmarks": [
+      {
+        "metric": "Gross Margin %",
+        "peer_median": "41.0%",
+        "peer_range": "35.0% – 49.0%",
+        "note": "NAICS 334220 hardware peers; Apple Services mix supports industry-leading ~48.8% gross margin."
+      },
+      {
+        "metric": "Operating (EBIT) Margin %",
+        "peer_median": "18.5%",
+        "peer_range": "12.0% – 33.0%",
+        "note": "Apple operates at ~33.0% EBIT margin vs ~18.5% large-cap hardware median."
+      },
+      {
+        "metric": "FCF Conversion (FCF / Revenue)",
+        "peer_median": "14.0%",
+        "peer_range": "8.0% – 25.0%",
+        "note": "$136.1B FY26 FCF represents ~28.4% FCF margin on $478.8B sales."
+      }
+    ],
+    "sector_kpis": [
+      {
+        "id": "gross_margin",
+        "label": "TTM Gross Margin",
+        "formula_key": "gross_margin_pct",
+        "benchmark_range": "42.0% - 49.0%",
+        "naics_reference": "NAICS 334220 Hardware & Ecosystem",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "operating_margin",
+        "label": "TTM Operating Margin",
+        "formula_key": "operating_margin_pct",
+        "benchmark_range": "28.0% - 34.0%",
+        "naics_reference": "NAICS 334220 Hardware & Ecosystem",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "cash_investments_pct_mcap",
+        "label": "Gross Cash & Marketable Sec / Market Cap",
+        "formula_key": "gross_assets_pct_mcap",
+        "benchmark_range": "2% - 8%",
+        "naics_reference": "Capital Efficiency",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "net_floor_coverage",
+        "label": "SOTP Valuation / Spot Price",
+        "formula_key": "sotp_to_spot_pct",
+        "benchmark_range": "75% - 115%",
+        "naics_reference": "Sum-of-the-Parts Implied Value",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "dilution_overhang",
+        "label": "Diluted / Basic Share Spread",
+        "formula_key": "dilution_overhang_pct",
+        "benchmark_range": "0% - 2%",
+        "naics_reference": "Share Repurchase & Dilution",
+        "format": "percent",
+        "higher_is_better": false
+      }
+    ],
+    "earnings": {
+      "next_earnings_date": "2027-01-28",
+      "fiscal_quarter_label": "Q1 FY27",
+      "consensus_eps": 2.91,
+      "consensus_revenue_usd": 156430000000.0,
+      "source_note": "yfinance consensus Q1 FY27 estimates ($2.83-$3.18 EPS range, $156.43B rev across 39 analysts)."
+    },
+    "analyst_coverage": {
+      "consensus_rating": "Buy",
+      "target_mean_usd": 345.63,
+      "target_low_usd": 250.0,
+      "target_high_usd": 425.0,
+      "analyst_count": 39,
+      "notable_calls": [
+        {
+          "firm": "Wall Street Consensus (39 Analysts)",
+          "rating": "Buy",
+          "target_usd": 345.63,
+          "date": "2026-11",
+          "note": "Mean $345.63 target ($250 low / $425 high) anchored by Services durability ($123.3B FY26) and iPhone Pro upgrade cycle."
+        }
+      ],
+      "source": "yfinance Analyst Consensus",
+      "source_url": "https://finance.yahoo.com/quote/AAPL",
+      "updated_at": "2026-11-28"
+    },
+    "supply_chain_shield": {
+      "title": "Services Mix Shield vs Asia Hardware Assembly",
+      "summary": "Apple's $123.3B Services segment enjoys software-grade zero-tariff distribution, partially offsetting concentrated final-assembly and tariff exposure in Greater China.",
+      "factors": [
+        {
+          "category": "Digital Services & App Ecosystem",
+          "exposure_level": "SHIELDED",
+          "detail": "$123.3B FY26 Services revenue carries structural >70% gross margins with zero physical freight or import duties.",
+          "source": "FY26 Form 10-K (0000320193-26-000026)"
+        },
+        {
+          "category": "India & Vietnam Multi-Site Assembly",
+          "exposure_level": "MODERATE",
+          "detail": "Expanding iPhone, AirPods, and Mac production outside mainland China diversifies US-bound tariff exposure.",
+          "source": "FY26 Form 10-K Supply Disclosures"
+        },
+        {
+          "category": "Greater China Final Assembly & Silicon",
+          "exposure_level": "HIGH",
+          "detail": "Custom Apple Silicon and high-volume Pro chassis still rely on Taiwan/Greater China foundry and assembly clusters.",
+          "source": "FY26 Form 10-K Risk Factors"
+        }
+      ],
+      "vendors": [
+        {
+          "name": "TSMC (Apple Silicon)",
+          "role": "Leading-Edge SoC Foundry",
+          "concentration_risk": "HIGH",
+          "region": "Taiwan",
+          "source": "FY26 Form 10-K"
+        },
+        {
+          "name": "Foxconn / Pegatron / Luxshare",
+          "role": "Final Hardware Assembly",
+          "concentration_risk": "HIGH",
+          "region": "China / India / Vietnam",
+          "source": "FY26 Form 10-K"
+        },
+        {
+          "name": "App Store / iCloud Infrastructure",
+          "role": "Direct Digital Distribution",
+          "concentration_risk": "LOW",
+          "region": "Global",
+          "source": "FY26 Form 10-K"
+        }
+      ],
+      "footprint_metrics": [
+        {
+          "label": "Services Segment Mix",
+          "value": "25.8% ($123.3B)",
+          "note": "High-margin recurring software/services shield",
+          "source": "FY26 Form 10-K"
+        },
+        {
+          "label": "Geographic Footprint",
+          "value": "Americas, Europe, Greater China, Japan, APAC",
+          "note": "5 reportable operating geographies",
+          "source": "FY26 Form 10-K"
+        }
+      ],
+      "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026",
+      "updated_at": "2026-11-30"
+    }
+  }
+}

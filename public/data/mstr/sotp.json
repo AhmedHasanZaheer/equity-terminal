@@ -1,0 +1,419 @@
+{
+  "_meta": {
+    "source": "Derived SOTP Engine (SEC XBRL + Live Market Quotes)",
+    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050446.json",
+    "fetched_at": "2026-11-30T17:49:14Z",
+    "filing_accession": "0001050446-26-000060",
+    "formula_notes": "SOTP Floor = (Cash + Marketable Sec + Live MTM Assets + OpCo EV - Debt) / Shares Outstanding.",
+    "status": "LIVE",
+    "stale_reason": null,
+    "last_attempted_at": null
+  },
+  "data": {
+    "ticker": "MSTR",
+    "spot_price": 80.02,
+    "shares_basis": "Basic Shares Outstanding",
+    "shares_count": 362441000.0,
+    "dei_shares": null,
+    "basic_shares": 362441000.0,
+    "diluted_shares": 362441000.0,
+    "if_converted_shares": 362441000.0,
+    "default_capital_structure": "pro_forma",
+    "post_filing_cash_adjustment_usd": 0.0,
+    "post_filing_cash_note": null,
+    "opco_metric_name": "revenue_ttm",
+    "opco_metric_ttm_usd": 495083000.0,
+    "opco_default_multiple": 2.0,
+    "opco_min_multiple": 0.0,
+    "opco_max_multiple": 6.0,
+    "gross_assets_mtm_usd": 53550905658.47,
+    "gross_assets_carrying_usd": 74315629000.0,
+    "total_debt_par_usd": 20823839000.0,
+    "total_debt_adjusted_par_usd": 20823839000.0,
+    "total_debt_carrying_usd": 19770250000.0,
+    "total_debt_adjusted_usd": 19770250000.0,
+    "net_equity_mtm_usd": 32727066658.47,
+    "net_equity_carrying_usd": 54545379000.0,
+    "sotp_floor_mtm": 90.3,
+    "sotp_floor_carrying": 150.49,
+    "sotp_floor_post_exchange": 90.3,
+    "sotp_floor_pro_forma_par": 90.3,
+    "sotp_floor_pro_forma_carrying": 93.2,
+    "sotp_floor_reported_par": 90.3,
+    "sotp_floor_if_converted": 90.3,
+    "margin_of_safety_pct": 12.85,
+    "components": [
+      {
+        "id": "cash",
+        "label": "Cash & Cash Equivalents",
+        "category": "cash",
+        "units": null,
+        "unit_label": null,
+        "live_price": null,
+        "mtm_value_usd": 2501456000.0,
+        "carrying_value_usd": 2501456000.0,
+        "mtm_per_share": 6.9017,
+        "carrying_per_share": 6.9017,
+        "xbrl_tag": "CashAndCashEquivalentsAtCarryingValue",
+        "filing_accession": "0001050446-26-000060",
+        "quote_symbol": null,
+        "notes": "Unrestricted cash & cash equivalents from latest 10-Q/10-K balance sheet."
+      },
+      {
+        "id": "btc_treasury",
+        "label": "Bitcoin Treasury Reserve (851,305 BTC)",
+        "category": "crypto",
+        "units": 851305.0,
+        "unit_label": "BTC",
+        "live_price": 58802.995,
+        "mtm_value_usd": 50059283658.47,
+        "carrying_value_usd": 70824007000.0,
+        "mtm_per_share": 138.1171,
+        "carrying_per_share": 195.4084,
+        "xbrl_tag": "CryptoAssetFairValue",
+        "filing_accession": "0001050446-26-000060",
+        "quote_symbol": "BTC-USD",
+        "notes": "851,305 BTC as of Nov 22, 2026 ($64.23B aggregate cost basis, avg $75,446/BTC per Form 8-K 0001193125-26-470961; Q3 2026 10-Q 0001050446-26-000060 carried 847,666 BTC at $70.82B)."
+      },
+      {
+        "id": "opco",
+        "label": "Enterprise Analytics Software OpCo",
+        "category": "opco",
+        "units": 495083000.0,
+        "unit_label": "TTM Rev @ 2.0x",
+        "live_price": 2.0,
+        "mtm_value_usd": 990166000.0,
+        "carrying_value_usd": 990166000.0,
+        "mtm_per_share": 2.7319,
+        "carrying_per_share": 2.7319,
+        "xbrl_tag": "Revenues",
+        "filing_accession": null,
+        "quote_symbol": null,
+        "notes": "TTM Revenue ($495.1M) × 2.0x default multiple (excludes non-operating/ASU 2023-08 asset fair-value swings)."
+      }
+    ],
+    "debt_items": [
+      {
+        "id": "mstr_conv_2030a",
+        "label": "0.625% Convertible Senior Notes due 2030 (Series A)",
+        "par_value_usd": 800000000.0,
+        "adjusted_par_value_usd": 800000000.0,
+        "carrying_value_usd": 800000000.0,
+        "post_filing_adjustment_usd": 0.0,
+        "adjusted_value_usd": 800000000.0,
+        "coupon_pct": 0.625,
+        "maturity_date": "2030-03-15",
+        "put_date": null,
+        "call_date": null,
+        "conversion_rate": 6.677,
+        "conversion_price": 149.77,
+        "conversion_status": "OTM_DEBT",
+        "if_converted_shares": 5341600.0,
+        "cusip_or_ref": "Convertible Notes (2030A)",
+        "edgar_url": null,
+        "post_filing_note": null,
+        "xbrl_tag": "ConvertibleLongTermNotesPayable",
+        "filing_accession": "0001050446-26-000060"
+      },
+      {
+        "id": "mstr_conv_2028",
+        "label": "0.625% Convertible Senior Notes due 2028",
+        "par_value_usd": 1010000000.0,
+        "adjusted_par_value_usd": 1010000000.0,
+        "carrying_value_usd": 1010000000.0,
+        "post_filing_adjustment_usd": 0.0,
+        "adjusted_value_usd": 1010000000.0,
+        "coupon_pct": 0.625,
+        "maturity_date": "2028-09-15",
+        "put_date": "2027-09-15",
+        "call_date": null,
+        "conversion_rate": 5.4588,
+        "conversion_price": 183.19,
+        "conversion_status": "OTM_DEBT",
+        "if_converted_shares": 5513388.0,
+        "cusip_or_ref": "Convertible Notes (2028)",
+        "edgar_url": null,
+        "post_filing_note": null,
+        "xbrl_tag": "ConvertibleLongTermNotesPayable",
+        "filing_accession": "0001050446-26-000060"
+      },
+      {
+        "id": "mstr_conv_2032",
+        "label": "2.250% Convertible Senior Notes due 2032",
+        "par_value_usd": 800000000.0,
+        "adjusted_par_value_usd": 800000000.0,
+        "carrying_value_usd": 800000000.0,
+        "post_filing_adjustment_usd": 0.0,
+        "adjusted_value_usd": 800000000.0,
+        "coupon_pct": 2.25,
+        "maturity_date": "2032-06-15",
+        "put_date": null,
+        "call_date": null,
+        "conversion_rate": 4.894,
+        "conversion_price": 204.33,
+        "conversion_status": "OTM_DEBT",
+        "if_converted_shares": 3915200.0,
+        "cusip_or_ref": "Convertible Notes (2032)",
+        "edgar_url": null,
+        "post_filing_note": null,
+        "xbrl_tag": "ConvertibleLongTermNotesPayable",
+        "filing_accession": "0001050446-26-000060"
+      },
+      {
+        "id": "mstr_conv_2031",
+        "label": "0.875% Convertible Senior Notes due 2031",
+        "par_value_usd": 604000000.0,
+        "adjusted_par_value_usd": 604000000.0,
+        "carrying_value_usd": 604000000.0,
+        "post_filing_adjustment_usd": 0.0,
+        "adjusted_value_usd": 604000000.0,
+        "coupon_pct": 0.875,
+        "maturity_date": "2031-03-15",
+        "put_date": null,
+        "call_date": null,
+        "conversion_rate": 4.297,
+        "conversion_price": 232.72,
+        "conversion_status": "OTM_DEBT",
+        "if_converted_shares": 2595388.0,
+        "cusip_or_ref": "Convertible Notes (2031)",
+        "edgar_url": null,
+        "post_filing_note": null,
+        "xbrl_tag": "ConvertibleLongTermNotesPayable",
+        "filing_accession": "0001050446-26-000060"
+      },
+      {
+        "id": "mstr_conv_2030b",
+        "label": "0.000% Convertible Senior Notes due 2030 (Series B)",
+        "par_value_usd": 2000000000.0,
+        "adjusted_par_value_usd": 2000000000.0,
+        "carrying_value_usd": 2000000000.0,
+        "post_filing_adjustment_usd": 0.0,
+        "adjusted_value_usd": 2000000000.0,
+        "coupon_pct": 0.0,
+        "maturity_date": "2030-03-01",
+        "put_date": null,
+        "call_date": null,
+        "conversion_rate": 2.3072,
+        "conversion_price": 433.43,
+        "conversion_status": "OTM_DEBT",
+        "if_converted_shares": 4614400.0,
+        "cusip_or_ref": "Convertible Notes (2030B)",
+        "edgar_url": null,
+        "post_filing_note": null,
+        "xbrl_tag": "ConvertibleLongTermNotesPayable",
+        "filing_accession": "0001050446-26-000060"
+      },
+      {
+        "id": "mstr_conv_2029",
+        "label": "0.000% Convertible Senior Notes due 2029",
+        "par_value_usd": 1500000000.0,
+        "adjusted_par_value_usd": 1500000000.0,
+        "carrying_value_usd": 1500000000.0,
+        "post_filing_adjustment_usd": 0.0,
+        "adjusted_value_usd": 1500000000.0,
+        "coupon_pct": 0.0,
+        "maturity_date": "2029-12-01",
+        "put_date": "2028-06-01",
+        "call_date": null,
+        "conversion_rate": 1.4872,
+        "conversion_price": 672.4,
+        "conversion_status": "OTM_DEBT",
+        "if_converted_shares": 2230800.0,
+        "cusip_or_ref": "Convertible Notes (2029)",
+        "edgar_url": null,
+        "post_filing_note": null,
+        "xbrl_tag": "ConvertibleLongTermNotesPayable",
+        "filing_accession": "0001050446-26-000060"
+      },
+      {
+        "id": "mstr_pref_liquidation",
+        "label": "Perpetual Preferred Stock (Liquidation Pref.)",
+        "par_value_usd": 14109839000.0,
+        "adjusted_par_value_usd": 14109839000.0,
+        "carrying_value_usd": 13056250000.0,
+        "post_filing_adjustment_usd": 0.0,
+        "adjusted_value_usd": 13056250000.0,
+        "coupon_pct": null,
+        "maturity_date": null,
+        "put_date": null,
+        "call_date": null,
+        "conversion_rate": null,
+        "conversion_price": null,
+        "conversion_status": "NON_CONVERTIBLE",
+        "if_converted_shares": 0.0,
+        "cusip_or_ref": "Senior Digital Credit Pref",
+        "edgar_url": null,
+        "post_filing_note": "Perpetual preferred liquidation preference deducted ahead of common equity SOTP floor per Q3 2026 10-Q (0001050446-26-000060).",
+        "xbrl_tag": "TemporaryEquityLiquidationPreference",
+        "filing_accession": "0001050446-26-000060"
+      }
+    ],
+    "sankey_nodes": [
+      {
+        "name": "Gross SOTP Enterprise Value"
+      },
+      {
+        "name": "Cash & Cash Equivalents"
+      },
+      {
+        "name": "Bitcoin Treasury Reserve (851,305 BTC)"
+      },
+      {
+        "name": "Enterprise Analytics Software OpCo"
+      },
+      {
+        "name": "Total Debt Deduction"
+      },
+      {
+        "name": "Implied SOTP Equity Floor"
+      }
+    ],
+    "sankey_links": [
+      {
+        "source": "Cash & Cash Equivalents",
+        "target": "Gross SOTP Enterprise Value",
+        "value": 2501.5
+      },
+      {
+        "source": "Bitcoin Treasury Reserve (851,305 BTC)",
+        "target": "Gross SOTP Enterprise Value",
+        "value": 50059.3
+      },
+      {
+        "source": "Enterprise Analytics Software OpCo",
+        "target": "Gross SOTP Enterprise Value",
+        "value": 990.2
+      },
+      {
+        "source": "Gross SOTP Enterprise Value",
+        "target": "Total Debt Deduction",
+        "value": 20823.8
+      },
+      {
+        "source": "Gross SOTP Enterprise Value",
+        "target": "Implied SOTP Equity Floor",
+        "value": 32727.1
+      }
+    ],
+    "sensitivity_grid": {
+      "row_label": "BTC-USD Price ($)",
+      "col_label": "Share Dilution / Issuance (%)",
+      "row_values": [
+        44102.25,
+        51452.62,
+        58803.0,
+        66153.37,
+        73503.74
+      ],
+      "col_values": [
+        -10.0,
+        -5.0,
+        0.0,
+        5.0,
+        10.0
+      ],
+      "matrix": [
+        [
+          61.96,
+          58.7,
+          55.77,
+          53.11,
+          50.7
+        ],
+        [
+          81.15,
+          76.88,
+          73.03,
+          69.55,
+          66.39
+        ],
+        [
+          100.33,
+          95.05,
+          90.3,
+          86.0,
+          82.09
+        ],
+        [
+          119.51,
+          113.22,
+          107.56,
+          102.44,
+          97.78
+        ],
+        [
+          138.7,
+          131.4,
+          124.83,
+          118.88,
+          113.48
+        ]
+      ]
+    },
+    "sector_kpis": [
+      {
+        "id": "gross_margin",
+        "label": "TTM Software Gross Margin",
+        "value": 67.84,
+        "benchmark_range": "65.0% - 80.0%",
+        "naics_reference": "NAICS 513210 Enterprise BI Software",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "cash_investments_pct_mcap",
+        "label": "Gross BTC & Cash / Market Cap",
+        "value": 181.24,
+        "benchmark_range": "90% - 140%",
+        "naics_reference": "Digital Asset Treasury Coverage",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "net_floor_coverage",
+        "label": "Net Common SOTP Floor / Spot",
+        "value": 112.85,
+        "benchmark_range": "60% - 105% (1 / mNAV)",
+        "naics_reference": "Post-Senior-Claims Equity NAV",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "convertible_overhang",
+        "label": "Convertible Note Share Overhang",
+        "value": 6.68,
+        "benchmark_range": "0% - 15%",
+        "naics_reference": "Capital Structure / Convertibles",
+        "format": "percent",
+        "higher_is_better": false
+      }
+    ],
+    "revenue_segments": [],
+    "thesis": {
+      "bull": [
+        "851,305 BTC treasury reserve provides liquid institutional-scale Bitcoin leverage funded by long-dated low-coupon convertibles ($6.71B, 2028-2032).",
+        "USD cash reserve ($2.50B Q3 10-Q) buffers preferred dividend & debt coupon service without forced BTC sales.",
+        "High options implied volatility generates elevated covered-call & convertible-arbitrage yield opportunities."
+      ],
+      "bear": [
+        "$20.82B combined convertible debt and perpetual preferred liquidation claims sit senior to common equity.",
+        "GAAP operating income and EPS exhibit extreme fair-value sensitivity under ASU 2023-08 BTC mark-to-market accounting ($20.9B Q3 swing).",
+        "Ongoing ATM equity and preferred issuance introduce common dilution sensitivity relative to mNAV."
+      ]
+    },
+    "naics_benchmarks": [
+      {
+        "metric": "mNAV Premium / Discount to BTC Net Equity",
+        "peer_median": "1.00x",
+        "peer_range": "0.85x – 1.80x",
+        "note": "Spot / Net Bitcoin SOTP Floor per share tracks market capitalization relative to levered BTC NAV."
+      },
+      {
+        "metric": "Enterprise BI Software Gross Margin",
+        "peer_median": "72.0%",
+        "peer_range": "65.0% – 82.0%",
+        "note": "Legacy enterprise analytics division valued on TTM revenue multiple (excluding ASU 2023-08 BTC MTM gains)."
+      }
+    ]
+  }
+}

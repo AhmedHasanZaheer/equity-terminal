@@ -1,0 +1,352 @@
+{
+  "_meta": {
+    "source": "Local Ticker Manifest Configuration",
+    "source_url": "config/tickers/gme.json",
+    "fetched_at": "2026-11-30T17:48:49Z",
+    "filing_accession": null,
+    "formula_notes": null,
+    "status": "LIVE",
+    "stale_reason": null,
+    "last_attempted_at": null
+  },
+  "manifest": {
+    "ticker": "GME",
+    "name": "GameStop Corp.",
+    "exchange": "NYSE",
+    "cik": "0001326380",
+    "sic": "5734",
+    "naics": "449210",
+    "naics_label": "Electronics & Appliance Retailers",
+    "sector": "Consumer Cyclical / Specialty Retail & Treasury Holding",
+    "default_flagship": true,
+    "common_cusip": "36467W109",
+    "drs_disclosure": {
+      "shares": 66200000.0,
+      "as_of_filing": "FY25 Form 10-K (filed 2026-03-24)",
+      "filed_date": "2026-03-24",
+      "accession": "0001326380-26-000013",
+      "note": "Checked Q1/Q2 FY26 10-Qs (0001326380-26-000025 & 0001326380-26-000055): no newer common-share DRS count disclosed beyond FY25 Form 10-K."
+    },
+    "description": "Specialty omni-channel retailer of collectibles, video games, and pre-owned electronics operating alongside $4.70B pro-forma cash & securities (post-Sept 3 debt exchange), a 43.39M-share equity stake in eBay Inc., and a 4,710 BTC digital asset reserve.",
+    "sotp": {
+      "cash_tags": [
+        "CashAndCashEquivalentsAtCarryingValue",
+        "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+      ],
+      "marketable_securities_tags": [
+        "MarketableSecuritiesCurrent",
+        "MarketableSecuritiesNoncurrent"
+      ],
+      "post_filing_cash_adjustment_usd": -358400000.0,
+      "post_filing_cash_note": "Cash paid on Sept 3, 2026 under amended Exchange Agreements to retire $1.4B par Convertible Senior Notes alongside 55.5M shares (Q2 10-Q Note 15 & 8-K 0001326380-26-000046).",
+      "default_capital_structure": "pro_forma",
+      "live_assets": [
+        {
+          "id": "ebay_stake",
+          "label": "eBay Inc. Equity Stake (EBAY)",
+          "asset_type": "equity",
+          "quote_symbol": "EBAY",
+          "units_fallback": 43390383.0,
+          "carrying_fallback_usd": 4946900000.0,
+          "xbrl_carrying_tag": "EquitySecuritiesFVNINoncurrent",
+          "xbrl_units_tag": null,
+          "filing_accession": "0001326380-26-000055",
+          "notes": "Exact 43,390,383 shares (~9.8% stake) per Q2 FY26 10-Q Note 10 (39,046,658 settled Put/Call Pairs + 4,343,725 open-market shares), carried at $4,946.9M on Aug 1, 2026 and marked live to EBAY quote."
+        },
+        {
+          "id": "btc_treasury",
+          "label": "Bitcoin Treasury Reserve (4,710 BTC)",
+          "asset_type": "crypto",
+          "quote_symbol": "BTC-USD",
+          "units_fallback": 4710.0,
+          "carrying_fallback_usd": 294100000.0,
+          "xbrl_carrying_tag": null,
+          "xbrl_units_tag": null,
+          "filing_accession": "0001326380-26-000055",
+          "notes": "4,710 BTC total economic exposure (4,709 BTC pledged to Coinbase Credit as Digital assets receivable at $294.1M + 1.0 unpledged BTC at $0.1M per Q2 FY26 10-Q Note 11). Note: 2,000 BTC carry written $70,000 covered calls."
+        }
+      ],
+      "debt_items": [
+        {
+          "id": "conv_2030",
+          "label": "0.00% Convertible Senior Notes due 2030",
+          "xbrl_tags": [
+            "LongTermNotesPayable",
+            "ConvertibleDebt"
+          ],
+          "par_value_usd": 1500000000.0,
+          "carrying_value_fallback_usd": 1485600000.0,
+          "post_filing_adjustment_usd": -400000000.0,
+          "post_filing_carrying_adjustment_usd": -396200000.0,
+          "coupon_pct": 0.0,
+          "maturity_date": "2030-04-01",
+          "put_date": "2028-04-03",
+          "call_date": "2028-04-06",
+          "conversion_rate": 33.497,
+          "conversion_price": 29.85,
+          "cusip_or_ref": "144A: 36467WAD1 / Reg: 36467WAE9",
+          "edgar_url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638025000022/wkprojectrocket-indenturec.htm",
+          "post_filing_note": "$400M par exchanged on Sept 3, 2026 (leaving $1,100M par outstanding; initial conversion rate 33.4970 sh/$1,000 = $29.85/sh).",
+          "filing_accession": "0001326380-25-000022"
+        },
+        {
+          "id": "conv_2032",
+          "label": "0.00% Convertible Senior Notes due 2032",
+          "xbrl_tags": [
+            "LongTermNotesPayable",
+            "ConvertibleDebt"
+          ],
+          "par_value_usd": 2700000000.0,
+          "carrying_value_fallback_usd": 2682200000.0,
+          "post_filing_adjustment_usd": -1000000000.0,
+          "post_filing_carrying_adjustment_usd": -993400000.0,
+          "coupon_pct": 0.0,
+          "maturity_date": "2032-06-15",
+          "put_date": "2028-12-15",
+          "call_date": "2029-06-20",
+          "conversion_rate": 34.5872,
+          "conversion_price": 28.91,
+          "cusip_or_ref": "144A: 36467WAF6 / Reg: 36467WAG4",
+          "edgar_url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638025000055/projectwee-indenture.htm",
+          "post_filing_note": "$1,000M par exchanged on Sept 3, 2026 (leaving $1,700M par outstanding; initial conversion rate 34.5872 sh/$1,000 = $28.91/sh). Note: 59.15M $32 GME WS warrants expired worthless Oct 30, 2026 (8-K 0001326380-26-000064).",
+          "filing_accession": "0001326380-25-000055"
+        }
+      ],
+      "opco": {
+        "label": "Core Retail & Collectibles OpCo",
+        "metric": "operating_income_ttm",
+        "default_multiple": 6.0,
+        "min_multiple": 0.0,
+        "max_multiple": 15.0,
+        "liquidation_floor_multiple": 0.0
+      },
+      "share_count": {
+        "dei_tag": "EntityCommonStockSharesOutstanding",
+        "basic_tag": "CommonStockSharesOutstanding",
+        "diluted_tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+      }
+    },
+    "revenue_segments": [
+      {
+        "name": "Collectibles & Trading Cards",
+        "revenue_usd": 356300000.0,
+        "period_label": "Q2 FY26 (3M ended 2026-08-01)",
+        "filing_accession": "0001326380-26-000055"
+      },
+      {
+        "name": "Video Games & Software",
+        "revenue_usd": 263200000.0,
+        "period_label": "Q2 FY26 (3M ended 2026-08-01)",
+        "filing_accession": "0001326380-26-000055"
+      },
+      {
+        "name": "Pre-Owned & Refurbished",
+        "revenue_usd": 170700000.0,
+        "period_label": "Q2 FY26 (3M ended 2026-08-01)",
+        "filing_accession": "0001326380-26-000055"
+      }
+    ],
+    "thesis": {
+      "bull": [
+        "Pro-forma net liquid asset coverage (~$9.9B cash, securities, 43.39M EBAY shares & 4,710 BTC vs $2.8B par 0% debt) anchors hard SOTP downside floor.",
+        "Collectibles mix surged to 45.1% of Q2 FY26 revenue ($356.3M vs $227.6M YoY), lifting gross margin to 43.7% and TTM operating income to ~$480M.",
+        "Sept 3, 2026 exchange retired $1.4B of 0% convertible debt, cutting April/Dec 2028 put wall risk by one-third with zero interest drag on remaining $2.8B notes.",
+        "Repeated open-market insider purchases by Chairman/CEO Ryan Cohen (Form 4s at $24.41–$27.00) signal direct capital-allocation alignment."
+      ],
+      "bear": [
+        "Legacy physical video game sales declined 46.8% YoY in Q2 ($263.2M vs $494.6M) as digital downloads structurally shrink software foot traffic.",
+        "Equity portfolio concentration risk: ~$4.92B (~37% of market cap) is tied to a single 9.8% stake in eBay Inc. following a rejected $125/sh takeover proposal.",
+        "Remaining $2.8B convertible notes carry twin 2028 cash put dates (Apr 3 & Dec 15, 2028) if stock remains below ~$28.91–$29.85 conversion triggers.",
+        "4,709 BTC pledged as Coinbase Credit collateral (with 2,000 BTC capped at $70k calls) introduce mark-to-market non-operating earnings volatility."
+      ]
+    },
+    "naics_benchmarks": [
+      {
+        "metric": "Gross Margin %",
+        "peer_median": "28.5%",
+        "peer_range": "25.0% – 34.0%",
+        "note": "NAICS 449210 specialty consumer electronics & hobby retail median; GME collectibles mix lifted Q2 margin above 43%."
+      },
+      {
+        "metric": "Operating (EBIT) Margin %",
+        "peer_median": "4.2%",
+        "peer_range": "2.0% – 6.5%",
+        "note": "Post-store-rationalization SG&A cuts expanded GME TTM operating margin above traditional brick-and-mortar peers."
+      },
+      {
+        "metric": "Net Cash & Liquid Assets / Market Cap",
+        "peer_median": "8.0%",
+        "peer_range": "-15% – +20%",
+        "note": "GME trades as a hybrid holding company with ~53% of market cap backed by pro-forma net cash & marketable/equity holdings."
+      },
+      {
+        "metric": "Net Debt / TTM EBIT",
+        "peer_median": "1.8x",
+        "peer_range": "0.5x – 3.0x",
+        "note": "Negative net debt (net cash position of ~$7.1B pro-forma after $2.8B 0% convertible notes)."
+      }
+    ],
+    "sector_kpis": [
+      {
+        "id": "gross_margin",
+        "label": "TTM Gross Margin",
+        "formula_key": "gross_margin_pct",
+        "benchmark_range": "26.0% - 34.0%",
+        "naics_reference": "NAICS 449210 Specialty Retail",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "operating_margin",
+        "label": "TTM Operating Margin",
+        "formula_key": "operating_margin_pct",
+        "benchmark_range": "2.0% - 6.0%",
+        "naics_reference": "NAICS 449210 Specialty Retail",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "cash_investments_pct_mcap",
+        "label": "Gross Cash & Investments / Market Cap",
+        "formula_key": "gross_assets_pct_mcap",
+        "benchmark_range": "10% - 25% (Retail Peer Median)",
+        "naics_reference": "Holding-Co / Treasury Coverage",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "net_floor_coverage",
+        "label": "SOTP Floor / Spot Price",
+        "formula_key": "sotp_to_spot_pct",
+        "benchmark_range": "75% - 105% Downside Floor",
+        "naics_reference": "Balance Sheet Support",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "convertible_overhang",
+        "label": "If-Converted / DEI Share Overhang",
+        "formula_key": "dilution_overhang_pct",
+        "benchmark_range": "0% - 20%",
+        "naics_reference": "Capital Structure / Convertibles",
+        "format": "percent",
+        "higher_is_better": false
+      }
+    ],
+    "earnings": {
+      "next_earnings_date": "2026-12-08",
+      "fiscal_quarter_label": "Q3 FY26",
+      "consensus_eps": 0.3,
+      "consensus_revenue_usd": 771620000.0,
+      "source_note": "Estimated Q3 FY26 release Dec 8, 2026; consensus EPS $0.30 / $771.62M revenue baseline (yfinance tracks 2-analyst average $0.37 EPS / $771.62M revenue)."
+    },
+    "analyst_coverage": {
+      "consensus_rating": "Buy / Speculative Re-Rating",
+      "target_mean_usd": 33.0,
+      "target_low_usd": 33.0,
+      "target_high_usd": 33.0,
+      "analyst_count": 2,
+      "notable_calls": [
+        {
+          "firm": "Needham & Company",
+          "rating": "Buy",
+          "target_usd": 33.0,
+          "date": "2026-11",
+          "note": "Constructive on collectibles pivot (~45% Q2 revenue mix), Power Packs traction, and ~22% adjusted EBITDA margin trajectory."
+        },
+        {
+          "firm": "StoneX",
+          "rating": "Initiated Coverage",
+          "target_usd": null,
+          "date": "2026-11",
+          "note": "Highlighted balance-sheet asset backing ($9.9B pro-forma cash & investments) and high-margin trading card transformation."
+        }
+      ],
+      "source": "yfinance Analyst Summary + Nov 2026 Broker Initiations",
+      "source_url": "https://finance.yahoo.com/quote/GME",
+      "updated_at": "2026-11-28"
+    },
+    "supply_chain_shield": {
+      "title": "Collectibles Circular Supply Chain & Tariff Shield",
+      "summary": "Trading cards, PSA grading, and domestic pre-owned/Power Pack loops insulate nearly half of GME's revenue from cross-border manufacturing tariffs compared to hardware-heavy electronics peers.",
+      "factors": [
+        {
+          "category": "Domestic Collectibles & Grading Loop",
+          "exposure_level": "SHIELDED",
+          "detail": "Secondary-market trading card buybacks, PSA submissions, and domestic Power Pack digital-physical fulfillment (~45.1% Q2 sales) require minimal overseas factory imports.",
+          "source": "Q2 FY26 Form 10-Q (0001326380-26-000055)"
+        },
+        {
+          "category": "Console Hardware & Branded Accessories",
+          "exposure_level": "MODERATE",
+          "detail": "New gaming consoles and imported controllers remain subject to supplier tariff pass-throughs, though declining share of mix caps consolidated margin impact.",
+          "source": "GameStop Form 10-K/10-Q Risk Disclosures"
+        },
+        {
+          "category": "Store Footprint & Inventory Turns",
+          "exposure_level": "LOW",
+          "detail": "Multi-year store rationalization cut European/underperforming leases and trimmed fixed overhead, expanding TTM operating margin above NAICS 449210 peer medians.",
+          "source": "Q2 FY26 Form 10-Q XBRL Filings"
+        },
+        {
+          "category": "Non-Operating Equity & BTC Treasury Holdings",
+          "exposure_level": "MODERATE",
+          "detail": "$4.92B EBAY stake and 4,710 BTC reserve decouple corporate intrinsic value from physical retail freight & supply chain cycles.",
+          "source": "Q2 FY26 10-Q Notes 10 & 11"
+        }
+      ],
+      "vendors": [
+        {
+          "name": "Collectors Universe / PSA",
+          "role": "Trading Card Authentication & Grading Partner",
+          "concentration_risk": "HIGH",
+          "region": "Domestic (USA)",
+          "source": "GameStop Collectibles Program & Form 10-K"
+        },
+        {
+          "name": "Nintendo / Sony / Microsoft",
+          "role": "First-Party Hardware & Console OEM Allocation",
+          "concentration_risk": "HIGH",
+          "region": "Japan / USA / Global",
+          "source": "FY25 Form 10-K Risk Factors"
+        },
+        {
+          "name": "Coinbase Custody / Coinbase Credit",
+          "role": "BTC Institutional Custody & Pledged Reserve",
+          "concentration_risk": "MODERATE",
+          "region": "Domestic (USA)",
+          "source": "Q2 FY26 Form 10-Q Note 11"
+        },
+        {
+          "name": "Natasha / Domestic Third-Party Distributors",
+          "role": "Licensed Pop-Culture & Accessory Wholesale",
+          "concentration_risk": "LOW",
+          "region": "North America / Asia",
+          "source": "GameStop Form 10-K Disclosures"
+        }
+      ],
+      "footprint_metrics": [
+        {
+          "label": "US & International Stores",
+          "value": "~2,325 Active Stores",
+          "note": "Post-rationalization retail footprint focused on profitable domestic clusters & collectibles hubs",
+          "source": "FY25 Form 10-K"
+        },
+        {
+          "label": "Collectibles Revenue Share",
+          "value": "45.1% of Q2 Sales",
+          "note": "Primary gross-margin engine insulated from direct console OEM hardware compression",
+          "source": "Q2 FY26 Form 10-Q"
+        },
+        {
+          "label": "Computershare DRS",
+          "value": "66.2M Shares",
+          "note": "Registered holder count per FY25 Form 10-K (no update in Q1/Q2 FY26 10-Q)",
+          "source": "0001326380-26-000013"
+        }
+      ],
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000055",
+      "updated_at": "2026-11-28"
+    }
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "_meta": {
+    "source": "Yahoo Finance RSS + SEC EDGAR Filings",
+    "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AAPL&region=US&lang=en-US",
+    "fetched_at": "2026-11-30T17:49:11Z",
+    "filing_accession": "0001140361-26-045775",
+    "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
+    "status": "LIVE",
+    "stale_reason": null,
+    "last_attempted_at": null
+  },
+  "data": [
+    {
+      "id": "rss-15-21564",
+      "published_at": "2026-11-30T16:47:01Z",
+      "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/11/30/microsoft-has-grown-its-dividend-over-650-since-2009-these-3-tech-stocks-keep-paying-more/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-0-54318",
+      "published_at": "2026-11-30T16:03:00Z",
+      "title": "Sports Technology - Global Strategic Business Report 2026: Capitalize on 18.7% CAGR and a US$57.5 Billion Market by 2032; Benchmark Apple, Cisco, IBM, Adidas AG and Samsung",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/articles/sports-technology-global-strategic-business-160300021.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-59563",
+      "published_at": "2026-11-30T16:01:18Z",
+      "title": "Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/m/b0aceaba-ba67-31c1-ae38-35e1ddf65e44/apple%2C-amgen-lead-5-dow-jones.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-53117",
+      "published_at": "2026-11-30T15:53:51Z",
+      "title": "Citi’s Top Global Smartphone Stocks to Watch in a Downcycle",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/citi-top-global-smartphone-stocks-155351684.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-31086",
+      "published_at": "2026-11-30T15:43:00Z",
+      "title": "Global Hybrid Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 17.5% CAGR Through 2030 as NVIDIA, AMD, Intel, Apple and Arm Accelerate AI, Edge and Cloud Computing",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/ai/articles/global-hybrid-graphics-processing-unit-154300178.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-82661",
+      "published_at": "2026-11-30T15:36:00Z",
+      "title": "Advanced RISC Machine (ARM) Microprocessor Global Market Report 2026 | Capitalize on AI, Edge and Data Centers as Arm, NVIDIA, Qualcomm and Apple Target $19.89B by 2030",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/articles/advanced-risc-machine-arm-microprocessor-153600641.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-93315",
+      "published_at": "2026-11-30T15:22:10Z",
+      "title": "Micron Soars 7% as Memory Rebound Extends: KB Securities Says AI Demand Is “Still Being Underestimated”",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/micron-soars-7-as-memory-rebound-extends-kb-securities-says-ai-demand-is-still-being-underestimated?ref=yahoofinance&tlnk=yf-261130-g7v63cvw&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-17-80733",
+      "published_at": "2026-11-30T15:11:00Z",
+      "title": "Can Qualcomm Keep Paying More Than It Brings In?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.trefis.com/stock/qcom/articles/629728/can-qualcomm-keep-paying-more-than-it-brings-in/2026-11-30?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-503",
+      "published_at": "2026-11-30T14:55:00Z",
+      "title": "Postmedia Announces Partnership with Apple for Siri AI",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/ai/articles/postmedia-announces-partnership-apple-siri-145500112.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-31439",
+      "published_at": "2026-11-30T14:35:00Z",
+      "title": "USA TODAY Co. Announces Partnership With Apple to Integrate News Content Into Siri AI",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/media-advertising/articles/usa-today-co-announces-partnership-143500257.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-7-55095",
+      "published_at": "2026-11-30T14:17:01Z",
+      "title": "Is Apple Stock Still a Buy After Its 32% Run?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/11/30/is-stock-still-a-buy-after-its-run/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-8-78853",
+      "published_at": "2026-11-30T14:11:52Z",
+      "title": "What Has Apple Stopped Talking About?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.trefis.com/stock/aapl/articles/629737/what-has-apple-stopped-talking-about/2026-11-30?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-9-95461",
+      "published_at": "2026-11-30T14:11:43Z",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/ai/articles/next-gen-cpu-startup-nuvacore-141143202.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-10-34281",
+      "published_at": "2026-11-30T14:08:31Z",
+      "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That’s a Problem for Qualcomm",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/qualcomm-stock-apple-smartphone-share-memory-costs?ref=yahoofinance&tlnk=yf-261130-wghwmw3g&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-11-76279",
+      "published_at": "2026-11-30T13:00:04Z",
+      "title": "Ex-Apple veterans hit $2.2B valuation with backing from Arm for AI chip startup",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-12-18424",
+      "published_at": "2026-11-30T13:00:02Z",
+      "title": "Apple Inc. (AAPL) is Attracting Investor Attention: Here is What You Should Know",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-inc-aapl-attracting-investor-130002579.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-18-4713",
+      "published_at": "2026-11-30T13:00:00Z",
+      "title": "20 years in the fight against AIDS: Apple unveils all-new (RED) collection of products",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/healthcare/articles/20-years-fight-against-aids-130000785.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-13-74235",
+      "published_at": "2026-11-30T12:56:21Z",
+      "title": "Apple Revenue Rose 12%, but the Stock Gained 32%. What Has to Go Right Next?",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-revenue-rose-12-stock-125621047.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-14-3200",
+      "published_at": "2026-11-30T10:40:02Z",
+      "title": "SK hynix Is Growing More Than 10 Times Faster Than Apple. But Which Stock Is the Better Buy for 2027?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/coverage/better-buy/2026/11/30/sk-hynix-is-growing-more-than-10-times-faster-than-apple-but-which-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "sec-0001140361-26-045775",
+      "published_at": "2026-11-25T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-045775)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126045775/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-11-24"
+    },
+    {
+      "id": "sec-0001140361-26-044952",
+      "published_at": "2026-11-19T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-044952)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126044952/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-11-17"
+    },
+    {
+      "id": "sec-0001140361-26-044773",
+      "published_at": "2026-11-18T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-044773)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126044773/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-11-16"
+    },
+    {
+      "id": "sec-0001140361-26-043484",
+      "published_at": "2026-11-12T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-043484)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126043484/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-11-10"
+    },
+    {
+      "id": "sec-0001140361-26-042798",
+      "published_at": "2026-11-09T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001140361-26-042798)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm",
+      "summary": "Report date: 2026-11-05"
+    },
+    {
+      "id": "sec-0001140361-26-042149",
+      "published_at": "2026-11-05T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-042149)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042149/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-11-03"
+    },
+    {
+      "id": "sec-0000320193-26-000026",
+      "published_at": "2026-11-03T20:00:00Z",
+      "title": "Form 10-K: SEC Form 10-K (0000320193-26-000026)",
+      "tag": "Earnings",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "summary": "Report date: 2026-09-26"
+    },
+    {
+      "id": "sec-0000320193-26-000024",
+      "published_at": "2026-11-02T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0000320193-26-000024)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm",
+      "summary": "Report date: 2026-11-02"
+    },
+    {
+      "id": "sec-0001140361-26-041201",
+      "published_at": "2026-10-29T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-041201)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126041201/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-10-27"
+    },
+    {
+      "id": "sec-0001140361-26-040540",
+      "published_at": "2026-10-22T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-040540)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126040540/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-10-20"
+    },
+    {
+      "id": "sec-0001140361-26-040127",
+      "published_at": "2026-10-19T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-040127)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126040127/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-10-15"
+    },
+    {
+      "id": "sec-0001140361-26-040126",
+      "published_at": "2026-10-19T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-040126)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126040126/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-10-15"
+    },
+    {
+      "id": "sec-0001140361-26-039785",
+      "published_at": "2026-10-15T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-039785)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126039785/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-10-13"
+    },
+    {
+      "id": "sec-0001140361-26-039158",
+      "published_at": "2026-10-08T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-039158)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126039158/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-10-06"
+    },
+    {
+      "id": "sec-0001140361-26-038674",
+      "published_at": "2026-10-05T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-038674)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126038674/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-10-01"
+    },
+    {
+      "id": "sec-0001140361-26-038672",
+      "published_at": "2026-10-05T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-038672)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126038672/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-10-01"
+    },
+    {
+      "id": "sec-0001140361-26-038669",
+      "published_at": "2026-10-05T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-038669)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126038669/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-10-01"
+    },
+    {
+      "id": "sec-0001140361-26-038667",
+      "published_at": "2026-10-05T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-038667)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126038667/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-10-01"
+    },
+    {
+      "id": "sec-0001140361-26-038307",
+      "published_at": "2026-10-01T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-038307)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126038307/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-09-29"
+    },
+    {
+      "id": "sec-0001140361-26-038028",
+      "published_at": "2026-09-29T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-038028)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126038028/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-09-27"
+    }
+  ]
+}

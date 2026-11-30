@@ -1,0 +1,365 @@
+{
+  "_meta": {
+    "source": "Yahoo Finance RSS + SEC EDGAR Filings",
+    "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GME&region=US&lang=en-US",
+    "fetched_at": "2026-11-30T17:48:59Z",
+    "filing_accession": "0001326380-26-000071",
+    "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
+    "status": "LIVE",
+    "stale_reason": null,
+    "last_attempted_at": null
+  },
+  "data": [
+    {
+      "id": "rss-15-98534",
+      "published_at": "2026-11-29T15:00:00Z",
+      "title": "From SpaceX to Jersey Mike’s, companies are finally taking retail investors seriously",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-jersey-mike-companies-finally-150000418.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-0-8397",
+      "published_at": "2026-11-25T23:11:00Z",
+      "title": "Roaring Kitty Redux",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/m/fe028813-b94f-3e63-915d-77db54e5b655/roaring-kitty-redux.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-10498",
+      "published_at": "2026-11-25T21:45:02Z",
+      "title": "GameStop (GME) Dips More Than Broader Market: What You Should Know",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-dips-more-broader-214502231.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "sec-0001326380-26-000071",
+      "published_at": "2026-11-25T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001326380-26-000071)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000071/gme-20261124.htm",
+      "summary": "Report date: 2026-11-24"
+    },
+    {
+      "id": "rss-1-6956",
+      "published_at": "2026-11-25T15:12:32Z",
+      "title": "Does GameStop (GME) Stock Look Cheap For Its Cash Flow?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/does-gamestop-gme-stock-look-151232465.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-74317",
+      "published_at": "2026-11-25T14:09:40Z",
+      "title": "Will Buy Coverage Change GameStop Stock Narrative",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/buy-coverage-change-gamestop-stock-140940994.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-83710",
+      "published_at": "2026-11-25T12:54:29Z",
+      "title": "GameStop Tops Amazon in Stock Ratings Ahead of Holiday Season",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-tops-amazon-stock-ratings-125429295.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-28533",
+      "published_at": "2026-11-25T00:07:50Z",
+      "title": "Jim Cramer Says GameStop’s Turnaround Plan “Actually Works.” Should You Buy?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/11/24/jim-cramer-says-gamestops-turnaround-plan-actually-works-should-you-buy/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-14679",
+      "published_at": "2026-11-24T22:48:12Z",
+      "title": "Needham Says GameStop Is More Than a Meme Stock Now—and Sees 20% Upside",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/needham-says-gamestop-more-meme-224812161.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-92197",
+      "published_at": "2026-11-24T21:24:00Z",
+      "title": "GameStop Stock (GME) Has 4 Reasons to Rally Beyond Its Meme-Stock Fame",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-stock-gme-4-reasons-212400878.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-7-86589",
+      "published_at": "2026-11-24T19:58:07Z",
+      "title": "GME Stock Alert: GameStop Just Scored a New 'Buy' Rating",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.barchart.com/story/news/8991092/gme-stock-alert-gamestop-just-scored-a-new-buy-rating?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-8-83778",
+      "published_at": "2026-11-24T15:10:00Z",
+      "title": "Needham Starts GameStop at Buy, Says It's More Than a Meme Stock",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.cryptoprowl.com/releases/needham-starts-gamestop-at-buy-says-its-more-than-a-meme-stock-8051?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-9-29569",
+      "published_at": "2026-11-24T14:48:15Z",
+      "title": "Micron downgraded, GameStop initiated: Wall Street's top analyst calls",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/snap-upgraded-pinterest-downgrade-wall-135144855.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-10-69748",
+      "published_at": "2026-11-24T12:29:17Z",
+      "title": "Needham Initiates GameStop At ‘Buy’ — Says Collectibles Push And Improved Profitability Could Unlock Upside For GME",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/needham-initiates-game-stop-at-buy-says-collectibles-push-and-improved-profitability-could-unlock-upside-for-gme/cNbsIUDR9k0?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-17-48330",
+      "published_at": "2026-11-23T23:10:02Z",
+      "title": "Central Garden (CENTA) Reports Q4 Loss, Lags Revenue Estimates",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/central-garden-centa-reports-q4-231002162.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-18-70051",
+      "published_at": "2026-11-23T13:30:02Z",
+      "title": "Wall Street Analysts See GameStop (GME) as a Buy: Should You Invest?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-gamestop-133002287.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-11-73554",
+      "published_at": "2026-11-23T05:17:44Z",
+      "title": "GME Stock Heads For A Green Month: Wall Street Reportedly Sees A New Growth Story Beyond The Meme-Stock Hype",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/gme-stock-wall-street-collectible-gta-sales-meme-stock-hype/cNbYpBxR9SB?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-12-38167",
+      "published_at": "2026-11-23T03:01:39Z",
+      "title": "Nasdaq, Dow, S&P 500 Futures Jump Nearly 2% After Brutal Tech Selloff Last Week: GME, JNJ, ALNY, GAP In Focus",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/stock-market-today-nasdaq-dow-futures-rise-ai-selloff-gme-jnj-stocks/cNbYVFiR9ST?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-13-36544",
+      "published_at": "2026-11-19T23:01:05Z",
+      "title": "S&P 500, Nasdaq, Dow End Lower As Anthropic Trading Debut Fails To Provide Adequate Confidence —  ANT, META, AAPL, GME In Focus",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-end-lower-as-anthropic-trading-debut-fails-to-provide-adequate-confidence/cNbio2mR90v?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-14-58437",
+      "published_at": "2026-11-19T21:45:03Z",
+      "title": "GameStop (GME) Rises As Market Takes a Dip: Key Facts",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-rises-market-takes-214503694.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "sec-0001326380-26-000064",
+      "published_at": "2026-10-19T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001326380-26-000064)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000064/gme-20261019.htm",
+      "summary": "Report date: 2026-10-19"
+    },
+    {
+      "id": "sec-0001990547-26-000025",
+      "published_at": "2026-10-13T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001990547-26-000025)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000199054726000025/xslF345X06/wk-form4_1791940906.xml",
+      "summary": "Report date: 2026-10-12"
+    },
+    {
+      "id": "sec-0000921895-26-002784",
+      "published_at": "2026-10-13T20:00:00Z",
+      "title": "Form 4: OWNERSHIP DOCUMENT (0000921895-26-002784)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000092189526002784/xslF345X06/form413177018_10132026.xml",
+      "summary": "Report date: 2026-10-13"
+    },
+    {
+      "id": "sec-0001990547-26-000023",
+      "published_at": "2026-10-05T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001990547-26-000023)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000199054726000023/xslF345X06/wk-form4_1791242243.xml",
+      "summary": "Report date: 2026-10-01"
+    },
+    {
+      "id": "sec-0001981001-26-000027",
+      "published_at": "2026-10-05T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001981001-26-000027)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000198100126000027/xslF345X06/wk-form4_1791242216.xml",
+      "summary": "Report date: 2026-10-01"
+    },
+    {
+      "id": "sec-0000921895-26-002719",
+      "published_at": "2026-10-02T20:00:00Z",
+      "title": "Form 4: OWNERSHIP DOCUMENT (0000921895-26-002719)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000092189526002719/xslF345X06/form413177018_10022026.xml",
+      "summary": "Report date: 2026-10-02"
+    },
+    {
+      "id": "sec-0001822293-26-000002",
+      "published_at": "2026-10-01T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001822293-26-000002)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000182229326000002/xslF345X06/wk-form4_1790902546.xml",
+      "summary": "Report date: 2026-10-01"
+    },
+    {
+      "id": "sec-0000921895-26-002670",
+      "published_at": "2026-09-29T20:00:00Z",
+      "title": "Form 4: OWNERSHIP DOCUMENT (0000921895-26-002670)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000092189526002670/xslF345X06/form413177gme_09292026.xml",
+      "summary": "Report date: 2026-09-29"
+    },
+    {
+      "id": "sec-0001840485-26-000008",
+      "published_at": "2026-09-21T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001840485-26-000008)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000184048526000008/xslF345X06/wk-form4_1790038915.xml",
+      "summary": "Report date: 2026-09-21"
+    },
+    {
+      "id": "sec-0000921895-26-002608",
+      "published_at": "2026-09-21T20:00:00Z",
+      "title": "Form 4: OWNERSHIP DOCUMENT (0000921895-26-002608)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000092189526002608/xslF345X06/form413177gme_09212026.xml",
+      "summary": "Report date: 2026-09-21"
+    },
+    {
+      "id": "sec-0001840485-26-000006",
+      "published_at": "2026-09-10T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001840485-26-000006)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000184048526000006/xslF345X06/wk-form4_1789078537.xml",
+      "summary": "Report date: 2026-09-10"
+    },
+    {
+      "id": "sec-0000921895-26-002531",
+      "published_at": "2026-09-10T20:00:00Z",
+      "title": "Form 4: OWNERSHIP DOCUMENT (0000921895-26-002531)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000092189526002531/xslF345X06/form413177gme_09102026.xml",
+      "summary": "Report date: 2026-09-10"
+    },
+    {
+      "id": "sec-0001840480-26-000002",
+      "published_at": "2026-09-09T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001840480-26-000002)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000184048026000002/xslF345X06/wk-form4_1788992258.xml",
+      "summary": "Report date: 2026-09-09"
+    },
+    {
+      "id": "sec-0001326380-26-000055",
+      "published_at": "2026-09-09T20:00:00Z",
+      "title": "Form 10-Q: SEC Form 10-Q (0001326380-26-000055)",
+      "tag": "Earnings",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000055/gme-20260801.htm",
+      "summary": "Report date: 2026-08-01"
+    },
+    {
+      "id": "sec-0001868288-26-000004",
+      "published_at": "2026-09-08T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001868288-26-000004)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000186828826000004/xslF345X06/wk-form4_1788905495.xml",
+      "summary": "Report date: 2026-09-08"
+    },
+    {
+      "id": "sec-0001326380-26-000050",
+      "published_at": "2026-09-08T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001326380-26-000050)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000050/gme-20260908.htm",
+      "summary": "Report date: 2026-09-08"
+    },
+    {
+      "id": "sec-0001326380-26-000046",
+      "published_at": "2026-08-31T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001326380-26-000046)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000046/gme-20260831.htm",
+      "summary": "Report date: 2026-08-31"
+    },
+    {
+      "id": "sec-0001326380-26-000042",
+      "published_at": "2026-08-03T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001326380-26-000042)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000042/gme-20260802.htm",
+      "summary": "Report date: 2026-08-02"
+    },
+    {
+      "id": "sec-0001326380-26-000038",
+      "published_at": "2026-07-08T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001326380-26-000038)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000038/gme-20260707.htm",
+      "summary": "Report date: 2026-07-07"
+    }
+  ]
+}

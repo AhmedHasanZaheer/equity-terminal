@@ -1,0 +1,240 @@
+{
+  "ticker": "NVDA",
+  "name": "NVIDIA Corporation",
+  "exchange": "NASDAQ",
+  "cik": "0001045810",
+  "sic": "3674",
+  "naics": "334413",
+  "naics_label": "Semiconductor and Related Device Manufacturing",
+  "sector": "Technology / AI Compute & Semiconductors",
+  "default_flagship": false,
+  "description": "Accelerated computing and AI data-center platform leader powering hyperscale, sovereign AI, and enterprise inference clusters via Blackwell Ultra and Vera Rubin architectures.",
+  "sotp": {
+    "cash_tags": [
+      "CashAndCashEquivalentsAtCarryingValue",
+      "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+    ],
+    "marketable_securities_tags": [
+      "AvailableForSaleSecuritiesDebtSecurities",
+      "MarketableSecuritiesCurrent",
+      "DebtSecuritiesCurrent"
+    ],
+    "post_filing_cash_adjustment_usd": 0,
+    "default_capital_structure": "reported",
+    "live_assets": [],
+    "debt_items": [
+      {
+        "id": "nvda_term_debt_noncurrent",
+        "label": "Long-Term Debt (Non-Current)",
+        "xbrl_tags": ["LongTermDebtNoncurrent", "LongTermDebt"],
+        "par_value_usd": null,
+        "conversion_price": null,
+        "post_filing_adjustment_usd": 0
+      },
+      {
+        "id": "nvda_term_debt_current",
+        "label": "Current Maturities of Long-Term Debt",
+        "xbrl_tags": ["LongTermDebtCurrent", "DebtCurrent"],
+        "par_value_usd": null,
+        "conversion_price": null,
+        "post_filing_adjustment_usd": 0
+      }
+    ],
+    "opco": {
+      "label": "AI Data Center & Accelerated Compute OpCo",
+      "metric": "operating_income_ttm",
+      "default_multiple": 24.0,
+      "min_multiple": 10.0,
+      "max_multiple": 45.0,
+      "liquidation_floor_multiple": 14.0
+    },
+    "share_count": {
+      "dei_tag": "EntityCommonStockSharesOutstanding",
+      "basic_tag": "CommonStockSharesOutstanding",
+      "diluted_tag": "WeightedAverageNumberOfDilutedSharesOutstanding"
+    }
+  },
+  "revenue_segments": [
+    {
+      "name": "Data Center — Hyperscale",
+      "revenue_usd": 49000000000,
+      "period_label": "Q2 FY27 10-Q (ended 2026-07-26)",
+      "filing_accession": "0001045810-26-000075"
+    },
+    {
+      "name": "Data Center — AI Clouds & Enterprise",
+      "revenue_usd": 40000000000,
+      "period_label": "Q2 FY27 10-Q (ended 2026-07-26)",
+      "filing_accession": "0001045810-26-000075"
+    },
+    {
+      "name": "Gaming, ProViz, Auto & Edge",
+      "revenue_usd": 7221000000,
+      "period_label": "Q2 FY27 10-Q (ended 2026-07-26)",
+      "filing_accession": "0001045810-26-000075"
+    }
+  ],
+  "thesis": {
+    "bull": [
+      "Q3 FY27 revenue reached $115.8B (+103% YoY) led by Blackwell Ultra deployment and early Vera Rubin NVL72 platform shipments.",
+      "Full-stack CUDA + NVLink + Spectrum-X networking ecosystem sustains ~75% consolidated gross margins and massive FCF generation.",
+      "$69.3B cash and marketable debt securities vs $33.4B total debt maintains a $36B net cash fortress."
+    ],
+    "bear": [
+      "Concentrated capex reliance on top hyperscalers creating cyclical digestion risk if AI ROI moderates.",
+      "Sole-source leading-edge foundry & CoWoS advanced packaging dependence on TSMC in Taiwan.",
+      "Export control restrictions eliminate Data Center compute access across restricted regions."
+    ]
+  },
+  "naics_benchmarks": [
+    {
+      "metric": "Gross Margin %",
+      "peer_median": "54.0%",
+      "peer_range": "45.0% – 76.0%",
+      "note": "NAICS 334413 semiconductor peers; NVIDIA full-stack Data Center platforms command ~75% gross margin."
+    },
+    {
+      "metric": "Operating (EBIT) Margin %",
+      "peer_median": "26.0%",
+      "peer_range": "18.0% – 66.0%",
+      "note": "Operating leverage pushed Q2 FY27 operating margin to 66.2% ($63.7B EBIT on $96.2B revenue)."
+    }
+  ],
+  "sector_kpis": [
+    {
+      "id": "gross_margin",
+      "label": "TTM Gross Margin",
+      "formula_key": "gross_margin_pct",
+      "benchmark_range": "70.0% - 76.0%",
+      "naics_reference": "NAICS 334413 AI Semiconductors",
+      "format": "percent",
+      "higher_is_better": true
+    },
+    {
+      "id": "operating_margin",
+      "label": "TTM Operating Margin",
+      "formula_key": "operating_margin_pct",
+      "benchmark_range": "58.0% - 68.0%",
+      "naics_reference": "NAICS 334413 AI Semiconductors",
+      "format": "percent",
+      "higher_is_better": true
+    },
+    {
+      "id": "cash_investments_pct_mcap",
+      "label": "Gross Cash & Debt Sec / Market Cap",
+      "formula_key": "gross_assets_pct_mcap",
+      "benchmark_range": "1% - 5%",
+      "naics_reference": "Balance Sheet Liquidity",
+      "format": "percent",
+      "higher_is_better": true
+    },
+    {
+      "id": "net_floor_coverage",
+      "label": "SOTP Valuation / Spot Price",
+      "formula_key": "sotp_to_spot_pct",
+      "benchmark_range": "80% - 135%",
+      "naics_reference": "EBIT Multiple Implied Value",
+      "format": "percent",
+      "higher_is_better": true
+    },
+    {
+      "id": "dilution_overhang",
+      "label": "Diluted / Basic Share Spread",
+      "formula_key": "dilution_overhang_pct",
+      "benchmark_range": "0% - 2%",
+      "naics_reference": "Capital Return & Dilution",
+      "format": "percent",
+      "higher_is_better": false
+    }
+  ],
+  "earnings": {
+    "next_earnings_date": "2027-02-24",
+    "fiscal_quarter_label": "Q4 FY27 (Est.)",
+    "consensus_eps": 2.88,
+    "consensus_revenue_usd": 130826074070,
+    "source_note": "Estimated Q4 FY27 release late Feb 2027 following Q3 FY27 8-K (Nov 2026); forward consensus via yfinance (59 analysts)."
+  },
+  "analyst_coverage": {
+    "consensus_rating": "Buy",
+    "target_mean_usd": 242.43,
+    "target_low_usd": 130.0,
+    "target_high_usd": 425.0,
+    "analyst_count": 59,
+    "notable_calls": [
+      {
+        "firm": "Wall Street Consensus (59 Analysts)",
+        "rating": "Buy",
+        "target_usd": 242.43,
+        "date": "2026-11",
+        "note": "Mean $242.43 target ($130 low / $425 high) reflecting Blackwell Ultra & Vera Rubin Data Center ramp."
+      }
+    ],
+    "source": "yfinance Analyst Consensus",
+    "source_url": "https://finance.yahoo.com/quote/NVDA",
+    "updated_at": "2026-11-28"
+  },
+  "supply_chain_shield": {
+    "title": "Foundry Capacity Lock & US Rack Integration Profile",
+    "summary": "High pricing power and multi-year CoWoS packaging commitments sustain margins, though reliance on Taiwan foundry nodes and export compliance remain structural risk variables.",
+    "factors": [
+      {
+        "category": "CUDA Software & Rack Architecture Pricing Power",
+        "exposure_level": "SHIELDED",
+        "detail": "Full-stack DGX/NVL72 rack optimization + CUDA lock-in enable clean input-cost pass-through without gross margin compression.",
+        "source": "Q2 FY27 Form 10-Q (0001045810-26-000075)"
+      },
+      {
+        "category": "US & North America System Assembly",
+        "exposure_level": "LOW",
+        "detail": "Growing US-based final rack integration and multi-region ODM assembly reduce finished-system import tariff exposure.",
+        "source": "FY26/FY27 SEC Filings"
+      },
+      {
+        "category": "Taiwan Foundry & CoWoS Packaging Concentration",
+        "exposure_level": "HIGH",
+        "detail": "Leading-edge GPU silicon and CoWoS-L interposers remain concentrated at TSMC facilities in Taiwan.",
+        "source": "Form 10-K/10-Q Risk Factors"
+      }
+    ],
+    "vendors": [
+      {
+        "name": "TSMC",
+        "role": "4nm/3nm Wafer Fabrication & CoWoS-L",
+        "concentration_risk": "HIGH",
+        "region": "Taiwan / US",
+        "source": "Q2 FY27 Form 10-Q"
+      },
+      {
+        "name": "SK Hynix / Micron / Samsung",
+        "role": "HBM3E & HBM4 Memory Supply",
+        "concentration_risk": "MODERATE",
+        "region": "South Korea / US",
+        "source": "Form 10-K Supply Disclosures"
+      },
+      {
+        "name": "Foxconn / Quanta / Supermicro",
+        "role": "Blackwell & Vera Rubin NVL72 Rack Integration",
+        "concentration_risk": "LOW",
+        "region": "US / Taiwan / Mexico",
+        "source": "Q2 FY27 Form 10-Q"
+      }
+    ],
+    "footprint_metrics": [
+      {
+        "label": "Data Center Mix",
+        "value": "92.5% ($89.0B Q2)",
+        "note": "Hyperscale $49B + AI Clouds/Enterprise $40B",
+        "source": "Q2 FY27 Form 10-Q"
+      },
+      {
+        "label": "Supply Model",
+        "value": "Fabless / Long-Term Purchase Commitments",
+        "note": "Multi-year CoWoS & HBM capacity reservations",
+        "source": "Q2 FY27 Form 10-Q"
+      }
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075",
+    "updated_at": "2026-11-30"
+  },
+  "common_cusip": "67066G104"
+}

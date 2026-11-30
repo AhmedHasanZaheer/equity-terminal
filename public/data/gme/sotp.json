@@ -1,0 +1,399 @@
+{
+  "_meta": {
+    "source": "Derived SOTP Engine (SEC XBRL + Live Market Quotes)",
+    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326380.json",
+    "fetched_at": "2026-11-30T17:48:52Z",
+    "filing_accession": "0001326380-26-000055",
+    "formula_notes": "SOTP Floor = (Cash + Marketable Sec + Live MTM Assets + OpCo EV - Debt) / Shares Outstanding.",
+    "status": "LIVE",
+    "stale_reason": null,
+    "last_attempted_at": null
+  },
+  "data": {
+    "ticker": "GME",
+    "spot_price": 25.57,
+    "shares_basis": "DEI Filing Cover Shares",
+    "shares_count": 504500990.0,
+    "dei_shares": 504500990.0,
+    "basic_shares": 449100000.0,
+    "diluted_shares": 592500000.0,
+    "if_converted_shares": 504500990.0,
+    "default_capital_structure": "pro_forma",
+    "post_filing_cash_adjustment_usd": -358400000.0,
+    "post_filing_cash_note": "Cash paid on Sept 3, 2026 under amended Exchange Agreements to retire $1.4B par Convertible Senior Notes alongside 55.5M shares (Q2 10-Q Note 15 & 8-K 0001326380-26-000046).",
+    "opco_metric_name": "operating_income_ttm",
+    "opco_metric_ttm_usd": 480000000.0,
+    "opco_default_multiple": 6.0,
+    "opco_min_multiple": 0.0,
+    "opco_max_multiple": 15.0,
+    "gross_assets_mtm_usd": 12584029307.23,
+    "gross_assets_carrying_usd": 12822900000.0,
+    "total_debt_par_usd": 4200000000.0,
+    "total_debt_adjusted_par_usd": 2800000000.0,
+    "total_debt_carrying_usd": 4167800000.0,
+    "total_debt_adjusted_usd": 2778200000.0,
+    "net_equity_mtm_usd": 9784029307.23,
+    "net_equity_carrying_usd": 10044700000.0,
+    "sotp_floor_mtm": 19.39,
+    "sotp_floor_carrying": 19.91,
+    "sotp_floor_post_exchange": 19.39,
+    "sotp_floor_pro_forma_par": 19.39,
+    "sotp_floor_pro_forma_carrying": 19.44,
+    "sotp_floor_reported_par": 19.47,
+    "sotp_floor_if_converted": 19.39,
+    "margin_of_safety_pct": -24.16,
+    "components": [
+      {
+        "id": "cash",
+        "label": "Cash & Cash Equivalents",
+        "category": "cash",
+        "units": null,
+        "unit_label": null,
+        "live_price": null,
+        "mtm_value_usd": 4854300000.0,
+        "carrying_value_usd": 4854300000.0,
+        "mtm_per_share": 9.622,
+        "carrying_per_share": 9.622,
+        "xbrl_tag": "CashAndCashEquivalentsAtCarryingValue",
+        "filing_accession": "0001326380-26-000055",
+        "quote_symbol": null,
+        "notes": "Unrestricted cash & cash equivalents from latest 10-Q/10-K balance sheet."
+      },
+      {
+        "id": "marketable_securities",
+        "label": "Marketable Securities",
+        "category": "marketable_securities",
+        "units": null,
+        "unit_label": null,
+        "live_price": null,
+        "mtm_value_usd": 206000000.0,
+        "carrying_value_usd": 206000000.0,
+        "mtm_per_share": 0.4083,
+        "carrying_per_share": 0.4083,
+        "xbrl_tag": "MarketableSecuritiesCurrent",
+        "filing_accession": "0001326380-26-000055",
+        "quote_symbol": null,
+        "notes": "Current & non-current marketable securities per SEC XBRL."
+      },
+      {
+        "id": "ebay_stake",
+        "label": "eBay Inc. Equity Stake (EBAY)",
+        "category": "equity_stake",
+        "units": 43390383.0,
+        "unit_label": "shares",
+        "live_price": 108.895,
+        "mtm_value_usd": 4724995756.78,
+        "carrying_value_usd": 4946900000.0,
+        "mtm_per_share": 9.3657,
+        "carrying_per_share": 9.8055,
+        "xbrl_tag": "EquitySecuritiesFVNINoncurrent",
+        "filing_accession": "0001326380-26-000055",
+        "quote_symbol": "EBAY",
+        "notes": "Exact 43,390,383 shares (~9.8% stake) per Q2 FY26 10-Q Note 10 (39,046,658 settled Put/Call Pairs + 4,343,725 open-market shares), carried at $4,946.9M on Aug 1, 2026 and marked live to EBAY quote."
+      },
+      {
+        "id": "btc_treasury",
+        "label": "Bitcoin Treasury Reserve (4,710 BTC)",
+        "category": "crypto",
+        "units": 4710.0,
+        "unit_label": "BTC",
+        "live_price": 58839.395,
+        "mtm_value_usd": 277133550.45,
+        "carrying_value_usd": 294100000.0,
+        "mtm_per_share": 0.5493,
+        "carrying_per_share": 0.583,
+        "xbrl_tag": null,
+        "filing_accession": "0001326380-26-000055",
+        "quote_symbol": "BTC-USD",
+        "notes": "4,710 BTC total economic exposure (4,709 BTC pledged to Coinbase Credit as Digital assets receivable at $294.1M + 1.0 unpledged BTC at $0.1M per Q2 FY26 10-Q Note 11). Note: 2,000 BTC carry written $70,000 covered calls."
+      },
+      {
+        "id": "opco",
+        "label": "Core Retail & Collectibles OpCo",
+        "category": "opco",
+        "units": 480000000.0,
+        "unit_label": "TTM EBIT @ 6.0x",
+        "live_price": 6.0,
+        "mtm_value_usd": 2880000000.0,
+        "carrying_value_usd": 2880000000.0,
+        "mtm_per_share": 5.7086,
+        "carrying_per_share": 5.7086,
+        "xbrl_tag": "OperatingIncomeLoss",
+        "filing_accession": null,
+        "quote_symbol": null,
+        "notes": "TTM Operating Income ($480.0M) × 6.0x default multiple."
+      }
+    ],
+    "debt_items": [
+      {
+        "id": "conv_2030",
+        "label": "0.00% Convertible Senior Notes due 2030",
+        "par_value_usd": 1500000000.0,
+        "adjusted_par_value_usd": 1100000000.0,
+        "carrying_value_usd": 1485600000.0,
+        "post_filing_adjustment_usd": -400000000.0,
+        "adjusted_value_usd": 1089400000.0,
+        "coupon_pct": 0.0,
+        "maturity_date": "2030-04-01",
+        "put_date": "2028-04-03",
+        "call_date": "2028-04-06",
+        "conversion_rate": 33.497,
+        "conversion_price": 29.85,
+        "conversion_status": "OTM_DEBT",
+        "if_converted_shares": 36846700.0,
+        "cusip_or_ref": "144A: 36467WAD1 / Reg: 36467WAE9",
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638025000022/wkprojectrocket-indenturec.htm",
+        "post_filing_note": "$400M par exchanged on Sept 3, 2026 (leaving $1,100M par outstanding; initial conversion rate 33.4970 sh/$1,000 = $29.85/sh).",
+        "xbrl_tag": "LongTermNotesPayable",
+        "filing_accession": "0001326380-25-000022"
+      },
+      {
+        "id": "conv_2032",
+        "label": "0.00% Convertible Senior Notes due 2032",
+        "par_value_usd": 2700000000.0,
+        "adjusted_par_value_usd": 1700000000.0,
+        "carrying_value_usd": 2682200000.0,
+        "post_filing_adjustment_usd": -1000000000.0,
+        "adjusted_value_usd": 1688800000.0,
+        "coupon_pct": 0.0,
+        "maturity_date": "2032-06-15",
+        "put_date": "2028-12-15",
+        "call_date": "2029-06-20",
+        "conversion_rate": 34.5872,
+        "conversion_price": 28.91,
+        "conversion_status": "OTM_DEBT",
+        "if_converted_shares": 58798240.0,
+        "cusip_or_ref": "144A: 36467WAF6 / Reg: 36467WAG4",
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638025000055/projectwee-indenture.htm",
+        "post_filing_note": "$1,000M par exchanged on Sept 3, 2026 (leaving $1,700M par outstanding; initial conversion rate 34.5872 sh/$1,000 = $28.91/sh). Note: 59.15M $32 GME WS warrants expired worthless Oct 30, 2026 (8-K 0001326380-26-000064).",
+        "xbrl_tag": "LongTermNotesPayable",
+        "filing_accession": "0001326380-25-000055"
+      }
+    ],
+    "sankey_nodes": [
+      {
+        "name": "Gross SOTP Enterprise Value"
+      },
+      {
+        "name": "Cash & Cash Equivalents"
+      },
+      {
+        "name": "Marketable Securities"
+      },
+      {
+        "name": "eBay Inc. Equity Stake (EBAY)"
+      },
+      {
+        "name": "Bitcoin Treasury Reserve (4,710 BTC)"
+      },
+      {
+        "name": "Core Retail & Collectibles OpCo"
+      },
+      {
+        "name": "Total Debt Deduction"
+      },
+      {
+        "name": "Implied SOTP Equity Floor"
+      }
+    ],
+    "sankey_links": [
+      {
+        "source": "Cash & Cash Equivalents",
+        "target": "Gross SOTP Enterprise Value",
+        "value": 4495.9
+      },
+      {
+        "source": "Marketable Securities",
+        "target": "Gross SOTP Enterprise Value",
+        "value": 206.0
+      },
+      {
+        "source": "eBay Inc. Equity Stake (EBAY)",
+        "target": "Gross SOTP Enterprise Value",
+        "value": 4725.0
+      },
+      {
+        "source": "Bitcoin Treasury Reserve (4,710 BTC)",
+        "target": "Gross SOTP Enterprise Value",
+        "value": 277.1
+      },
+      {
+        "source": "Core Retail & Collectibles OpCo",
+        "target": "Gross SOTP Enterprise Value",
+        "value": 2880.0
+      },
+      {
+        "source": "Gross SOTP Enterprise Value",
+        "target": "Total Debt Deduction",
+        "value": 2800.0
+      },
+      {
+        "source": "Gross SOTP Enterprise Value",
+        "target": "Implied SOTP Equity Floor",
+        "value": 9784.0
+      }
+    ],
+    "sensitivity_grid": {
+      "row_label": "EBAY Price ($)",
+      "col_label": "BTC-USD Price ($)",
+      "row_values": [
+        81.67,
+        95.28,
+        108.89,
+        122.51,
+        136.12
+      ],
+      "col_values": [
+        44129.55,
+        51484.47,
+        58839.39,
+        66194.32,
+        73549.24
+      ],
+      "matrix": [
+        [
+          16.91,
+          16.98,
+          17.05,
+          17.12,
+          17.19
+        ],
+        [
+          18.09,
+          18.15,
+          18.22,
+          18.29,
+          18.36
+        ],
+        [
+          19.26,
+          19.32,
+          19.39,
+          19.46,
+          19.53
+        ],
+        [
+          20.43,
+          20.5,
+          20.56,
+          20.63,
+          20.7
+        ],
+        [
+          21.6,
+          21.67,
+          21.74,
+          21.8,
+          21.87
+        ]
+      ]
+    },
+    "sector_kpis": [
+      {
+        "id": "gross_margin",
+        "label": "TTM Gross Margin",
+        "value": 37.89,
+        "benchmark_range": "26.0% - 34.0%",
+        "naics_reference": "NAICS 449210 Specialty Retail",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "operating_margin",
+        "label": "TTM Operating Margin",
+        "value": 13.52,
+        "benchmark_range": "2.0% - 6.0%",
+        "naics_reference": "NAICS 449210 Specialty Retail",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "cash_investments_pct_mcap",
+        "label": "Gross Cash & Investments / Market Cap",
+        "value": 75.22,
+        "benchmark_range": "10% - 25% (Retail Peer Median)",
+        "naics_reference": "Holding-Co / Treasury Coverage",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "net_floor_coverage",
+        "label": "SOTP Floor / Spot Price",
+        "value": 75.84,
+        "benchmark_range": "75% - 105% Downside Floor",
+        "naics_reference": "Balance Sheet Support",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "convertible_overhang",
+        "label": "If-Converted / DEI Share Overhang",
+        "value": 18.96,
+        "benchmark_range": "0% - 20%",
+        "naics_reference": "Capital Structure / Convertibles",
+        "format": "percent",
+        "higher_is_better": false
+      }
+    ],
+    "revenue_segments": [
+      {
+        "name": "Collectibles & Trading Cards",
+        "revenue_usd": 356300000.0,
+        "period_label": "Q2 FY26 (3M ended 2026-08-01)",
+        "filing_accession": "0001326380-26-000055"
+      },
+      {
+        "name": "Video Games & Software",
+        "revenue_usd": 263200000.0,
+        "period_label": "Q2 FY26 (3M ended 2026-08-01)",
+        "filing_accession": "0001326380-26-000055"
+      },
+      {
+        "name": "Pre-Owned & Refurbished",
+        "revenue_usd": 170700000.0,
+        "period_label": "Q2 FY26 (3M ended 2026-08-01)",
+        "filing_accession": "0001326380-26-000055"
+      }
+    ],
+    "thesis": {
+      "bull": [
+        "Pro-forma net liquid asset coverage (~$9.9B cash, securities, 43.39M EBAY shares & 4,710 BTC vs $2.8B par 0% debt) anchors hard SOTP downside floor.",
+        "Collectibles mix surged to 45.1% of Q2 FY26 revenue ($356.3M vs $227.6M YoY), lifting gross margin to 43.7% and TTM operating income to ~$480M.",
+        "Sept 3, 2026 exchange retired $1.4B of 0% convertible debt, cutting April/Dec 2028 put wall risk by one-third with zero interest drag on remaining $2.8B notes.",
+        "Repeated open-market insider purchases by Chairman/CEO Ryan Cohen (Form 4s at $24.41–$27.00) signal direct capital-allocation alignment."
+      ],
+      "bear": [
+        "Legacy physical video game sales declined 46.8% YoY in Q2 ($263.2M vs $494.6M) as digital downloads structurally shrink software foot traffic.",
+        "Equity portfolio concentration risk: ~$4.92B (~37% of market cap) is tied to a single 9.8% stake in eBay Inc. following a rejected $125/sh takeover proposal.",
+        "Remaining $2.8B convertible notes carry twin 2028 cash put dates (Apr 3 & Dec 15, 2028) if stock remains below ~$28.91–$29.85 conversion triggers.",
+        "4,709 BTC pledged as Coinbase Credit collateral (with 2,000 BTC capped at $70k calls) introduce mark-to-market non-operating earnings volatility."
+      ]
+    },
+    "naics_benchmarks": [
+      {
+        "metric": "Gross Margin %",
+        "peer_median": "28.5%",
+        "peer_range": "25.0% – 34.0%",
+        "note": "NAICS 449210 specialty consumer electronics & hobby retail median; GME collectibles mix lifted Q2 margin above 43%."
+      },
+      {
+        "metric": "Operating (EBIT) Margin %",
+        "peer_median": "4.2%",
+        "peer_range": "2.0% – 6.5%",
+        "note": "Post-store-rationalization SG&A cuts expanded GME TTM operating margin above traditional brick-and-mortar peers."
+      },
+      {
+        "metric": "Net Cash & Liquid Assets / Market Cap",
+        "peer_median": "8.0%",
+        "peer_range": "-15% – +20%",
+        "note": "GME trades as a hybrid holding company with ~53% of market cap backed by pro-forma net cash & marketable/equity holdings."
+      },
+      {
+        "metric": "Net Debt / TTM EBIT",
+        "peer_median": "1.8x",
+        "peer_range": "0.5x – 3.0x",
+        "note": "Negative net debt (net cash position of ~$7.1B pro-forma after $2.8B 0% convertible notes)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "_meta": {
+    "source": "Derived SOTP Engine (SEC XBRL + Live Market Quotes)",
+    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+    "fetched_at": "2026-11-30T17:49:27Z",
+    "filing_accession": "0001045810-26-000075",
+    "formula_notes": "SOTP Floor = (Cash + Marketable Sec + Live MTM Assets + OpCo EV - Debt) / Shares Outstanding.",
+    "status": "LIVE",
+    "stale_reason": null,
+    "last_attempted_at": null
+  },
+  "data": {
+    "ticker": "NVDA",
+    "spot_price": 150.72,
+    "shares_basis": "DEI Filing Cover Shares",
+    "shares_count": 24100000000.0,
+    "dei_shares": 24100000000.0,
+    "basic_shares": 24304000000.0,
+    "diluted_shares": 24338000000.0,
+    "if_converted_shares": 24338000000.0,
+    "default_capital_structure": "reported",
+    "post_filing_cash_adjustment_usd": 0.0,
+    "post_filing_cash_note": null,
+    "opco_metric_name": "operating_income_ttm",
+    "opco_metric_ttm_usd": 197579000000.0,
+    "opco_default_multiple": 24.0,
+    "opco_min_multiple": 10.0,
+    "opco_max_multiple": 45.0,
+    "gross_assets_mtm_usd": 4811239000000.0,
+    "gross_assets_carrying_usd": 4811239000000.0,
+    "total_debt_par_usd": 33366000000.0,
+    "total_debt_adjusted_par_usd": 33366000000.0,
+    "total_debt_carrying_usd": 33366000000.0,
+    "total_debt_adjusted_usd": 33366000000.0,
+    "net_equity_mtm_usd": 4777873000000.0,
+    "net_equity_carrying_usd": 4777873000000.0,
+    "sotp_floor_mtm": 198.25,
+    "sotp_floor_carrying": 198.25,
+    "sotp_floor_post_exchange": 198.25,
+    "sotp_floor_pro_forma_par": 198.25,
+    "sotp_floor_pro_forma_carrying": 198.25,
+    "sotp_floor_reported_par": 196.59,
+    "sotp_floor_if_converted": 198.25,
+    "margin_of_safety_pct": 31.54,
+    "components": [
+      {
+        "id": "cash",
+        "label": "Cash & Cash Equivalents",
+        "category": "cash",
+        "units": null,
+        "unit_label": null,
+        "live_price": null,
+        "mtm_value_usd": 22443000000.0,
+        "carrying_value_usd": 22443000000.0,
+        "mtm_per_share": 0.9312,
+        "carrying_per_share": 0.9312,
+        "xbrl_tag": "CashAndCashEquivalentsAtCarryingValue",
+        "filing_accession": "0001045810-26-000075",
+        "quote_symbol": null,
+        "notes": "Unrestricted cash & cash equivalents from latest 10-Q/10-K balance sheet."
+      },
+      {
+        "id": "marketable_securities",
+        "label": "Marketable Securities",
+        "category": "marketable_securities",
+        "units": null,
+        "unit_label": null,
+        "live_price": null,
+        "mtm_value_usd": 46900000000.0,
+        "carrying_value_usd": 46900000000.0,
+        "mtm_per_share": 1.9461,
+        "carrying_per_share": 1.9461,
+        "xbrl_tag": "AvailableForSaleSecuritiesDebtSecurities",
+        "filing_accession": "0001045810-26-000075",
+        "quote_symbol": null,
+        "notes": "Current & non-current marketable securities per SEC XBRL."
+      },
+      {
+        "id": "opco",
+        "label": "AI Data Center & Accelerated Compute OpCo",
+        "category": "opco",
+        "units": 197579000000.0,
+        "unit_label": "TTM EBIT @ 24.0x",
+        "live_price": 24.0,
+        "mtm_value_usd": 4741896000000.0,
+        "carrying_value_usd": 4741896000000.0,
+        "mtm_per_share": 196.7592,
+        "carrying_per_share": 196.7592,
+        "xbrl_tag": "OperatingIncomeLoss",
+        "filing_accession": null,
+        "quote_symbol": null,
+        "notes": "TTM Operating Income ($197,579.0M) × 24.0x default multiple."
+      }
+    ],
+    "debt_items": [
+      {
+        "id": "nvda_term_debt_noncurrent",
+        "label": "Long-Term Debt (Non-Current)",
+        "par_value_usd": 32366000000.0,
+        "adjusted_par_value_usd": 32366000000.0,
+        "carrying_value_usd": 32366000000.0,
+        "post_filing_adjustment_usd": 0.0,
+        "adjusted_value_usd": 32366000000.0,
+        "coupon_pct": null,
+        "maturity_date": null,
+        "put_date": null,
+        "call_date": null,
+        "conversion_rate": null,
+        "conversion_price": null,
+        "conversion_status": "NON_CONVERTIBLE",
+        "if_converted_shares": 0.0,
+        "cusip_or_ref": null,
+        "edgar_url": null,
+        "post_filing_note": null,
+        "xbrl_tag": "LongTermDebtNoncurrent",
+        "filing_accession": "0001045810-26-000075"
+      },
+      {
+        "id": "nvda_term_debt_current",
+        "label": "Current Maturities of Long-Term Debt",
+        "par_value_usd": 1000000000.0,
+        "adjusted_par_value_usd": 1000000000.0,
+        "carrying_value_usd": 1000000000.0,
+        "post_filing_adjustment_usd": 0.0,
+        "adjusted_value_usd": 1000000000.0,
+        "coupon_pct": null,
+        "maturity_date": null,
+        "put_date": null,
+        "call_date": null,
+        "conversion_rate": null,
+        "conversion_price": null,
+        "conversion_status": "NON_CONVERTIBLE",
+        "if_converted_shares": 0.0,
+        "cusip_or_ref": null,
+        "edgar_url": null,
+        "post_filing_note": null,
+        "xbrl_tag": "LongTermDebtCurrent",
+        "filing_accession": "0001045810-26-000075"
+      }
+    ],
+    "sankey_nodes": [
+      {
+        "name": "Gross SOTP Enterprise Value"
+      },
+      {
+        "name": "Cash & Cash Equivalents"
+      },
+      {
+        "name": "Marketable Securities"
+      },
+      {
+        "name": "AI Data Center & Accelerated Compute OpCo"
+      },
+      {
+        "name": "Total Debt Deduction"
+      },
+      {
+        "name": "Implied SOTP Equity Floor"
+      }
+    ],
+    "sankey_links": [
+      {
+        "source": "Cash & Cash Equivalents",
+        "target": "Gross SOTP Enterprise Value",
+        "value": 22443.0
+      },
+      {
+        "source": "Marketable Securities",
+        "target": "Gross SOTP Enterprise Value",
+        "value": 46900.0
+      },
+      {
+        "source": "AI Data Center & Accelerated Compute OpCo",
+        "target": "Gross SOTP Enterprise Value",
+        "value": 4741896.0
+      },
+      {
+        "source": "Gross SOTP Enterprise Value",
+        "target": "Total Debt Deduction",
+        "value": 33366.0
+      },
+      {
+        "source": "Gross SOTP Enterprise Value",
+        "target": "Implied SOTP Equity Floor",
+        "value": 4777873.0
+      }
+    ],
+    "sensitivity_grid": {
+      "row_label": "OpCo EBIT Multiple (x)",
+      "col_label": "Net Cash/Debt Stress (%)",
+      "row_values": [
+        14.4,
+        19.2,
+        24.0,
+        28.8,
+        33.6
+      ],
+      "col_values": [
+        -20.0,
+        -10.0,
+        0.0,
+        10.0,
+        20.0
+      ],
+      "matrix": [
+        [
+          119.25,
+          119.4,
+          119.55,
+          119.7,
+          119.85
+        ],
+        [
+          158.6,
+          158.75,
+          158.9,
+          159.05,
+          159.2
+        ],
+        [
+          197.95,
+          198.1,
+          198.25,
+          198.4,
+          198.55
+        ],
+        [
+          237.31,
+          237.45,
+          237.6,
+          237.75,
+          237.9
+        ],
+        [
+          276.66,
+          276.81,
+          276.96,
+          277.1,
+          277.25
+        ]
+      ]
+    },
+    "sector_kpis": [
+      {
+        "id": "gross_margin",
+        "label": "TTM Gross Margin",
+        "value": 74.67,
+        "benchmark_range": "70.0% - 76.0%",
+        "naics_reference": "NAICS 334413 AI Semiconductors",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "operating_margin",
+        "label": "TTM Operating Margin",
+        "value": 65.21,
+        "benchmark_range": "58.0% - 68.0%",
+        "naics_reference": "NAICS 334413 AI Semiconductors",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "cash_investments_pct_mcap",
+        "label": "Gross Cash & Debt Sec / Market Cap",
+        "value": 1.91,
+        "benchmark_range": "1% - 5%",
+        "naics_reference": "Balance Sheet Liquidity",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "net_floor_coverage",
+        "label": "SOTP Valuation / Spot Price",
+        "value": 131.54,
+        "benchmark_range": "80% - 135%",
+        "naics_reference": "EBIT Multiple Implied Value",
+        "format": "percent",
+        "higher_is_better": true
+      },
+      {
+        "id": "dilution_overhang",
+        "label": "Diluted / Basic Share Spread",
+        "value": 0.99,
+        "benchmark_range": "0% - 2%",
+        "naics_reference": "Capital Return & Dilution",
+        "format": "percent",
+        "higher_is_better": false
+      }
+    ],
+    "revenue_segments": [
+      {
+        "name": "Data Center — Hyperscale",
+        "revenue_usd": 49000000000.0,
+        "period_label": "Q2 FY27 10-Q (ended 2026-07-26)",
+        "filing_accession": "0001045810-26-000075"
+      },
+      {
+        "name": "Data Center — AI Clouds & Enterprise",
+        "revenue_usd": 40000000000.0,
+        "period_label": "Q2 FY27 10-Q (ended 2026-07-26)",
+        "filing_accession": "0001045810-26-000075"
+      },
+      {
+        "name": "Gaming, ProViz, Auto & Edge",
+        "revenue_usd": 7221000000.0,
+        "period_label": "Q2 FY27 10-Q (ended 2026-07-26)",
+        "filing_accession": "0001045810-26-000075"
+      }
+    ],
+    "thesis": {
+      "bull": [
+        "Q3 FY27 revenue reached $115.8B (+103% YoY) led by Blackwell Ultra deployment and early Vera Rubin NVL72 platform shipments.",
+        "Full-stack CUDA + NVLink + Spectrum-X networking ecosystem sustains ~75% consolidated gross margins and massive FCF generation.",
+        "$69.3B cash and marketable debt securities vs $33.4B total debt maintains a $36B net cash fortress."
+      ],
+      "bear": [
+        "Concentrated capex reliance on top hyperscalers creating cyclical digestion risk if AI ROI moderates.",
+        "Sole-source leading-edge foundry & CoWoS advanced packaging dependence on TSMC in Taiwan.",
+        "Export control restrictions eliminate Data Center compute access across restricted regions."
+      ]
+    },
+    "naics_benchmarks": [
+      {
+        "metric": "Gross Margin %",
+        "peer_median": "54.0%",
+        "peer_range": "45.0% – 76.0%",
+        "note": "NAICS 334413 semiconductor peers; NVIDIA full-stack Data Center platforms command ~75% gross margin."
+      },
+      {
+        "metric": "Operating (EBIT) Margin %",
+        "peer_median": "26.0%",
+        "peer_range": "18.0% – 66.0%",
+        "note": "Operating leverage pushed Q2 FY27 operating margin to 66.2% ($63.7B EBIT on $96.2B revenue)."
+      }
+    ]
+  }
+}

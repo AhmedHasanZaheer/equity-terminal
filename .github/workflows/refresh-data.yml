@@ -1,0 +1,55 @@
+name: Refresh Institutional Snapshots ($0 Pipeline)
+
+on:
+  schedule:
+    # Weekdays at 21:30 UTC (after US market close)
+    - cron: "30 21 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ingest-snapshots:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: backend/requirements.txt
+
+      - name: Install backend dependencies
+        run: python -m pip install --upgrade pip && pip install -r backend/requirements.txt
+
+      - name: Run Python regression & quant tests
+        run: pytest backend/tests -v
+
+      - name: Ingest live SEC, FINRA, OCC, FRED, Coinbase & yfinance snapshots
+        env:
+          PYTHONPATH: backend/src
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || 'NextGenTerminal/1.0 (github-actions@example.com)' }}
+        run: python -m terminal.cli ingest --all
+
+      - name: Evaluate & dispatch optional $0 webhook alerts
+        env:
+          PYTHONPATH: backend/src
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+          ALERT_TELEGRAM_CHAT_ID: ${{ secrets.ALERT_TELEGRAM_CHAT_ID }}
+        run: python -m terminal.cli alerts --all
+
+      - name: Commit and push updated JSON snapshots if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/
+          if git diff --staged --quiet; then
+            echo "No snapshot changes to commit."
+          else
+            git commit -m "chore(data): automated $0 snapshot refresh ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
