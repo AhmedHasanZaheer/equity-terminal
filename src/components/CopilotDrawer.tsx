@@ -22,7 +22,7 @@ interface ChatMessage {
 
 export function CopilotDrawer({ open, onClose, bundle, lens = "thesis" }: CopilotDrawerProps) {
   const [configured, setConfigured] = useState<boolean | null>(null);
-  const [modelName, setModelName] = useState<string>("gemini-3.8-flash");
+  const [modelName, setModelName] = useState<string>("gemini-4-hydrogen");
   const [question, setQuestion] = useState("");
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [sending, setSending] = useState(false);

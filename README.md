@@ -18,7 +18,7 @@ Default flagship ticker: **`GME`** (with **`AAPL`**, **`MSTR`**, and **`NVDA`** 
 - **Frontend Terminal (`src/`)**:
   - Next.js 16 (App Router), strict TypeScript, Tailwind CSS, TradingView `lightweight-charts` v5, `echarts` + `echarts-gl` (with automatic 2D contour fallback), responsive mobile Safari layout, Watchlist Screener modal, Earnings Event & IV Crush Simulator, and `localStorage` state.
   - **`GET /api/live-sotp?ticker=<SYMBOL>`**: 60-second edge-cached live spot endpoint using an optional free `FINNHUB_API_KEY` primary provider (`finnhub.io/api/v1/quote`), falling back to Yahoo Finance v8 + Coinbase public spot API, and degrading gracefully to the latest static JSON snapshot (`status: "STALE_FALLBACK"`, never HTTP 500) to power **Refresh Live** without executing Python.
-  - **`/api/copilot`**: Grounded AI Filing Copilot backed by Google's free-tier `gemini-3.8-flash` (`GEMINI_API_KEY`, overridable via `GEMINI_MODEL`), grounded strictly in `public/data/<ticker>/*.json` snapshots with inline citations and instant deterministic quick-answer pills when unconfigured.
+  - **`/api/copilot`**: Grounded AI Filing Copilot backed by Google's free-tier `gemini-4-hydrogen` (`GEMINI_API_KEY`, overridable via `GEMINI_MODEL`), grounded strictly in `public/data/<ticker>/*.json` snapshots with inline citations and instant deterministic quick-answer pills when unconfigured.
 
 ---
 
@@ -37,7 +37,7 @@ npm test
 
 # 3. Optional free API keys in .env.local (zero cost):
 # FINNHUB_API_KEY=<your_free_finnhub_key>    # fallback-proof live intraday quotes in /api/live-sotp
-# GEMINI_API_KEY=<your_free_ai_studio_key>   # enables live gemini-3.8-flash answers in AI Copilot drawer
+# GEMINI_API_KEY=<your_free_ai_studio_key>   # enables live gemini-4-hydrogen answers in AI Copilot drawer
 # ALERT_WEBHOOK_URL=<discord_or_telegram_url> # optional post-ingest SEC / GEX / level proximity alerts
 
 # 4. Run Next.js app
@@ -84,6 +84,6 @@ git push -u origin main
 2. Keep default Next.js build settings (`npm run build`). Notice `vercel.json` contains no crons, keeping it strictly Vercel Hobby compatible.
 3. *(Optional, recommended for cloud deployments)* Under **Environment Variables**, add:
    - `FINNHUB_API_KEY`: free-tier key from [finnhub.io](https://finnhub.io). Because cloud/datacenter IPs sometimes get rate-limited by Yahoo Finance, `/api/live-sotp` queries Finnhub first when configured, falls back to Yahoo Finance v8 + Coinbase, and degrades cleanly to the latest static JSON snapshot (`STALE_FALLBACK`, HTTP 200) if all live providers fail.
-   - `GEMINI_API_KEY`: free-tier key from [aistudio.google.com/apikey](https://aistudio.google.com/apikey) to activate the grounded `gemini-3.8-flash` AI Filing Copilot drawer (without a key, the drawer displays instant deterministic snapshot quick-answers).
+   - `GEMINI_API_KEY`: free-tier key from [aistudio.google.com/apikey](https://aistudio.google.com/apikey) to activate the grounded `gemini-4-hydrogen` AI Filing Copilot drawer (without a key, the drawer displays instant deterministic snapshot quick-answers).
 4. Click **Deploy**.
 5. Every weekday when GitHub Actions pushes updated `public/data/` snapshots, Vercel automatically deploys the fresh static snapshots, while clicking **Refresh Live** in the UI calls `/api/live-sotp` (cached 60s) for live intraday spot and SOTP floor updates.
