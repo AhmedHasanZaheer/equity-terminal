@@ -4,6 +4,7 @@ import React, { useMemo, useState } from "react";
 import {
   Activity,
   BarChart3,
+  CandlestickChart,
   FileSpreadsheet,
   Layers,
   Orbit,
@@ -17,13 +18,14 @@ import {
 import { formatCompactNumber, formatCompactUsd, formatPct, formatUsd } from "@/lib/format";
 import { computeInteractiveSotp } from "@/lib/sotp";
 import { computePositioningTension } from "@/lib/tension";
-import { XRayChip, type ShowroomUiId } from "./shared/DeepAnalyticsDrawer";
+import { XRayChip } from "./shared/DeepAnalyticsDrawer";
 import type { DrawerTabId, useTerminalData } from "./shared/useTerminalData";
 import { MarketGravityThreeScene, type GravityPlaneLevel } from "./MarketGravityThreeScene";
+import { GravityCandlesCanvas } from "./GravityCandlesCanvas";
 
 interface MarketGravityShellProps {
   td: ReturnType<typeof useTerminalData>;
-  onSwitchUi: (ui: ShowroomUiId) => void;
+  onSwitchToV3: () => void;
 }
 
 function MiniSparkline({
@@ -65,7 +67,7 @@ function MiniSparkline({
   );
 }
 
-export function MarketGravityShell({ td }: MarketGravityShellProps) {
+export function MarketGravityShell({ td, onSwitchToV3 }: MarketGravityShellProps) {
   const {
     registry,
     activeTicker,
@@ -85,6 +87,7 @@ export function MarketGravityShell({ td }: MarketGravityShellProps) {
     liveSpot,
   } = td;
 
+  const [canvasMode, setCanvasMode] = useState<"3d" | "candles">("3d");
   const [selectedPlaneId, setSelectedPlaneId] = useState<string | null>(null);
   const [ivTensionOverride, setIvTensionOverride] = useState<number | null>(null);
 
@@ -226,20 +229,20 @@ export function MarketGravityShell({ td }: MarketGravityShellProps) {
   return (
     <div
       data-testid="market-gravity-shell"
-      className={`showroom-root bg-[#050608] text-gray-100 font-sans relative min-h-screen lg:h-screen lg:overflow-hidden flex flex-col ${
-        xrayMode ? "showroom-xray" : ""
+      className={`gravity-root bg-[#050608] text-gray-100 font-sans relative min-h-screen lg:h-screen lg:overflow-hidden flex flex-col ${
+        xrayMode ? "gravity-xray" : ""
       }`}
     >
-      {/* Minimal Top-Left Identity Bar */}
-      <header className="relative lg:absolute lg:top-3 lg:left-4 z-30 flex flex-wrap items-center gap-2 px-3 pt-11 pb-1.5 lg:p-0 lg:pr-72">
-        <div className="sr-glass rounded-full px-3 py-1.5 flex items-center gap-2">
+      {/* Top Identity, Ticker & 3D ⇄ Candles Mode Bar */}
+      <header className="relative lg:absolute lg:top-3 lg:left-4 z-30 flex flex-wrap items-center gap-2 px-3 pt-2.5 pb-1.5 lg:p-0">
+        <div className="gr-glass rounded-full px-3 py-1.5 flex items-center gap-2">
           <Orbit className="h-3.5 w-3.5 text-amber-400" />
           <span className="text-[11px] font-mono tracking-[0.14em] text-gray-100 uppercase">
             {activeTicker} <span className="text-gray-500">//</span> GRAVITY
           </span>
         </div>
 
-        <div className="sr-glass rounded-full p-0.5 flex items-center gap-0.5">
+        <div className="gr-glass rounded-full p-0.5 flex items-center gap-0.5">
           {(registry?.tickers ?? []).map((e) => (
             <button
               key={e.ticker}
@@ -256,7 +259,7 @@ export function MarketGravityShell({ td }: MarketGravityShellProps) {
           ))}
         </div>
 
-        <div className="sr-glass rounded-full px-3 py-1 flex items-center gap-2 text-[11px] font-mono">
+        <div className="gr-glass rounded-full px-3 py-1 flex items-center gap-2 text-[11px] font-mono">
           <span className="text-gray-400">LIVE</span>
           <span className="text-gray-100 font-semibold tabular-nums">{formatUsd(liveSpot)}</span>
           <button
@@ -269,15 +272,59 @@ export function MarketGravityShell({ td }: MarketGravityShellProps) {
             <RefreshCw className={`h-3 w-3 ${isRefreshingLive ? "animate-spin text-amber-400" : ""}`} />
           </button>
         </div>
+
+        {/* 1-Tap 3D Field | Candles Stage Toggle */}
+        <div
+          data-testid="gravity-canvas-toggle"
+          role="group"
+          aria-label="Center Stage Mode"
+          className="gr-glass rounded-full p-0.5 inline-flex items-center gap-0.5"
+        >
+          <button
+            type="button"
+            data-testid="gravity-mode-3d"
+            onClick={() => setCanvasMode("3d")}
+            className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-mono cursor-pointer transition-colors ${
+              canvasMode === "3d"
+                ? "bg-amber-500/25 text-amber-200 border border-amber-400/50"
+                : "text-gray-400 hover:text-gray-200"
+            }`}
+          >
+            <Orbit className="h-3 w-3" />
+            <span>3D Field</span>
+          </button>
+          <button
+            type="button"
+            data-testid="gravity-mode-candles"
+            onClick={() => setCanvasMode("candles")}
+            className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-mono cursor-pointer transition-colors ${
+              canvasMode === "candles"
+                ? "bg-amber-500/25 text-amber-200 border border-amber-400/50"
+                : "text-gray-400 hover:text-gray-200"
+            }`}
+          >
+            <CandlestickChart className="h-3 w-3" />
+            <span>Candles</span>
+          </button>
+        </div>
+
+        <button
+          type="button"
+          onClick={onSwitchToV3}
+          title="Switch to Classic v3.0 Terminal (?ui=v3)"
+          className="gr-glass rounded-full px-2.5 py-1 text-[10px] font-mono text-gray-400 hover:text-gray-200 cursor-pointer"
+        >
+          v3.0
+        </button>
       </header>
 
-      {/* Main Spatial 3D Stage */}
+      {/* Main Spatial 3D / Candles Stage */}
       <div className="relative flex-1 min-h-[430px] lg:min-h-0">
         {loading && !bundle ? (
           <div className="w-full h-full flex items-center justify-center text-xs font-mono text-gray-500">
             Hydrating {activeTicker} Gravity Field...
           </div>
-        ) : (
+        ) : canvasMode === "3d" ? (
           <MarketGravityThreeScene
             ticker={activeTicker}
             levels={levels}
@@ -287,11 +334,24 @@ export function MarketGravityShell({ td }: MarketGravityShellProps) {
             selectedPlaneId={selectedPlaneId}
             onSelectPlane={setSelectedPlaneId}
           />
+        ) : (
+          <GravityCandlesCanvas
+            ticker={activeTicker}
+            bars={bundle?.market?.data?.history ?? []}
+            filings={bundle?.fundamentals?.data?.filings ?? []}
+            sotpFloor={scenario?.impliedFloorPerShare ?? sotp?.sotp_floor_mtm}
+            putWall={opts?.summary.put_wall}
+            zeroGammaFlip={opts?.summary.zero_gamma_flip}
+            callWall={opts?.summary.call_wall}
+            convertTranches={convertTranches}
+            simulatedSpot={simulatedSpot}
+            liveSpot={liveSpot}
+          />
         )}
 
-        {/* Selected Plane Interactive Readout (bottom-left on desktop) */}
-        {selectedLevel && (
-          <div className="sr-glass rounded-xl px-3.5 py-2.5 max-w-xs absolute left-3 bottom-3 lg:left-4 lg:bottom-20 z-20 text-xs">
+        {/* Selected Plane Interactive Readout (bottom-left on desktop in 3D mode) */}
+        {canvasMode === "3d" && selectedLevel && (
+          <div className="gr-glass rounded-xl px-3.5 py-2.5 max-w-xs absolute left-3 bottom-3 lg:left-4 lg:bottom-20 z-20 text-xs">
             <div className="flex items-center justify-between gap-4">
               <span className="text-[10px] font-mono uppercase tracking-wider text-amber-300">
                 {selectedLevel.label}
@@ -312,9 +372,9 @@ export function MarketGravityShell({ td }: MarketGravityShellProps) {
         )}
       </div>
 
-      {/* Floating Frosted Inspector Rail (top-right on desktop, stacked cleanly below 3D canvas on mobile) */}
+      {/* Floating Frosted Inspector Rail (top-right on desktop, stacked cleanly below stage on mobile) */}
       <aside className="relative lg:absolute lg:top-14 lg:right-4 z-20 px-3 pb-24 lg:p-0 lg:w-[316px]">
-        <div className="sr-glass rounded-2xl p-3.5 space-y-3 shadow-[0_24px_60px_rgba(0,0,0,0.65)]">
+        <div className="gr-glass rounded-2xl p-3.5 space-y-3 shadow-[0_24px_60px_rgba(0,0,0,0.65)]">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase tracking-[0.14em] text-amber-300">
               <Activity className="h-3.5 w-3.5" />
@@ -421,7 +481,7 @@ export function MarketGravityShell({ td }: MarketGravityShellProps) {
               step={0.25}
               value={simulatedSpot}
               onChange={(e) => setSimulatedSpot(Number(e.target.value))}
-              className="sr-slider"
+              className="gr-slider"
             />
 
             <div>
@@ -436,7 +496,7 @@ export function MarketGravityShell({ td }: MarketGravityShellProps) {
                 step={1}
                 value={effectiveIvTension}
                 onChange={(e) => setIvTensionOverride(Number(e.target.value))}
-                className="sr-slider"
+                className="gr-slider"
               />
             </div>
           </div>
@@ -465,61 +525,68 @@ export function MarketGravityShell({ td }: MarketGravityShellProps) {
         </div>
       </aside>
 
-      {/* Bottom Floating macOS Dock */}
-      <nav
-        aria-label="Gravity dock"
-        className="sr-dock fixed left-1/2 -translate-x-1/2 bottom-3 z-40 rounded-full px-1.5 py-1 sm:px-2 sm:py-1.5 flex items-center gap-0.5 sm:gap-1 max-w-[calc(100vw-0.75rem)] overflow-x-auto no-scrollbar"
+      {/* Balanced Centered Floating Bottom Dock */}
+      <div
+        className="fixed inset-x-0 z-40 flex justify-center px-3 pointer-events-none"
+        style={{ bottom: "max(0.75rem, env(safe-area-inset-bottom))" }}
       >
-        <button
-          type="button"
-          onClick={() => setPaletteOpen(true)}
-          aria-label="Open Command Palette"
-          className="inline-flex items-center gap-1.5 rounded-full px-2 py-1 sm:px-2.5 sm:py-1.5 text-[10px] sm:text-[11px] font-mono text-gray-200 hover:bg-white/10 cursor-pointer shrink-0"
+        <nav
+          aria-label="Gravity dock"
+          data-testid="gravity-dock"
+          className="pointer-events-auto gr-dock rounded-full px-3 py-1.5 flex items-center justify-center gap-1 sm:gap-1.5 max-w-[calc(100vw-24px)]"
         >
-          <Search className="h-3.5 w-3.5 text-amber-400" />
-          <span className="hidden sm:inline">⌘K</span>
-        </button>
+          <button
+            type="button"
+            onClick={() => setPaletteOpen(true)}
+            aria-label="Open Command Palette"
+            className="inline-flex items-center gap-1.5 rounded-full px-2 py-1 sm:px-2.5 sm:py-1.5 text-[10px] sm:text-[11px] font-mono text-gray-200 hover:bg-white/10 cursor-pointer shrink-0"
+          >
+            <Search className="h-3.5 w-3.5 text-amber-400" />
+            <span className="hidden sm:inline">⌘K</span>
+          </button>
 
-        <span className="hidden sm:inline-block h-4 w-px bg-white/10 shrink-0" />
+          <span className="hidden sm:inline-block h-4 w-px bg-white/10 shrink-0" />
 
-        {(
-          [
-            { id: "valuation", label: "Val", icon: Layers },
-            { id: "options", label: "Opt", icon: BarChart3 },
-            { id: "market", label: "Mkt", icon: ShieldCheck },
-            { id: "filings", label: "Docs", icon: FileSpreadsheet },
-          ] as Array<{ id: DrawerTabId; label: string; icon: React.ComponentType<{ className?: string }> }>
-        ).map((item) => {
-          const Icon = item.icon;
-          const active = td.drawerTab === item.id;
-          return (
-            <button
-              key={item.id}
-              type="button"
-              onClick={() => setDrawerTab(active ? null : item.id)}
-              className={`inline-flex items-center gap-1 rounded-full px-2 py-1 sm:px-2.5 sm:py-1.5 text-[10px] sm:text-[11px] font-mono cursor-pointer shrink-0 transition-colors ${
-                active ? "bg-amber-500/20 text-amber-300 border border-amber-400/40" : "text-gray-300 hover:bg-white/10"
-              }`}
-            >
-              <Icon className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
-              <span>{item.label}</span>
-            </button>
-          );
-        })}
+          {(
+            [
+              { id: "valuation", label: "Val", icon: Layers },
+              { id: "options", label: "Opt", icon: BarChart3 },
+              { id: "market", label: "Mkt", icon: ShieldCheck },
+              { id: "filings", label: "Docs", icon: FileSpreadsheet },
+            ] as Array<{ id: DrawerTabId; label: string; icon: React.ComponentType<{ className?: string }> }>
+          ).map((item) => {
+            const Icon = item.icon;
+            const active = td.drawerTab === item.id;
+            return (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => setDrawerTab(active ? null : item.id)}
+                className={`inline-flex items-center gap-1 rounded-full px-2 py-1 sm:px-2.5 sm:py-1.5 text-[10px] sm:text-[11px] font-mono cursor-pointer shrink-0 transition-colors ${
+                  active ? "bg-amber-500/20 text-amber-300 border border-amber-400/40" : "text-gray-300 hover:bg-white/10"
+                }`}
+              >
+                <Icon className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
+                <span>{item.label}</span>
+              </button>
+            );
+          })}
 
-        <span className="hidden sm:inline-block h-4 w-px bg-white/10 shrink-0" />
+          <span className="hidden sm:inline-block h-4 w-px bg-white/10 shrink-0" />
 
-        <button
-          type="button"
-          onClick={toggleXray}
-          className={`inline-flex items-center gap-1 rounded-full px-2 py-1 sm:px-2.5 sm:py-1.5 text-[10px] sm:text-[11px] font-mono cursor-pointer shrink-0 transition-colors ${
-            xrayMode ? "bg-amber-500/25 text-amber-300 border border-amber-400/50" : "text-gray-400 hover:bg-white/10"
-          }`}
-        >
-          <ScanLine className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
-          <span>X-Ray</span>
-        </button>
-      </nav>
+          <button
+            type="button"
+            onClick={toggleXray}
+            data-testid="gravity-xray-btn"
+            className={`inline-flex items-center gap-1 rounded-full px-2 py-1 sm:px-2.5 sm:py-1.5 text-[10px] sm:text-[11px] font-mono cursor-pointer shrink-0 transition-colors ${
+              xrayMode ? "bg-amber-500/25 text-amber-300 border border-amber-400/50" : "text-gray-400 hover:bg-white/10"
+            }`}
+          >
+            <ScanLine className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
+            <span>X-Ray</span>
+          </button>
+        </nav>
+      </div>
     </div>
   );
 }

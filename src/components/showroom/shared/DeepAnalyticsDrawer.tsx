@@ -43,7 +43,7 @@ import { EChartBox } from "../../charts/EChartBox";
 import { Surface3DChart } from "../../charts/Surface3DChart";
 import type { DrawerTabId } from "./useTerminalData";
 
-export type ShowroomUiId = "desk" | "gravity" | "dossier" | "v3";
+export type ShowroomUiId = "gravity" | "v3";
 
 export function XRayChip({
   active,
@@ -71,8 +71,8 @@ export function XRayChip({
 
   return (
     <span
-      data-testid="showroom-xray-chip"
-      className="sr-xray-chip inline-flex items-center rounded px-1.5 py-0.5 text-[10px] font-mono leading-tight max-w-full break-all"
+      data-testid="gravity-xray-chip"
+      className="gr-xray-chip inline-flex items-center rounded px-1.5 py-0.5 text-[10px] font-mono leading-tight max-w-full break-all"
     >
       {parts.join(" · ")}
     </span>
@@ -132,7 +132,7 @@ export function DeepAnalyticsDrawer({
       aria-modal="true"
       aria-label="Deep Institutional Analytics"
       data-testid="deep-analytics-drawer"
-      className="fixed inset-0 z-50 flex justify-end bg-black/65 backdrop-blur-sm"
+      className="gravity-root fixed inset-0 z-50 flex justify-end bg-black/65 backdrop-blur-sm"
       onClick={(e) => {
         if (e.target === e.currentTarget) onChangeTab(null);
       }}
@@ -380,7 +380,7 @@ function DrawerValuationPanel({
 
   return (
     <div className="space-y-4">
-      <section className="rounded-xl sr-glass p-4 space-y-3">
+      <section className="rounded-xl gr-glass p-4 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h3 className="text-sm font-semibold text-gray-100">8-Model Valuation &quot;Football Field&quot;</h3>
@@ -406,7 +406,7 @@ function DrawerValuationPanel({
       </section>
 
       {dcfResult && (
-        <section className="grid grid-cols-1 md:grid-cols-12 gap-4 rounded-xl sr-glass p-4">
+        <section className="grid grid-cols-1 md:grid-cols-12 gap-4 rounded-xl gr-glass p-4">
           <div className="md:col-span-5 space-y-2.5">
             <div className="flex items-baseline justify-between">
               <span className="text-sm font-semibold">5Y Unlevered DCF</span>
@@ -420,21 +420,21 @@ function DrawerValuationPanel({
                   <span>WACC</span>
                   <span className="text-gray-200">{waccPct.toFixed(1)}%</span>
                 </div>
-                <input type="range" min={6} max={16} step={0.5} value={waccPct} onChange={(e) => setWaccPct(Number(e.target.value))} className="w-full sr-slider cursor-pointer" />
+                <input type="range" min={6} max={16} step={0.5} value={waccPct} onChange={(e) => setWaccPct(Number(e.target.value))} className="w-full gr-slider cursor-pointer" />
               </label>
               <label className="block">
                 <div className="flex justify-between text-gray-400">
                   <span>Terminal Growth</span>
                   <span className="text-gray-200">{tgPct.toFixed(1)}%</span>
                 </div>
-                <input type="range" min={0} max={4.5} step={0.5} value={tgPct} onChange={(e) => setTgPct(Number(e.target.value))} className="w-full sr-slider cursor-pointer" />
+                <input type="range" min={0} max={4.5} step={0.5} value={tgPct} onChange={(e) => setTgPct(Number(e.target.value))} className="w-full gr-slider cursor-pointer" />
               </label>
               <label className="block">
                 <div className="flex justify-between text-gray-400">
                   <span>FCF Margin</span>
                   <span className="text-gray-200">{fcfMarginPct.toFixed(1)}%</span>
                 </div>
-                <input type="range" min={2} max={45} step={0.5} value={fcfMarginPct} onChange={(e) => setFcfMarginPct(Number(e.target.value))} className="w-full sr-slider cursor-pointer" />
+                <input type="range" min={2} max={45} step={0.5} value={fcfMarginPct} onChange={(e) => setFcfMarginPct(Number(e.target.value))} className="w-full gr-slider cursor-pointer" />
               </label>
             </div>
           </div>
@@ -467,7 +467,7 @@ function DrawerValuationPanel({
       )}
 
       {sData.debt_items.length > 0 && (
-        <section className="rounded-xl sr-glass p-4 overflow-x-auto space-y-2">
+        <section className="rounded-xl gr-glass p-4 overflow-x-auto space-y-2">
           <div className="text-sm font-semibold">Convertible Debt & Explicit 144A / Reg CUSIPs</div>
           <table className="w-full text-xs font-mono-num">
             <thead className="border-b border-white/[0.08] text-[10px] uppercase text-gray-400">
@@ -580,7 +580,7 @@ function DrawerOptionsPanel({
 
   return (
     <div className="space-y-4">
-      <section className="rounded-xl sr-glass p-4 space-y-3">
+      <section className="rounded-xl gr-glass p-4 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h3 className="text-sm font-semibold">Dealer Net Gamma Exposure (GEX)</h3>
@@ -617,13 +617,13 @@ function DrawerOptionsPanel({
       </section>
 
       {showSurface && (
-        <section className="rounded-xl sr-glass p-4">
+        <section className="rounded-xl gr-glass p-4">
           <Surface3DChart surface={oData.surface_3d} metric="iv_matrix" camera="iso" minMoneyness={0.7} maxMoneyness={1.4} height={340} />
         </section>
       )}
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <section className="rounded-xl sr-glass p-4 space-y-3">
+        <section className="rounded-xl gr-glass p-4 space-y-3">
           <div className="text-sm font-semibold">Earnings IV Crush Simulator</div>
           <p className="text-xs text-gray-400">
             {impliedMove
@@ -636,14 +636,14 @@ function DrawerOptionsPanel({
                 <span>Post-Move %</span>
                 <span className="text-gray-200">{postMovePct >= 0 ? "+" : ""}{postMovePct}%</span>
               </div>
-              <input type="range" min={-25} max={25} step={1} value={postMovePct} onChange={(e) => setPostMovePct(Number(e.target.value))} className="w-full sr-slider cursor-pointer" />
+              <input type="range" min={-25} max={25} step={1} value={postMovePct} onChange={(e) => setPostMovePct(Number(e.target.value))} className="w-full gr-slider cursor-pointer" />
             </label>
             <label className="block">
               <div className="flex justify-between text-gray-400">
                 <span>IV Crush %</span>
                 <span className="text-gray-200">-{ivCrushPct}%</span>
               </div>
-              <input type="range" min={0} max={75} step={5} value={ivCrushPct} onChange={(e) => setIvCrushPct(Number(e.target.value))} className="w-full sr-slider cursor-pointer" />
+              <input type="range" min={0} max={75} step={5} value={ivCrushPct} onChange={(e) => setIvCrushPct(Number(e.target.value))} className="w-full gr-slider cursor-pointer" />
             </label>
           </div>
           {crushSim && (
@@ -664,7 +664,7 @@ function DrawerOptionsPanel({
           )}
         </section>
 
-        <section className="rounded-xl sr-glass p-4 space-y-2 overflow-x-auto">
+        <section className="rounded-xl gr-glass p-4 space-y-2 overflow-x-auto">
           <div className="text-sm font-semibold">Daily Top Strike OI Deltas</div>
           {(oData.top_oi_deltas ?? []).length > 0 ? (
             <table className="w-full text-xs font-mono-num">
@@ -819,7 +819,7 @@ function DrawerMarketPanel({ bundle, xrayMode }: { bundle: TickerBundle; xrayMod
   return (
     <div className="space-y-4">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <section className="rounded-xl sr-glass p-4 space-y-2">
+        <section className="rounded-xl gr-glass p-4 space-y-2">
           <div className="flex items-center justify-between">
             <div>
               <h3 className="text-sm font-semibold">Short Interest & Positioning Tension</h3>
@@ -832,7 +832,7 @@ function DrawerMarketPanel({ bundle, xrayMode }: { bundle: TickerBundle; xrayMod
           <EChartBox option={tensionOption} height={150} />
         </section>
 
-        <section className="rounded-xl sr-glass p-4 space-y-2">
+        <section className="rounded-xl gr-glass p-4 space-y-2">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h3 className="text-sm font-semibold">Float Lockup Ring ({lockup.effectiveLockupPct}%)</h3>
@@ -856,7 +856,7 @@ function DrawerMarketPanel({ bundle, xrayMode }: { bundle: TickerBundle; xrayMod
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {instSection && (
-          <section className="rounded-xl sr-glass p-4 space-y-2 overflow-x-auto">
+          <section className="rounded-xl gr-glass p-4 space-y-2 overflow-x-auto">
             <div className="flex items-center justify-between gap-2">
               <div className="text-sm font-semibold">Ownership Concentration</div>
               <div className="inline-flex rounded border border-white/10 p-0.5 text-[10px] font-mono">
@@ -897,7 +897,7 @@ function DrawerMarketPanel({ bundle, xrayMode }: { bundle: TickerBundle; xrayMod
           </section>
         )}
 
-        <section className="rounded-xl sr-glass p-4 space-y-2 overflow-x-auto">
+        <section className="rounded-xl gr-glass p-4 space-y-2 overflow-x-auto">
           <div className="text-sm font-semibold">SEC CNS Fails-to-Deliver & T+35</div>
           <table className="w-full text-xs font-mono-num">
             <thead className="border-b border-white/[0.08] text-[10px] text-gray-400">
@@ -1008,7 +1008,7 @@ function DrawerFilingsPanel({ bundle, xrayMode }: { bundle: TickerBundle; xrayMo
   return (
     <div className="space-y-4">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <section className="rounded-xl sr-glass p-4 space-y-2">
+        <section className="rounded-xl gr-glass p-4 space-y-2">
           <div className="flex items-center justify-between">
             <span className="text-sm font-semibold">8Q Revenue & Gross Margin %</span>
             <XRayChip active={xrayMode} tag="Revenues" accession={bundle.fundamentals?._meta.filing_accession} />
@@ -1016,7 +1016,7 @@ function DrawerFilingsPanel({ bundle, xrayMode }: { bundle: TickerBundle; xrayMo
           <EChartBox option={marginOption} height={220} />
         </section>
 
-        <section className="rounded-xl sr-glass p-4 space-y-2">
+        <section className="rounded-xl gr-glass p-4 space-y-2">
           <span className="text-sm font-semibold">EPS Surprise History</span>
           {earningsHistory.length > 0 ? (
             <EChartBox option={epsOption} height={220} />
@@ -1027,7 +1027,7 @@ function DrawerFilingsPanel({ bundle, xrayMode }: { bundle: TickerBundle; xrayMo
       </div>
 
       {manifest?.supply_chain_shield && (
-        <section className="rounded-xl sr-glass p-4 space-y-2">
+        <section className="rounded-xl gr-glass p-4 space-y-2">
           <div className="text-sm font-semibold">{manifest.supply_chain_shield.title}</div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
             {(manifest.supply_chain_shield.vendors ?? []).map((v) => (
@@ -1041,7 +1041,7 @@ function DrawerFilingsPanel({ bundle, xrayMode }: { bundle: TickerBundle; xrayMo
       )}
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <section className="rounded-xl sr-glass p-4 space-y-2">
+        <section className="rounded-xl gr-glass p-4 space-y-2">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="inline-flex items-center gap-1.5 text-sm font-semibold">
               <Newspaper className="h-4 w-4 text-amber-400" /> News & Catalysts
@@ -1071,7 +1071,7 @@ function DrawerFilingsPanel({ bundle, xrayMode }: { bundle: TickerBundle; xrayMo
           </div>
         </section>
 
-        <section className="rounded-xl sr-glass p-4 space-y-2 overflow-x-auto">
+        <section className="rounded-xl gr-glass p-4 space-y-2 overflow-x-auto">
           <div className="text-sm font-semibold">SEC Form 4 Insiders</div>
           <table className="w-full text-xs font-mono-num">
             <thead className="border-b border-white/[0.08] text-[10px] text-gray-400">
@@ -1172,7 +1172,7 @@ function DrawerWatchlistPanel({
 
   return (
     <div className="space-y-4">
-      <section className="rounded-xl sr-glass p-4 overflow-x-auto">
+      <section className="rounded-xl gr-glass p-4 overflow-x-auto">
         <div className="text-sm font-semibold mb-2">Watchlist Screener (Click to Switch)</div>
         <table className="w-full text-xs font-mono-num">
           <thead className="border-b border-white/[0.08] text-[10px] text-gray-400">
@@ -1201,7 +1201,7 @@ function DrawerWatchlistPanel({
         </table>
       </section>
 
-      <section className="rounded-xl sr-glass p-4 space-y-3">
+      <section className="rounded-xl gr-glass p-4 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="text-sm font-semibold">Compare 2 Normalized 6M Curve (Rebased = 100)</span>
           <div className="flex gap-2">
@@ -1312,7 +1312,7 @@ function DrawerCopilotPanel({ bundle, lens }: { bundle: TickerBundle; lens: Read
         </div>
       )}
 
-      <div className="flex-1 min-h-[260px] rounded-xl sr-glass p-3 space-y-2.5 overflow-y-auto text-xs">
+      <div className="flex-1 min-h-[260px] rounded-xl gr-glass p-3 space-y-2.5 overflow-y-auto text-xs">
         {messages.map((m) => (
           <div key={m.id} className={`rounded-lg p-2.5 whitespace-pre-wrap leading-relaxed ${m.role === "user" ? "ml-8 bg-amber-500/15 border border-amber-500/30" : "mr-2 bg-white/[0.04] border border-white/[0.08]"}`}>
             {m.text}
@@ -1383,24 +1383,17 @@ export function ShowroomCommandPalette({
         },
       });
     }
-    for (const ui of [
-      { id: "desk" as const, label: "Direction D — Tactile Desk OS" },
-      { id: "gravity" as const, label: "Direction B — Market Gravity 3D" },
-      { id: "dossier" as const, label: "Direction C — Executive Dossier" },
-      { id: "v3" as const, label: "v3.0 Classic Terminal" },
-    ]) {
-      out.push({
-        id: `ui-${ui.id}`,
-        kind: "ui",
-        title: ui.label,
-        sub: `Switch Showroom workspace to ?ui=${ui.id}`,
-        badge: "UI",
-        act: () => {
-          onSwitchUi(ui.id);
-          onClose();
-        },
-      });
-    }
+    out.push({
+      id: "ui-v3",
+      kind: "ui",
+      title: "Switch to Classic v3.0 Terminal",
+      sub: "Open side-by-side classic terminal layout (?ui=v3)",
+      badge: "v3.0",
+      act: () => {
+        onSwitchUi("v3");
+        onClose();
+      },
+    });
     for (const t of DRAWER_TABS) {
       out.push({
         id: `d-${t.id}`,
@@ -1471,7 +1464,7 @@ export function ShowroomCommandPalette({
               if (e.key === "Escape") onClose();
               else if (e.key === "Enter" && filtered[0]) filtered[0].act();
             }}
-            placeholder="Jump ticker, Direction D/B/C, drawer, or SEC filing..."
+            placeholder="Jump ticker, analytics drawer, v3.0 terminal, or SEC filing..."
             className="w-full bg-transparent text-xs sm:text-sm text-gray-100 placeholder:text-gray-500 focus:outline-none"
           />
           <button type="button" onClick={onClose} className="text-gray-400 hover:text-white cursor-pointer">
