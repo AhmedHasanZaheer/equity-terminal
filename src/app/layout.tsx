@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Instrument_Serif, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import "./monograph.css";
+import "./showroom.css";
 
 const inter = Inter({
   variable: "--font-inter",
