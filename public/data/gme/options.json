@@ -5,9 +5,9 @@
     "fetched_at": "2026-12-01T17:32:56Z",
     "filing_accession": null,
     "formula_notes": "100% expiration coverage (17 expirations ingested). Standard dealer convention assumes long-call (+gamma) / short-put (-gamma): GEX = (+/-1) * OI * Gamma * 100 * S^2 * 0.01; Vanna = (+/-1) * OI * dDelta/dSigma(1%) * 100 * S; Charm = (+/-1) * OI * dDelta/dt(1d) * 100 * S.",
-    "status": "LIVE",
-    "stale_reason": null,
-    "last_attempted_at": null
+    "status": "STALE",
+    "stale_reason": "ValueError: yfinance returned no option expirations for GME",
+    "last_attempted_at": "2026-12-02T16:58:46Z"
   },
   "data": {
     "ticker": "GME",

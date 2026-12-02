@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSTR&region=US&lang=en-US",
-    "fetched_at": "2026-12-01T17:33:32Z",
+    "fetched_at": "2026-12-02T16:59:15Z",
     "filing_accession": "0001193125-26-480940",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,7 +11,142 @@
   },
   "data": [
     {
-      "id": "rss-2-25609",
+      "id": "rss-0-65859",
+      "published_at": "2026-12-02T14:15:54Z",
+      "title": "Full Production of Vera Rubin Platform Strengthens NVIDIA Corporation (NVDA)",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/full-production-vera-rubin-platform-141554103.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-82228",
+      "published_at": "2026-12-02T13:13:36Z",
+      "title": "These 5 Tech Stocks Were November's Biggest Losers",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-tech-stocks-were-novembers-131336096.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-23505",
+      "published_at": "2026-12-02T07:05:51Z",
+      "title": "Bitcoin treasury stocks: bargains and risks after MSCI removal",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-treasury-stocks-bargains-risks-070551003.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-35529",
+      "published_at": "2026-12-01T22:00:00Z",
+      "title": "Strategy stock jumps despite MSCI drop",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.thestreet.com/crypto/markets/strategy-stock-jumps-despite-msci-drop-?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-15-19959",
+      "published_at": "2026-12-01T21:15:00Z",
+      "title": "Cadence to Participate in Upcoming Investor Conferences",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cadence-participate-upcoming-investor-conferences-211500594.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-96256",
+      "published_at": "2026-12-01T19:34:59Z",
+      "title": "Strategy Stocks Jump 8.05% in First Session After MSCI Index Exit",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-stocks-jump-8-05-193459405.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-57532",
+      "published_at": "2026-12-01T19:23:45Z",
+      "title": "If You Ran Strategy, What Would You Fix First?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.trefis.com/stock/mstr/articles/630189/if-you-ran-strategy-what-would-you-fix-first/2026-12-01?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-17361",
+      "published_at": "2026-12-01T18:53:33Z",
+      "title": "Strategy Had a Negative November, but Michael Saylor’s Holding His Bitcoin: Where’s the Floor for MSTR Stock?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/12/01/strategy-had-a-negative-november-but-michael-saylors-holding-his-bitcoin-wheres-the-floor-for-mstr-stock/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-7-48699",
+      "published_at": "2026-12-01T18:23:28Z",
+      "title": "Rising AI App Adoption Drives High-Margin Services Growth for Apple (AAPL)",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/articles/rising-ai-app-adoption-drives-182328892.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-86990",
+      "published_at": "2026-12-01T18:15:23Z",
+      "title": "ASML Holding (ASML): Can Its EUV Monopoly and Advanced Chip Demand Extend Its Growth Runway?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-euv-monopoly-181523375.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-8-45388",
+      "published_at": "2026-12-01T18:04:47Z",
+      "title": "Here’s What Pressured Booking Holdings (BKNG) in Q3",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/pressured-booking-holdings-bkng-q3-180447435.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-9-21207",
+      "published_at": "2026-12-01T17:54:42Z",
+      "title": "Expanded 2027 Insurance Coverage for Type 2 Patients Boosts DexCom (DXCM) Outlook",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/healthcare/articles/expanded-2027-insurance-coverage-type-175442517.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-10-76750",
+      "published_at": "2026-12-01T17:50:32Z",
+      "title": "Strong Revenue Beats and Gemini AI Integration Improved Alphabet’s (GOOGL) Growth Outlook",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strong-revenue-beats-gemini-ai-175032842.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-17-10277",
+      "published_at": "2026-12-01T17:37:35Z",
+      "title": "Claude AI Predicts When Bitcoin Could Get Back to $100,000",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/01/claude-ai-predicts-when-bitcoin-could-get-back-to-100000/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-11-75452",
+      "published_at": "2026-12-01T17:36:33Z",
+      "title": "Early Adoption of Muse AI Assistant Expands Meta Platforms (META) Revenue Beyond Advertising",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/early-adoption-muse-ai-assistant-173633923.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-12-77294",
       "published_at": "2026-12-01T17:22:18Z",
       "title": "Palo Alto Networks (PANW) Benefited from Robust Results and Positive Outlook",
       "tag": "Earnings",
@@ -20,25 +155,16 @@
       "summary": null
     },
     {
-      "id": "rss-0-5944",
+      "id": "rss-13-25811",
       "published_at": "2026-12-01T17:04:58Z",
-      "title": "Trump Media borrowed against Bitcoin to pay off its Bitcoin debt",
+      "title": "Trump Media borrowed against bitcoin to pay off its bitcoin debt",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://finance.yahoo.com/video/trump-media-borrowed-against-bitcoin-to-pay-off-its-bitcoin-debt-170458773.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-10-90956",
-      "published_at": "2026-12-01T16:46:51Z",
-      "title": "Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-3-3105",
+      "id": "rss-14-8225",
       "published_at": "2026-12-01T16:39:18Z",
       "title": "Strategy Stock Is Up After Its MSCI Exit. Here's Why That Isn't Odd.",
       "tag": "News",
@@ -47,138 +173,12 @@
       "summary": null
     },
     {
-      "id": "rss-11-51028",
+      "id": "rss-18-19850",
       "published_at": "2026-12-01T15:58:13Z",
       "title": "Trump Media Eyes Bitcoin Sales After Securing a $450 Million Loan",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://247wallst.com/investing/cryptocurrency/2026/12/01/trump-media-eyes-bitcoin-sales-after-securing-a-450-million-loan/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-4-39282",
-      "published_at": "2026-12-01T15:54:14Z",
-      "title": "Before the bell: Crypto just did something Wall Street couldn't",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-just-did-something-wall-street-couldnt?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-1-91474",
-      "published_at": "2026-12-01T15:41:03Z",
-      "title": "Bitcoin's bear market is now the longest ever — and by far the shallowest",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/article/bitcoins-bear-market-is-now-the-longest-ever--and-by-far-the-shallowest-154103549.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-12-66691",
-      "published_at": "2026-12-01T15:37:49Z",
-      "title": "Crypto-linked stocks bounce as Bitcoin tops $60,000, but ETF outflows signal fragility",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-linked-stocks-bounce-bitcoin-153749562.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-41676",
-      "published_at": "2026-12-01T15:09:48Z",
-      "title": "Accelerated Revenue Growth and Margin Expansion Drove Veeva Systems (VEEV) in Q3",
-      "tag": "Earnings",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/accelerated-revenue-growth-margin-expansion-150948184.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-5-47675",
-      "published_at": "2026-12-01T15:02:19Z",
-      "title": "Want $9,000 in Passive Income? Invest $10,000 Into These 5 Dividend Stocks.",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/01/want-9000-in-passive-income-invest-10000-into-these-5-dividend-stocks/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-6-10732",
-      "published_at": "2026-12-01T14:41:00Z",
-      "title": "How Anthropic Is Boosting Strategy and Crypto Stocks a Day After Causing Panic",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/a73e399f-9325-3f85-93ec-4a7381b84429/how-anthropic-is-boosting.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-37758",
-      "published_at": "2026-12-01T14:37:30Z",
-      "title": "Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/e924b8fa-8c8f-30c1-bbbf-3bae386a5eef/robinhood%2C-coinbase-surge-as.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-7-61905",
-      "published_at": "2026-12-01T14:33:29Z",
-      "title": "Strategy Soars 7% as Bitcoin Rebounds: Cryptographer Calls Anthropic Encryption Rumor “Silly to Begin With”",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/strategy-soars-7-as-bitcoin-rebounds-cryptographer-calls-anthropic-encryption-rumor-silly-to-begin-with?ref=yahoofinance&tlnk=yf-261201-cr949p25&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-15-28636",
-      "published_at": "2026-12-01T13:57:00Z",
-      "title": "Anthropic, Nvidia, Bloom Energy, Marvell, Cerebras, and More Stocks That Explain Today’s Market",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/8be73f57-9ca2-377e-b2e3-a519524dad17/anthropic%2C-nvidia%2C-bloom.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-8-26623",
-      "published_at": "2026-12-01T13:29:44Z",
-      "title": "MicroStrategy Stock Shrugs Off MSCI Exit With 10% Gain. Here's What the Market Saw",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://beincrypto.com/microstrategy-stock-msci-exit-gain/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-16-38195",
-      "published_at": "2026-12-01T13:12:00Z",
-      "title": "Bitcoin Bounces as Encryption Fears Fade, but Record ETF Outflows and Fed Hike Loom",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.cryptoprowl.com/releases/bitcoin-bounces-as-encryption-fears-fade-but-record-etf-outflows-and-fed-hike-loom-8154?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-17-68204",
-      "published_at": "2026-12-01T12:47:37Z",
-      "title": "Coinbase Stock Could Benefit From the Next Cryptocurrency Rally",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/01/coinbase-stock-could-benefit-from-the-next-cryptocurrency-rally/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-18-88177",
-      "published_at": "2026-12-01T12:34:00Z",
-      "title": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/d2154768-f818-3e23-80b4-53de20f0c691/anthropic-vs-nvidia%3A-the.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-9-67881",
-      "published_at": "2026-12-01T12:08:27Z",
-      "title": "Could Strategy (MSTR) Stock Be Exposed If Bitcoin Encryption Ever Breaks?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/could-strategy-mstr-stock-exposed-120827541.html?.tsrc=rss",
       "summary": null
     },
     {

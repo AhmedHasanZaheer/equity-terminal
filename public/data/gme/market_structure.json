@@ -2,11 +2,11 @@
   "_meta": {
     "source": "FINRA RegSHO + FINRA Weekly ATS + SEC FTD + OCC FLEX + 13F Holders",
     "source_url": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-    "fetched_at": "2026-12-01T17:33:01Z",
+    "fetched_at": "2026-12-02T16:58:54Z",
     "filing_accession": null,
     "formula_notes": null,
-    "status": "LIVE",
-    "stale_reason": null,
+    "status": "STALE",
+    "stale_reason": "Degraded sub-feeds: short_interest:STALE, institutional_holders:STALE",
     "last_attempted_at": null
   },
   "data": {
@@ -14,8 +14,8 @@
     "short_volume": {
       "_meta": {
         "source": "FINRA RegSHO Daily Short Sale Volume (CNMS)",
-        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261130.txt",
-        "fetched_at": "2026-12-01T17:32:58Z",
+        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261201.txt",
+        "fetched_at": "2026-12-02T16:58:48Z",
         "filing_accession": null,
         "formula_notes": "Short % = ShortVolume / TotalVolume * 100 across FINRA Consolidated NMS TRF/ADF reports.",
         "status": "LIVE",
@@ -23,14 +23,6 @@
         "last_attempted_at": null
       },
       "days": [
-        {
-          "date": "2026-10-19",
-          "short_volume": 1790294.68,
-          "short_exempt_volume": 4124.0,
-          "total_volume": 3459798.16,
-          "short_pct": 51.75,
-          "market": "B,Q,N"
-        },
         {
           "date": "2026-10-20",
           "short_volume": 2201902.64,
@@ -262,6 +254,14 @@
           "total_volume": 3335806.28,
           "short_pct": 55.02,
           "market": "B,Q,N"
+        },
+        {
+          "date": "2026-12-01",
+          "short_volume": 1591850.97,
+          "short_exempt_volume": 13518.0,
+          "total_volume": 2654015.02,
+          "short_pct": 59.98,
+          "market": "B,Q,N"
         }
       ]
     },
@@ -269,7 +269,7 @@
       "_meta": {
         "source": "FINRA OTC Transparency Weekly ATS Summary",
         "source_url": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-        "fetched_at": "2026-12-01T17:32:59Z",
+        "fetched_at": "2026-12-02T16:58:48Z",
         "filing_accession": null,
         "formula_notes": "ATS_W_SMBL aggregate weekly volume plus ATS_W_SMBL_FIRM MPID venue breakdown for week starting 2026-11-09.",
         "status": "LIVE",
@@ -673,7 +673,7 @@
       "_meta": {
         "source": "SEC CNS Fails-to-Deliver Data",
         "source_url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202611a.zip",
-        "fetched_at": "2026-12-01T17:33:00Z",
+        "fetched_at": "2026-12-02T16:58:52Z",
         "filing_accession": null,
         "formula_notes": "Notional USD = Quantity (Fails) × Settlement Price from SEC half-month CNS ZIP archives.",
         "status": "LIVE",
@@ -848,157 +848,157 @@
     "occ_flex": {
       "_meta": {
         "source": "OCC Daily Equity FLEX Open Interest Report",
-        "source_url": "https://marketdata.theocc.com/flex-reports?reportType=OI&optionType=E&reportDate=20261130",
-        "fetched_at": "2026-12-01T17:33:01Z",
+        "source_url": "https://marketdata.theocc.com/flex-reports?reportType=OI&optionType=E&reportDate=20261201",
+        "fetched_at": "2026-12-02T16:58:53Z",
         "filing_accession": null,
         "formula_notes": "Notional OI USD = Open Interest × OCC Mark Price × 100. Paired C+P contracts with matching expiry, strike & OI are flagged as synthetic combo blocks.",
         "status": "LIVE",
         "stale_reason": null,
         "last_attempted_at": null
       },
-      "report_date": "2026-11-30",
+      "report_date": "2026-12-01",
       "records": [
         {
-          "report_date": "2026-11-30",
+          "report_date": "2026-12-01",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "C",
           "expiration": "2026-12-04",
           "strike": 25.0,
-          "mark_price": 0.8626,
+          "mark_price": 0.8338,
           "open_interest": 6000,
-          "notional_oi_usd": 517560.0,
+          "notional_oi_usd": 500280.0,
           "paired_combo_id": "SYNTH-01"
         },
         {
-          "report_date": "2026-11-30",
+          "report_date": "2026-12-01",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "P",
           "expiration": "2026-12-04",
           "strike": 25.0,
-          "mark_price": 0.2848,
+          "mark_price": 0.2096,
           "open_interest": 6000,
-          "notional_oi_usd": 170880.0,
+          "notional_oi_usd": 125760.0,
           "paired_combo_id": "SYNTH-01"
         },
         {
-          "report_date": "2026-11-30",
+          "report_date": "2026-12-01",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "C",
           "expiration": "2026-12-18",
           "strike": 25.0,
-          "mark_price": 1.7001,
+          "mark_price": 1.66,
           "open_interest": 3400,
-          "notional_oi_usd": 578034.0,
+          "notional_oi_usd": 564400.0,
           "paired_combo_id": "SYNTH-02"
         },
         {
-          "report_date": "2026-11-30",
+          "report_date": "2026-12-01",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "P",
           "expiration": "2026-12-18",
           "strike": 25.0,
-          "mark_price": 1.051,
+          "mark_price": 1.0031,
           "open_interest": 3400,
-          "notional_oi_usd": 357340.0,
+          "notional_oi_usd": 341054.0,
           "paired_combo_id": "SYNTH-02"
         },
         {
-          "report_date": "2026-11-30",
+          "report_date": "2026-12-01",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "C",
           "expiration": "2026-12-18",
           "strike": 25.01,
-          "mark_price": 1.6948,
+          "mark_price": 1.6549,
           "open_interest": 2615,
-          "notional_oi_usd": 443190.2,
+          "notional_oi_usd": 432756.35,
           "paired_combo_id": "SYNTH-03"
         },
         {
-          "report_date": "2026-11-30",
+          "report_date": "2026-12-01",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "P",
           "expiration": "2026-12-18",
           "strike": 25.01,
-          "mark_price": 1.0558,
+          "mark_price": 1.008,
           "open_interest": 2615,
-          "notional_oi_usd": 276091.7,
+          "notional_oi_usd": 263592.0,
           "paired_combo_id": "SYNTH-03"
         },
         {
-          "report_date": "2026-11-30",
+          "report_date": "2026-12-01",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "C",
           "expiration": "2026-12-18",
           "strike": 27.0,
-          "mark_price": 0.8322,
+          "mark_price": 0.8774,
           "open_interest": 10000,
-          "notional_oi_usd": 832200.0,
+          "notional_oi_usd": 877400.0,
           "paired_combo_id": "SYNTH-04"
         },
         {
-          "report_date": "2026-11-30",
+          "report_date": "2026-12-01",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "P",
           "expiration": "2026-12-18",
           "strike": 27.0,
-          "mark_price": 2.1791,
+          "mark_price": 2.2166,
           "open_interest": 10000,
-          "notional_oi_usd": 2179100.0,
+          "notional_oi_usd": 2216600.0,
           "paired_combo_id": "SYNTH-04"
         },
         {
-          "report_date": "2026-11-30",
+          "report_date": "2026-12-01",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "C",
           "expiration": "2027-01-15",
           "strike": 25.0,
-          "mark_price": 2.2024,
+          "mark_price": 2.2197,
           "open_interest": 15000,
-          "notional_oi_usd": 3303600.0,
+          "notional_oi_usd": 3329550.0,
           "paired_combo_id": "SYNTH-05"
         },
         {
-          "report_date": "2026-11-30",
+          "report_date": "2026-12-01",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "P",
           "expiration": "2027-01-15",
           "strike": 25.0,
-          "mark_price": 1.46,
+          "mark_price": 1.4245,
           "open_interest": 15000,
-          "notional_oi_usd": 2190000.0,
+          "notional_oi_usd": 2136750.0,
           "paired_combo_id": "SYNTH-05"
         },
         {
-          "report_date": "2026-11-30",
+          "report_date": "2026-12-01",
           "raw_symbol": "1GME",
           "root_symbol": "GME",
           "style": "American",
           "option_type": "C",
           "expiration": "2028-01-20",
           "strike": 32.0,
-          "mark_price": 4.1541,
+          "mark_price": 3.8681,
           "open_interest": 7750,
-          "notional_oi_usd": 3219427.5,
+          "notional_oi_usd": 2997777.5,
           "paired_combo_id": null
         }
       ]
@@ -1010,9 +1010,9 @@
         "fetched_at": "2026-12-01T17:33:01Z",
         "filing_accession": null,
         "formula_notes": "Short % of Float = Shares Short / Public Float; Days to Cover = Shares Short / Avg Volume.",
-        "status": "LIVE",
-        "stale_reason": null,
-        "last_attempted_at": null
+        "status": "STALE",
+        "stale_reason": "ValueError: yfinance returned empty short interest & float metadata for GME",
+        "last_attempted_at": "2026-12-02T16:58:54Z"
       },
       "shares_short": 41054446,
       "short_pct_float": 8.83,
@@ -1029,9 +1029,9 @@
         "fetched_at": "2026-12-01T17:33:01Z",
         "filing_accession": null,
         "formula_notes": "Top 15 13F institutions and top 15 mutual funds kept strictly separate to prevent parent/fund double counting.",
-        "status": "LIVE",
-        "stale_reason": null,
-        "last_attempted_at": null
+        "status": "STALE",
+        "stale_reason": "ValueError: yfinance returned empty institutional & mutual fund holders for GME",
+        "last_attempted_at": "2026-12-02T16:58:54Z"
       },
       "institutional": [
         {
