@@ -2,7 +2,7 @@
   "_meta": {
     "source": "yfinance Equities + Coinbase Spot + FRED US Treasury",
     "source_url": "https://finance.yahoo.com/quote/GME",
-    "fetched_at": "2026-12-02T16:58:45Z",
+    "fetched_at": "2026-12-03T21:08:37Z",
     "filing_accession": null,
     "formula_notes": "Daily OHLCV unadjusted; Risk-free rate sourced from FRED DGS3MO CSV.",
     "status": "LIVE",
@@ -12,39 +12,23 @@
   "data": {
     "ticker": "GME",
     "quote": {
-      "price": 25.6659,
-      "previous_close": 25.62,
-      "change": 0.0459,
-      "change_pct": 0.18,
-      "open": 25.5,
-      "day_high": 25.8299,
-      "day_low": 25.49,
-      "volume": 1100932,
-      "avg_volume": null,
-      "market_cap": 12948471594.352283,
+      "price": 25.43,
+      "previous_close": 25.67,
+      "change": -0.24,
+      "change_pct": -0.93,
+      "open": 25.12,
+      "day_high": 25.5,
+      "day_low": 24.93,
+      "volume": 4591990,
+      "avg_volume": 8906054,
+      "market_cap": 12829460329.661484,
       "fifty_two_week_high": 28.299999237060547,
       "fifty_two_week_low": 17.790000915527344,
       "dividend_yield": 0.0,
       "currency": "USD",
-      "market_state": null
+      "market_state": "POST"
     },
     "history": [
-      {
-        "time": "2024-12-02",
-        "open": 28.96,
-        "high": 29.37,
-        "low": 26.75,
-        "close": 27.27,
-        "volume": 13576600
-      },
-      {
-        "time": "2024-12-03",
-        "open": 26.55,
-        "high": 27.59,
-        "low": 26.49,
-        "close": 27.44,
-        "volume": 6009900
-      },
       {
         "time": "2024-12-04",
         "open": 27.07,
@@ -4040,22 +4024,22 @@
       {
         "time": "2026-12-02",
         "open": 25.5,
-        "high": 25.8299,
+        "high": 25.85,
         "low": 25.49,
-        "close": 25.6659,
-        "volume": 1100932
+        "close": 25.69,
+        "volume": 2948100
+      },
+      {
+        "time": "2026-12-03",
+        "open": 25.12,
+        "high": 25.5,
+        "low": 24.93,
+        "close": 25.43,
+        "volume": 4591990
       }
     ],
     "benchmark_symbol": "SPY",
     "benchmark_history": [
-      {
-        "time": "2024-12-02",
-        "close": 603.63
-      },
-      {
-        "time": "2024-12-03",
-        "close": 603.91
-      },
       {
         "time": "2024-12-04",
         "close": 607.66
@@ -6054,34 +6038,60 @@
       },
       {
         "time": "2026-12-02",
-        "close": 739.2
+        "close": 738.86
+      },
+      {
+        "time": "2026-12-03",
+        "close": 739.27
       }
     ],
-    "earnings_history": [],
+    "earnings_history": [
+      {
+        "quarter": "2025-10-31",
+        "eps_actual": 0.24,
+        "eps_estimate": 0.2,
+        "eps_diff": 0.04,
+        "surprise_pct": 20.0
+      },
+      {
+        "quarter": "2026-04-30",
+        "eps_actual": 0.3,
+        "eps_estimate": 0.16,
+        "eps_diff": 0.14,
+        "surprise_pct": 87.5
+      },
+      {
+        "quarter": "2026-07-31",
+        "eps_actual": 0.27,
+        "eps_estimate": 0.27,
+        "eps_diff": 0.0,
+        "surprise_pct": 0.0
+      }
+    ],
     "live_assets": {
       "ebay_stake": {
         "id": "ebay_stake",
         "label": "eBay Inc. Equity Stake (EBAY)",
         "asset_type": "equity",
         "quote_symbol": "EBAY",
-        "price": 110.185,
-        "previous_close": 109.0,
-        "change_pct": 1.09,
+        "price": 107.39,
+        "previous_close": 109.05,
+        "change_pct": -1.52,
         "source": "yfinance Equity Quote",
         "source_url": "https://finance.yahoo.com/quote/EBAY",
-        "fetched_at": "2026-12-02T16:58:45Z"
+        "fetched_at": "2026-12-03T21:08:37Z"
       },
       "btc_treasury": {
         "id": "btc_treasury",
         "label": "Bitcoin Treasury Reserve (4,710 BTC)",
         "asset_type": "crypto",
         "quote_symbol": "BTC-USD",
-        "price": 59675.02,
+        "price": 52089.24,
         "previous_close": null,
         "change_pct": null,
         "source": "Coinbase Public Spot API",
         "source_url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
-        "fetched_at": "2026-12-02T16:58:45Z"
+        "fetched_at": "2026-12-03T21:08:37Z"
       }
     },
     "risk_free_rate": {
@@ -6089,15 +6099,15 @@
       "label": "US Treasury 3M Constant Maturity",
       "rate_pct": 4.32,
       "rate_decimal": 0.0432,
-      "observation_date": "2026-11-30",
+      "observation_date": "2026-12-01",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO"
     },
     "treasury_10y": {
       "series_id": "DGS10",
       "label": "US Treasury 10Y Constant Maturity",
-      "rate_pct": 4.93,
-      "rate_decimal": 0.0493,
-      "observation_date": "2026-11-30",
+      "rate_pct": 5.06,
+      "rate_decimal": 0.0506,
+      "observation_date": "2026-12-01",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
     }
   }

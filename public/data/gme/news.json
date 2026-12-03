@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GME&region=US&lang=en-US",
-    "fetched_at": "2026-12-02T16:58:54Z",
+    "fetched_at": "2026-12-03T21:08:47Z",
     "filing_accession": "0001326380-26-000071",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,7 +11,25 @@
   },
   "data": [
     {
-      "id": "rss-15-8103",
+      "id": "rss-0-25487",
+      "published_at": "2026-12-03T04:20:42Z",
+      "title": "GME, EBAY Stocks In Focus: GameStop’s ‘Game Informer Vault’ Auction Bid Reaches $100M On eBay",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/gme-ebay-stocks-in-focus-game-stop-game-informer-vault-auction-100-million-e-bay/cN55QhGR9qO?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-14-97130",
+      "published_at": "2026-12-02T22:20:02Z",
+      "title": "DoorDash vs. GameStop: Which Consumer Stock Is a Better Buy for 2027?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/02/doordash-vs-gamestop-which-consumer-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-38466",
       "published_at": "2026-11-30T18:39:00Z",
       "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List",
       "tag": "News",
@@ -20,7 +38,7 @@
       "summary": null
     },
     {
-      "id": "rss-14-39901",
+      "id": "rss-15-46983",
       "published_at": "2026-11-29T15:00:00Z",
       "title": "From SpaceX to Jersey Mike’s, companies are finally taking retail investors seriously",
       "tag": "News",
@@ -29,7 +47,7 @@
       "summary": null
     },
     {
-      "id": "rss-0-82968",
+      "id": "rss-1-34148",
       "published_at": "2026-11-25T23:11:00Z",
       "title": "Roaring Kitty Redux",
       "tag": "News",
@@ -38,7 +56,7 @@
       "summary": null
     },
     {
-      "id": "rss-16-97717",
+      "id": "rss-17-4205",
       "published_at": "2026-11-25T21:45:02Z",
       "title": "GameStop (GME) Dips More Than Broader Market: What You Should Know",
       "tag": "News",
@@ -56,7 +74,7 @@
       "summary": "Report date: 2026-11-24"
     },
     {
-      "id": "rss-1-2109",
+      "id": "rss-2-95407",
       "published_at": "2026-11-25T15:12:32Z",
       "title": "Does GameStop (GME) Stock Look Cheap For Its Cash Flow?",
       "tag": "News",
@@ -65,7 +83,7 @@
       "summary": null
     },
     {
-      "id": "rss-2-5696",
+      "id": "rss-3-58342",
       "published_at": "2026-11-25T14:09:40Z",
       "title": "Will Buy Coverage Change GameStop Stock Narrative",
       "tag": "News",
@@ -74,7 +92,7 @@
       "summary": null
     },
     {
-      "id": "rss-3-92148",
+      "id": "rss-4-88038",
       "published_at": "2026-11-25T12:54:29Z",
       "title": "GameStop Tops Amazon in Stock Ratings Ahead of Holiday Season",
       "tag": "News",
@@ -83,7 +101,7 @@
       "summary": null
     },
     {
-      "id": "rss-4-69678",
+      "id": "rss-5-68197",
       "published_at": "2026-11-25T00:07:50Z",
       "title": "Jim Cramer Says GameStop’s Turnaround Plan “Actually Works.” Should You Buy?",
       "tag": "News",
@@ -92,7 +110,7 @@
       "summary": null
     },
     {
-      "id": "rss-5-59480",
+      "id": "rss-6-82599",
       "published_at": "2026-11-24T22:48:12Z",
       "title": "Needham Says GameStop Is More Than a Meme Stock Now—and Sees 20% Upside",
       "tag": "News",
@@ -101,7 +119,7 @@
       "summary": null
     },
     {
-      "id": "rss-6-67862",
+      "id": "rss-7-52069",
       "published_at": "2026-11-24T21:24:00Z",
       "title": "GameStop Stock (GME) Has 4 Reasons to Rally Beyond Its Meme-Stock Fame",
       "tag": "News",
@@ -110,7 +128,7 @@
       "summary": null
     },
     {
-      "id": "rss-7-36330",
+      "id": "rss-8-15186",
       "published_at": "2026-11-24T19:58:07Z",
       "title": "GME Stock Alert: GameStop Just Scored a New 'Buy' Rating",
       "tag": "News",
@@ -119,7 +137,7 @@
       "summary": null
     },
     {
-      "id": "rss-8-55441",
+      "id": "rss-9-87888",
       "published_at": "2026-11-24T15:10:00Z",
       "title": "Needham Starts GameStop at Buy, Says It's More Than a Meme Stock",
       "tag": "News",
@@ -128,7 +146,7 @@
       "summary": null
     },
     {
-      "id": "rss-9-2623",
+      "id": "rss-10-61108",
       "published_at": "2026-11-24T14:48:15Z",
       "title": "Micron downgraded, GameStop initiated: Wall Street's top analyst calls",
       "tag": "News",
@@ -137,7 +155,7 @@
       "summary": null
     },
     {
-      "id": "rss-10-52321",
+      "id": "rss-11-19917",
       "published_at": "2026-11-24T12:29:17Z",
       "title": "Needham Initiates GameStop At ‘Buy’ — Says Collectibles Push And Improved Profitability Could Unlock Upside For GME",
       "tag": "News",
@@ -146,7 +164,7 @@
       "summary": null
     },
     {
-      "id": "rss-17-94963",
+      "id": "rss-18-99741",
       "published_at": "2026-11-23T23:10:02Z",
       "title": "Central Garden (CENTA) Reports Q4 Loss, Lags Revenue Estimates",
       "tag": "Earnings",
@@ -155,7 +173,7 @@
       "summary": null
     },
     {
-      "id": "rss-18-38084",
+      "id": "rss-19-57839",
       "published_at": "2026-11-23T13:30:02Z",
       "title": "Wall Street Analysts See GameStop (GME) as a Buy: Should You Invest?",
       "tag": "News",
@@ -164,7 +182,7 @@
       "summary": null
     },
     {
-      "id": "rss-11-58109",
+      "id": "rss-12-48902",
       "published_at": "2026-11-23T05:17:44Z",
       "title": "GME Stock Heads For A Green Month: Wall Street Reportedly Sees A New Growth Story Beyond The Meme-Stock Hype",
       "tag": "News",
@@ -173,21 +191,12 @@
       "summary": null
     },
     {
-      "id": "rss-12-9218",
+      "id": "rss-13-62467",
       "published_at": "2026-11-23T03:01:39Z",
       "title": "Nasdaq, Dow, S&P 500 Futures Jump Nearly 2% After Brutal Tech Selloff Last Week: GME, JNJ, ALNY, GAP In Focus",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://stocktwits.com/news-articles/markets/equity/stock-market-today-nasdaq-dow-futures-rise-ai-selloff-gme-jnj-stocks/cNbYVFiR9ST?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-45028",
-      "published_at": "2026-11-19T23:01:05Z",
-      "title": "S&P 500, Nasdaq, Dow End Lower As Anthropic Trading Debut Fails To Provide Adequate Confidence —  ANT, META, AAPL, GME In Focus",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-end-lower-as-anthropic-trading-debut-fails-to-provide-adequate-confidence/cNbio2mR90v?.tsrc=rss",
       "summary": null
     },
     {

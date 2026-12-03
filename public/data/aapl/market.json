@@ -2,7 +2,7 @@
   "_meta": {
     "source": "yfinance Equities + Coinbase Spot + FRED US Treasury",
     "source_url": "https://finance.yahoo.com/quote/AAPL",
-    "fetched_at": "2026-12-02T16:58:57Z",
+    "fetched_at": "2026-12-03T21:08:50Z",
     "filing_accession": null,
     "formula_notes": "Daily OHLCV unadjusted; Risk-free rate sourced from FRED DGS3MO CSV.",
     "status": "LIVE",
@@ -12,39 +12,23 @@
   "data": {
     "ticker": "AAPL",
     "quote": {
-      "price": 351.18,
-      "previous_close": 352.17,
-      "change": -0.99,
-      "change_pct": -0.28,
-      "open": 352.005,
-      "day_high": 352.305,
-      "day_low": 349.46,
-      "volume": 8555101,
-      "avg_volume": null,
-      "market_cap": 5103411568323.12,
+      "price": 346.85,
+      "previous_close": 350.5594,
+      "change": -3.7094,
+      "change_pct": -1.06,
+      "open": 349.4,
+      "day_high": 349.45,
+      "day_low": 343.72,
+      "volume": 31271975,
+      "avg_volume": 43992362,
+      "market_cap": 5040487415397.4,
       "fifty_two_week_high": 360.8299865722656,
       "fifty_two_week_low": 243.4199981689453,
-      "dividend_yield": 0.0,
+      "dividend_yield": 0.003056,
       "currency": "USD",
-      "market_state": null
+      "market_state": "POST"
     },
     "history": [
-      {
-        "time": "2024-12-02",
-        "open": 237.27,
-        "high": 240.79,
-        "low": 237.16,
-        "close": 239.59,
-        "volume": 48137100
-      },
-      {
-        "time": "2024-12-03",
-        "open": 239.81,
-        "high": 242.76,
-        "low": 238.9,
-        "close": 242.65,
-        "volume": 38861000
-      },
       {
         "time": "2024-12-04",
         "open": 242.87,
@@ -4035,27 +4019,27 @@
         "high": 351.72,
         "low": 348.45,
         "close": 351.19,
-        "volume": 38396200
+        "volume": 38480700
       },
       {
         "time": "2026-12-02",
-        "open": 352.005,
-        "high": 352.305,
+        "open": 352.07,
+        "high": 352.31,
         "low": 349.46,
-        "close": 351.18,
-        "volume": 8554672
+        "close": 350.95,
+        "volume": 30797300
+      },
+      {
+        "time": "2026-12-03",
+        "open": 349.4,
+        "high": 349.45,
+        "low": 343.72,
+        "close": 346.85,
+        "volume": 31271975
       }
     ],
     "benchmark_symbol": "SPY",
     "benchmark_history": [
-      {
-        "time": "2024-12-02",
-        "close": 603.63
-      },
-      {
-        "time": "2024-12-03",
-        "close": 603.91
-      },
       {
         "time": "2024-12-04",
         "close": 607.66
@@ -6054,25 +6038,58 @@
       },
       {
         "time": "2026-12-02",
-        "close": 739.2
+        "close": 738.86
+      },
+      {
+        "time": "2026-12-03",
+        "close": 739.27
       }
     ],
-    "earnings_history": [],
+    "earnings_history": [
+      {
+        "quarter": "2025-12-31",
+        "eps_actual": 2.84,
+        "eps_estimate": 2.6708,
+        "eps_diff": 0.17,
+        "surprise_pct": 6.34
+      },
+      {
+        "quarter": "2026-03-31",
+        "eps_actual": 2.01,
+        "eps_estimate": 1.9427,
+        "eps_diff": 0.07,
+        "surprise_pct": 3.46
+      },
+      {
+        "quarter": "2026-06-30",
+        "eps_actual": 2.02,
+        "eps_estimate": 1.8924,
+        "eps_diff": 0.13,
+        "surprise_pct": 6.74
+      },
+      {
+        "quarter": "2026-09-30",
+        "eps_actual": 2.1,
+        "eps_estimate": 1.9848,
+        "eps_diff": 0.12,
+        "surprise_pct": 5.8
+      }
+    ],
     "live_assets": {},
     "risk_free_rate": {
       "series_id": "DGS3MO",
       "label": "US Treasury 3M Constant Maturity",
       "rate_pct": 4.32,
       "rate_decimal": 0.0432,
-      "observation_date": "2026-11-30",
+      "observation_date": "2026-12-01",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO"
     },
     "treasury_10y": {
       "series_id": "DGS10",
       "label": "US Treasury 10Y Constant Maturity",
-      "rate_pct": 4.93,
-      "rate_decimal": 0.0493,
-      "observation_date": "2026-11-30",
+      "rate_pct": 5.06,
+      "rate_decimal": 0.0506,
+      "observation_date": "2026-12-01",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
     }
   }
