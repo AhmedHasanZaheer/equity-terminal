@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Derived SOTP Engine (SEC XBRL + Live Market Quotes)",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
-    "fetched_at": "2026-12-03T21:09:20Z",
+    "fetched_at": "2026-12-04T10:48:02Z",
     "filing_accession": "0001045810-26-000075",
     "formula_notes": "SOTP Floor = (Cash + Marketable Sec + Live MTM Assets + OpCo EV - Debt) / Shares Outstanding.",
     "status": "LIVE",

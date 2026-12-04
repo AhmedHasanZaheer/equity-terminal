@@ -2,7 +2,7 @@
   "_meta": {
     "source": "SEC EDGAR Submissions, XBRL CompanyFacts & Form 4 XML",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050446.json",
-    "fetched_at": "2026-12-03T21:09:05Z",
+    "fetched_at": "2026-12-04T10:47:52Z",
     "filing_accession": "0001050446-26-000060",
     "formula_notes": "Quarterly duration facts filtered to 65-110 day windows; Q4 derived from 10-K annual minus Q1-Q3; Form 4 XML parsed directly from EDGAR archives.",
     "status": "LIVE",

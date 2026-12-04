@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Terminal Registry Builder",
     "source_url": "config/tickers/",
-    "fetched_at": "2026-12-03T21:09:33Z",
+    "fetched_at": "2026-12-04T10:48:10Z",
     "filing_accession": null,
     "formula_notes": null,
     "status": "LIVE",
@@ -20,16 +20,16 @@
       "naics_label": "Electronics & Appliance Retailers",
       "default_flagship": true,
       "spot_price": 25.43,
-      "change_pct": -0.93,
-      "sotp_floor_mtm": 19.2,
-      "margin_of_safety_pct": -24.49,
-      "net_gex_total_usd": 28672853.32,
-      "front_atm_iv": 38.28,
-      "finra_short_vol_pct": 65.6,
+      "change_pct": 0.2,
+      "sotp_floor_mtm": 19.19,
+      "margin_of_safety_pct": -24.52,
+      "net_gex_total_usd": -26659.18,
+      "front_atm_iv": 77.22,
+      "finra_short_vol_pct": 37.16,
       "short_pct_float": 8.83,
       "next_earnings_date": "2026-12-08",
       "overall_status": "LIVE",
-      "last_updated": "2026-12-03T21:08:47Z"
+      "last_updated": "2026-12-04T10:47:41Z"
     },
     {
       "ticker": "AAPL",
@@ -40,16 +40,16 @@
       "naics_label": "Radio & Television Broadcasting & Wireless Communications Equipment Manufacturing",
       "default_flagship": false,
       "spot_price": 346.85,
-      "change_pct": -1.06,
+      "change_pct": 0.13,
       "sotp_floor_mtm": 308.46,
       "margin_of_safety_pct": -11.07,
-      "net_gex_total_usd": 423759211.12,
-      "front_atm_iv": 19.63,
-      "finra_short_vol_pct": 46.53,
+      "net_gex_total_usd": 38845.94,
+      "front_atm_iv": 22.52,
+      "finra_short_vol_pct": 59.27,
       "short_pct_float": 0.99,
       "next_earnings_date": "2027-01-28",
       "overall_status": "LIVE",
-      "last_updated": "2026-12-03T21:09:03Z"
+      "last_updated": "2026-12-04T10:47:50Z"
     },
     {
       "ticker": "MSTR",
@@ -60,16 +60,16 @@
       "naics_label": "Bitcoin Treasury & Enterprise Analytics",
       "default_flagship": false,
       "spot_price": 70.96,
-      "change_pct": -13.83,
-      "sotp_floor_mtm": 74.31,
-      "margin_of_safety_pct": 4.72,
-      "net_gex_total_usd": -37834500.31,
-      "front_atm_iv": 121.48,
-      "finra_short_vol_pct": 31.06,
+      "change_pct": -1.42,
+      "sotp_floor_mtm": 72.72,
+      "margin_of_safety_pct": 2.48,
+      "net_gex_total_usd": 13361.6,
+      "front_atm_iv": 139.25,
+      "finra_short_vol_pct": 25.26,
       "short_pct_float": 6.8,
       "next_earnings_date": "2027-02-04",
       "overall_status": "LIVE",
-      "last_updated": "2026-12-03T21:09:17Z"
+      "last_updated": "2026-12-04T10:48:00Z"
     },
     {
       "ticker": "NVDA",
@@ -80,16 +80,16 @@
       "naics_label": "Semiconductor and Related Device Manufacturing",
       "default_flagship": false,
       "spot_price": 150.57,
-      "change_pct": 0.45,
+      "change_pct": 0.72,
       "sotp_floor_mtm": 198.25,
       "margin_of_safety_pct": 31.67,
-      "net_gex_total_usd": 77603711.63,
-      "front_atm_iv": 61.02,
-      "finra_short_vol_pct": 41.7,
+      "net_gex_total_usd": 11825.78,
+      "front_atm_iv": 66.84,
+      "finra_short_vol_pct": 33.71,
       "short_pct_float": 1.32,
       "next_earnings_date": "2027-02-24",
       "overall_status": "LIVE",
-      "last_updated": "2026-12-03T21:09:33Z"
+      "last_updated": "2026-12-04T10:48:10Z"
     }
   ]
 }

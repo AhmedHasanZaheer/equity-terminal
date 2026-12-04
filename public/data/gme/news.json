@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GME&region=US&lang=en-US",
-    "fetched_at": "2026-12-03T21:08:47Z",
+    "fetched_at": "2026-12-04T10:47:41Z",
     "filing_accession": "0001326380-26-000071",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,7 +11,34 @@
   },
   "data": [
     {
-      "id": "rss-0-25487",
+      "id": "rss-0-92875",
+      "published_at": "2026-12-04T04:10:50Z",
+      "title": "'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/neither-credible-nor-attractive-gamestop-041050421.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-54146",
+      "published_at": "2026-12-04T03:24:18Z",
+      "title": "GameStop’s Ryan Cohen Slams eBay For Halting Game Archive Auction At $100M: ‘We Find It Neither Credible Nor Attractive’",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/gamestop-ebay-100-million-game-informer-vault-auction-ryan-cohen/cN54SRMR9A6?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-30199",
+      "published_at": "2026-12-03T21:45:03Z",
+      "title": "GameStop (GME) Stock Sinks As Market Gains: What You Should Know",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-stock-sinks-market-214503557.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-22239",
       "published_at": "2026-12-03T04:20:42Z",
       "title": "GME, EBAY Stocks In Focus: GameStop’s ‘Game Informer Vault’ Auction Bid Reaches $100M On eBay",
       "tag": "News",
@@ -20,7 +47,7 @@
       "summary": null
     },
     {
-      "id": "rss-14-97130",
+      "id": "rss-14-83121",
       "published_at": "2026-12-02T22:20:02Z",
       "title": "DoorDash vs. GameStop: Which Consumer Stock Is a Better Buy for 2027?",
       "tag": "News",
@@ -29,7 +56,7 @@
       "summary": null
     },
     {
-      "id": "rss-16-38466",
+      "id": "rss-17-40271",
       "published_at": "2026-11-30T18:39:00Z",
       "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List",
       "tag": "News",
@@ -38,7 +65,7 @@
       "summary": null
     },
     {
-      "id": "rss-15-46983",
+      "id": "rss-15-64397",
       "published_at": "2026-11-29T15:00:00Z",
       "title": "From SpaceX to Jersey Mike’s, companies are finally taking retail investors seriously",
       "tag": "News",
@@ -47,7 +74,7 @@
       "summary": null
     },
     {
-      "id": "rss-1-34148",
+      "id": "rss-3-8353",
       "published_at": "2026-11-25T23:11:00Z",
       "title": "Roaring Kitty Redux",
       "tag": "News",
@@ -56,7 +83,7 @@
       "summary": null
     },
     {
-      "id": "rss-17-4205",
+      "id": "rss-18-77838",
       "published_at": "2026-11-25T21:45:02Z",
       "title": "GameStop (GME) Dips More Than Broader Market: What You Should Know",
       "tag": "News",
@@ -74,7 +101,7 @@
       "summary": "Report date: 2026-11-24"
     },
     {
-      "id": "rss-2-95407",
+      "id": "rss-4-35640",
       "published_at": "2026-11-25T15:12:32Z",
       "title": "Does GameStop (GME) Stock Look Cheap For Its Cash Flow?",
       "tag": "News",
@@ -83,7 +110,7 @@
       "summary": null
     },
     {
-      "id": "rss-3-58342",
+      "id": "rss-5-12028",
       "published_at": "2026-11-25T14:09:40Z",
       "title": "Will Buy Coverage Change GameStop Stock Narrative",
       "tag": "News",
@@ -92,7 +119,7 @@
       "summary": null
     },
     {
-      "id": "rss-4-88038",
+      "id": "rss-6-19904",
       "published_at": "2026-11-25T12:54:29Z",
       "title": "GameStop Tops Amazon in Stock Ratings Ahead of Holiday Season",
       "tag": "News",
@@ -101,7 +128,7 @@
       "summary": null
     },
     {
-      "id": "rss-5-68197",
+      "id": "rss-7-64176",
       "published_at": "2026-11-25T00:07:50Z",
       "title": "Jim Cramer Says GameStop’s Turnaround Plan “Actually Works.” Should You Buy?",
       "tag": "News",
@@ -110,7 +137,7 @@
       "summary": null
     },
     {
-      "id": "rss-6-82599",
+      "id": "rss-8-91795",
       "published_at": "2026-11-24T22:48:12Z",
       "title": "Needham Says GameStop Is More Than a Meme Stock Now—and Sees 20% Upside",
       "tag": "News",
@@ -119,7 +146,7 @@
       "summary": null
     },
     {
-      "id": "rss-7-52069",
+      "id": "rss-9-97541",
       "published_at": "2026-11-24T21:24:00Z",
       "title": "GameStop Stock (GME) Has 4 Reasons to Rally Beyond Its Meme-Stock Fame",
       "tag": "News",
@@ -128,7 +155,7 @@
       "summary": null
     },
     {
-      "id": "rss-8-15186",
+      "id": "rss-10-92957",
       "published_at": "2026-11-24T19:58:07Z",
       "title": "GME Stock Alert: GameStop Just Scored a New 'Buy' Rating",
       "tag": "News",
@@ -137,7 +164,7 @@
       "summary": null
     },
     {
-      "id": "rss-9-87888",
+      "id": "rss-11-73478",
       "published_at": "2026-11-24T15:10:00Z",
       "title": "Needham Starts GameStop at Buy, Says It's More Than a Meme Stock",
       "tag": "News",
@@ -146,7 +173,7 @@
       "summary": null
     },
     {
-      "id": "rss-10-61108",
+      "id": "rss-12-46240",
       "published_at": "2026-11-24T14:48:15Z",
       "title": "Micron downgraded, GameStop initiated: Wall Street's top analyst calls",
       "tag": "News",
@@ -155,7 +182,7 @@
       "summary": null
     },
     {
-      "id": "rss-11-19917",
+      "id": "rss-13-69721",
       "published_at": "2026-11-24T12:29:17Z",
       "title": "Needham Initiates GameStop At ‘Buy’ — Says Collectibles Push And Improved Profitability Could Unlock Upside For GME",
       "tag": "News",
@@ -164,39 +191,12 @@
       "summary": null
     },
     {
-      "id": "rss-18-99741",
+      "id": "rss-19-85050",
       "published_at": "2026-11-23T23:10:02Z",
       "title": "Central Garden (CENTA) Reports Q4 Loss, Lags Revenue Estimates",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
       "url": "https://finance.yahoo.com/markets/stocks/articles/central-garden-centa-reports-q4-231002162.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-19-57839",
-      "published_at": "2026-11-23T13:30:02Z",
-      "title": "Wall Street Analysts See GameStop (GME) as a Buy: Should You Invest?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-gamestop-133002287.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-12-48902",
-      "published_at": "2026-11-23T05:17:44Z",
-      "title": "GME Stock Heads For A Green Month: Wall Street Reportedly Sees A New Growth Story Beyond The Meme-Stock Hype",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/equity/gme-stock-wall-street-collectible-gta-sales-meme-stock-hype/cNbYpBxR9SB?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-62467",
-      "published_at": "2026-11-23T03:01:39Z",
-      "title": "Nasdaq, Dow, S&P 500 Futures Jump Nearly 2% After Brutal Tech Selloff Last Week: GME, JNJ, ALNY, GAP In Focus",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/equity/stock-market-today-nasdaq-dow-futures-rise-ai-selloff-gme-jnj-stocks/cNbYVFiR9ST?.tsrc=rss",
       "summary": null
     },
     {
