@@ -2,8 +2,8 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA&region=US&lang=en-US",
-    "fetched_at": "2026-12-04T10:48:10Z",
-    "filing_accession": "0001696841-26-000016",
+    "fetched_at": "2026-12-05T03:01:45Z",
+    "filing_accession": "0001197647-26-000015",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
     "stale_reason": null,
@@ -11,166 +11,121 @@
   },
   "data": [
     {
-      "id": "rss-10-33582",
-      "published_at": "2026-12-04T10:42:10Z",
-      "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+      "id": "rss-0-73173",
+      "published_at": "2026-12-05T02:27:47Z",
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-0-54940",
-      "published_at": "2026-12-04T10:38:23Z",
-      "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+      "id": "rss-1-72854",
+      "published_at": "2026-12-05T02:15:17Z",
+      "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-11-28989",
-      "published_at": "2026-12-04T10:35:02Z",
-      "title": "Alibaba Stock Is Still Near a 52-Week Low. Here's Why I'd Buy Before the End of This Year.",
+      "id": "rss-9-38296",
+      "published_at": "2026-12-05T02:06:04Z",
+      "title": "Cerebras Systems (CBRS) Just Fell 18%. Is Confidence Cracking?",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/04/alibaba-stock-is-still-near-a-52-week-low-here-s-why-i-d-buy-before-the-end-of-this-year/?.tsrc=rss",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-just-fell-020604318.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-12-20782",
-      "published_at": "2026-12-04T10:29:51Z",
-      "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+      "id": "rss-2-80696",
+      "published_at": "2026-12-05T01:49:02Z",
+      "title": "The $25,000 Social Security Income Limit That Could Cost You",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/retirement/2026/12/04/the-25000-social-security-income-limit-that-could-cost-you/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-45275",
+      "published_at": "2026-12-05T01:34:49Z",
+      "title": "Nvidia delays quarterly report over Huang’s affair",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
+      "url": "https://uk.finance.yahoo.com/news/nvidia-delays-quarterly-report-over-013449566.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-13-31090",
-      "published_at": "2026-12-04T10:20:02Z",
-      "title": "1 Top Cryptocurrency to Buy Before January 2027",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/04/1-top-cryptocurrency-to-buy-before-january-2027/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-1-36648",
-      "published_at": "2026-12-04T10:17:01Z",
-      "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-3100",
-      "published_at": "2026-12-04T10:13:05Z",
-      "title": "3 Canadian AI Stocks To Own In December 2026",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-2-47716",
-      "published_at": "2026-12-04T10:10:02Z",
-      "title": "If I Were in My 30s, I'd Buy This 1 ETF Warren Buffett Recommended and Hold It for 30 Years",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/04/if-i-were-in-my-30s-id-buy-this-1-etf-warren-buffett-recommended-and-hold-it-for-30-years/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-17-5591",
-      "published_at": "2026-12-04T09:53:35Z",
-      "title": "Stocks Falls as OpenAI Revenue Fears Spark Another Tech Rout",
+      "id": "rss-4-11969",
+      "published_at": "2026-12-05T01:34:31Z",
+      "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/f8435e45-81be-3f26-9f9c-cda44356c95e/stocks-falls-as-openai.html?.tsrc=rss",
+      "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-3-81028",
-      "published_at": "2026-12-04T09:52:09Z",
-      "title": "Robert Kiyosaki Says ‘Nvidia Is the First AI Major to Fall’ as He Warns a Crash Worse Than 1929 Has Begun",
+      "id": "rss-5-11180",
+      "published_at": "2026-12-05T01:29:08Z",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sec-filing-nvidia-faults-own-012908626.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-4-26982",
-      "published_at": "2026-12-04T09:50:00Z",
-      "title": "Nvidia Stock Drops. It’s More Than Just Huang’s Bruising Trip to Congress.",
+      "id": "rss-10-83662",
+      "published_at": "2026-12-05T01:28:26Z",
+      "title": "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-drops.-it%E2%80%99s-more.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-nbis-losing-big-012826309.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-5-59297",
-      "published_at": "2026-12-04T09:42:35Z",
-      "title": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street",
+      "id": "rss-11-48383",
+      "published_at": "2026-12-05T01:20:02Z",
+      "title": "Is a Japan-Style Downturn Possible in the U.S.?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/04/is-a-japan-style-downturn-possible-in-the-us/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-8-22825",
+      "published_at": "2026-12-05T00:55:00Z",
+      "title": "Review & Preview: Endless Volatility",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/m/b9e906b6-1b42-3bf7-831d-2dec91d04d8e/review-%26-preview%3A-endless.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-45487",
+      "published_at": "2026-12-05T00:51:22Z",
+      "title": "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-after-hours-nvidia-s-jensen-huang-on-another-capitol-hill-hot-seat-next-week/cN5JZ2ZR9sF?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-7-84487",
+      "published_at": "2026-12-05T00:37:41Z",
+      "title": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://investorshub.advfn.com/market-news/article/41253/us-stock-futures-fall-as-openai-revenue-concerns-and-bitcoin-sell-off-weigh-on-markets-ahead-of-jobs-report-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-says-no-issues-in-older-earnings-reports-yet-material-weaknesses-hold-up-q3-filing/cN5JmqOR9sV?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-6-51322",
-      "published_at": "2026-12-04T09:42:08Z",
-      "title": "Jensen Huang’s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
-      "tag": "Earnings",
-      "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-grilling-by-congress-ai-encryption-warning-and-salesforce-results-kept-investors-busy/cN54r5LR9rn?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-7-32406",
-      "published_at": "2026-12-04T09:26:02Z",
-      "title": "Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-377-billion-warning-to-wall-street-looms-larger-than-ever-after-his-passing/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-8-97657",
-      "published_at": "2026-12-04T09:25:02Z",
-      "title": "Is Nvidia Still a Millionaire-Maker Stock?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/04/is-nvidia-still-a-millionaire-maker-stock/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-15-14408",
-      "published_at": "2026-12-04T09:20:14Z",
-      "title": "OpenAI reportedly trails internal targets; Bitcoin slumps - what’s moving markets",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/articles/openai-reportedly-trails-internal-targets-092014650.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-9-32825",
-      "published_at": "2026-12-04T09:13:42Z",
-      "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-16-14901",
-      "published_at": "2026-12-04T09:05:02Z",
-      "title": "2 Beaten-Down Dividend Stocks to Buy and Hold Forever",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/04/2-beaten-down-dividend-stocks-to-buy-and-hold-forever/?.tsrc=rss",
-      "summary": null
+      "id": "sec-0001197647-26-000015",
+      "published_at": "2026-12-04T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001197647-26-000015)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/xslF345X06/wk-form4_1796419973.xml",
+      "summary": "Report date: 2026-12-02"
     },
     {
       "id": "sec-0001696841-26-000016",
@@ -342,15 +297,6 @@
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000010/xslF345X06/wk-form4_1788386836.xml",
       "summary": "Report date: 2026-08-31"
-    },
-    {
-      "id": "sec-0001045810-26-000075",
-      "published_at": "2026-08-26T20:00:00Z",
-      "title": "Form 10-Q: SEC Form 10-Q (0001045810-26-000075)",
-      "tag": "Earnings",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
-      "summary": "Report date: 2026-07-26"
     }
   ]
 }

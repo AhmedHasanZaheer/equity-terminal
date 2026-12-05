@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Derived SOTP Engine (SEC XBRL + Live Market Quotes)",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
-    "fetched_at": "2026-12-04T10:47:43Z",
+    "fetched_at": "2026-12-05T03:00:58Z",
     "filing_accession": "0000320193-26-000026",
     "formula_notes": "SOTP Floor = (Cash + Marketable Sec + Live MTM Assets + OpCo EV - Debt) / Shares Outstanding.",
     "status": "LIVE",
@@ -11,7 +11,7 @@
   },
   "data": {
     "ticker": "AAPL",
-    "spot_price": 346.85,
+    "spot_price": 345.87,
     "shares_basis": "DEI Filing Cover Shares",
     "shares_count": 14532182000.0,
     "dei_shares": 14532182000.0,
@@ -41,7 +41,7 @@
     "sotp_floor_pro_forma_carrying": 308.46,
     "sotp_floor_reported_par": 308.46,
     "sotp_floor_if_converted": 308.46,
-    "margin_of_safety_pct": -11.07,
+    "margin_of_safety_pct": -10.82,
     "components": [
       {
         "id": "cash",
@@ -293,7 +293,7 @@
       {
         "id": "net_floor_coverage",
         "label": "SOTP Valuation / Spot Price",
-        "value": 88.93,
+        "value": 89.18,
         "benchmark_range": "75% - 115%",
         "naics_reference": "Sum-of-the-Parts Implied Value",
         "format": "percent",
