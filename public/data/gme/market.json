@@ -2,7 +2,7 @@
   "_meta": {
     "source": "yfinance Equities + Coinbase Spot + FRED US Treasury",
     "source_url": "https://finance.yahoo.com/quote/GME",
-    "fetched_at": "2026-12-05T03:00:44Z",
+    "fetched_at": "2026-12-08T07:15:27Z",
     "filing_accession": null,
     "formula_notes": "Daily OHLCV unadjusted; Risk-free rate sourced from FRED DGS3MO CSV.",
     "status": "LIVE",
@@ -12,39 +12,23 @@
   "data": {
     "ticker": "GME",
     "quote": {
-      "price": 25.2,
-      "previous_close": 25.36,
-      "change": -0.16,
-      "change_pct": -0.63,
-      "open": 25.43,
-      "day_high": 25.74,
-      "day_low": 24.75,
-      "volume": 5536400,
-      "avg_volume": 8877595,
-      "market_cap": 12713425332.90371,
+      "price": 25.7,
+      "previous_close": 25.05,
+      "change": 0.65,
+      "change_pct": 2.59,
+      "open": 25.13,
+      "day_high": 25.9,
+      "day_low": 25.1,
+      "volume": 6733100,
+      "avg_volume": 8824560,
+      "market_cap": 12965675827.90371,
       "fifty_two_week_high": 28.299999237060547,
       "fifty_two_week_low": 17.790000915527344,
       "dividend_yield": 0.0,
       "currency": "USD",
-      "market_state": "POSTPOST"
+      "market_state": "PREPRE"
     },
     "history": [
-      {
-        "time": "2024-12-05",
-        "open": 27.0,
-        "high": 30.87,
-        "low": 26.15,
-        "close": 28.63,
-        "volume": 40704900
-      },
-      {
-        "time": "2024-12-06",
-        "open": 29.12,
-        "high": 29.35,
-        "low": 28.11,
-        "close": 29.06,
-        "volume": 15161400
-      },
       {
         "time": "2024-12-09",
         "open": 29.0,
@@ -4035,19 +4019,19 @@
         "high": 25.74,
         "low": 24.75,
         "close": 25.2,
-        "volume": 5536400
+        "volume": 5575800
+      },
+      {
+        "time": "2026-12-07",
+        "open": 25.13,
+        "high": 25.9,
+        "low": 25.1,
+        "close": 25.7,
+        "volume": 6733100
       }
     ],
     "benchmark_symbol": "SPY",
     "benchmark_history": [
-      {
-        "time": "2024-12-05",
-        "close": 606.66
-      },
-      {
-        "time": "2024-12-06",
-        "close": 607.81
-      },
       {
         "time": "2024-12-09",
         "close": 604.68
@@ -6043,6 +6027,10 @@
       {
         "time": "2026-12-04",
         "close": 728.08
+      },
+      {
+        "time": "2026-12-07",
+        "close": 721.14
       }
     ],
     "earnings_history": [
@@ -6074,24 +6062,24 @@
         "label": "eBay Inc. Equity Stake (EBAY)",
         "asset_type": "equity",
         "quote_symbol": "EBAY",
-        "price": 108.01,
-        "previous_close": 107.25,
-        "change_pct": 0.71,
+        "price": 109.52,
+        "previous_close": 108.04,
+        "change_pct": 1.37,
         "source": "yfinance Equity Quote",
         "source_url": "https://finance.yahoo.com/quote/EBAY",
-        "fetched_at": "2026-12-05T03:00:44Z"
+        "fetched_at": "2026-12-08T07:15:27Z"
       },
       "btc_treasury": {
         "id": "btc_treasury",
         "label": "Bitcoin Treasury Reserve (4,710 BTC)",
         "asset_type": "crypto",
         "quote_symbol": "BTC-USD",
-        "price": 43917.685,
+        "price": 47425.515,
         "previous_close": null,
         "change_pct": null,
         "source": "Coinbase Public Spot API",
         "source_url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
-        "fetched_at": "2026-12-05T03:00:44Z"
+        "fetched_at": "2026-12-08T07:15:27Z"
       }
     },
     "risk_free_rate": {
@@ -6099,15 +6087,15 @@
       "label": "US Treasury 3M Constant Maturity",
       "rate_pct": 4.34,
       "rate_decimal": 0.0434,
-      "observation_date": "2026-12-03",
+      "observation_date": "2026-12-04",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO"
     },
     "treasury_10y": {
       "series_id": "DGS10",
       "label": "US Treasury 10Y Constant Maturity",
-      "rate_pct": 5.08,
-      "rate_decimal": 0.0508,
-      "observation_date": "2026-12-03",
+      "rate_pct": 5.01,
+      "rate_decimal": 0.0501,
+      "observation_date": "2026-12-04",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
     }
   }

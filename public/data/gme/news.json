@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GME&region=US&lang=en-US",
-    "fetched_at": "2026-12-05T03:00:56Z",
+    "fetched_at": "2026-12-08T07:15:39Z",
     "filing_accession": "0001326380-26-000071",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,7 +11,70 @@
   },
   "data": [
     {
-      "id": "rss-0-90725",
+      "id": "rss-11-12968",
+      "published_at": "2026-12-08T03:19:45Z",
+      "title": "GameStop (GME) Clears Legal Overhang, Is The Stock Fairly Valued?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-clears-legal-overhang-031945207.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-15-18657",
+      "published_at": "2026-12-07T11:45:08Z",
+      "title": "Ryan Cohen Throws eBay's Own Words Back at It After It Caps GameStop's Vault Auction at $100M",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ryan-cohen-throws-ebays-own-114508447.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-0-16957",
+      "published_at": "2026-12-07T08:07:17Z",
+      "title": "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-returns-to-washington-as-nvidia-risks-loom-adobe-and-broadcom-earnings-to-keep-investors-clued-in/cN5WaRUR9tu?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-224",
+      "published_at": "2026-12-07T02:01:58Z",
+      "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-12-46507",
+      "published_at": "2026-12-06T14:21:18Z",
+      "title": "What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-6-2026/cN5fQw7R9tE?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-61338",
+      "published_at": "2026-12-06T14:03:50Z",
+      "title": "He’ll Sell His Retro Video Game Collection for $250,000 Expecting the IRS’s 28% Collectibles Rate. Video Games Aren’t on the List, but the Gain Will Make $24,500 More of His Social Security Taxable",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/personal-finance/social-security/2026/12/06/hell-sell-his-retro-video-game-collection-for-250000-expecting-the-irss-28-collectibles-rate-video-games-arent-on-the-list-but-the-gain-will-make-24500-more-of-his-social-security-taxable/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-22211",
+      "published_at": "2026-12-05T19:22:40Z",
+      "title": "Ryan Cohen vs. eBay: GameStop’s $100 Million Auction Is Gone",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/12/05/ryan-cohen-vs-ebay-gamestops-100-million-auction-is-gone/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-909",
       "published_at": "2026-12-04T13:09:03Z",
       "title": "GameStop Stock Ahead of Earnings: Bulls, Bears, and the Big Swings",
       "tag": "Earnings",
@@ -20,7 +83,7 @@
       "summary": null
     },
     {
-      "id": "rss-1-62085",
+      "id": "rss-4-34417",
       "published_at": "2026-12-04T04:10:50Z",
       "title": "'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit",
       "tag": "News",
@@ -29,7 +92,7 @@
       "summary": null
     },
     {
-      "id": "rss-2-59735",
+      "id": "rss-5-46662",
       "published_at": "2026-12-04T03:24:18Z",
       "title": "GameStop’s Ryan Cohen Slams eBay For Halting Game Archive Auction At $100M: ‘We Find It Neither Credible Nor Attractive’",
       "tag": "News",
@@ -38,7 +101,7 @@
       "summary": null
     },
     {
-      "id": "rss-17-93814",
+      "id": "rss-17-42529",
       "published_at": "2026-12-03T21:45:03Z",
       "title": "GameStop (GME) Stock Sinks As Market Gains: What You Should Know",
       "tag": "News",
@@ -47,7 +110,7 @@
       "summary": null
     },
     {
-      "id": "rss-3-56270",
+      "id": "rss-6-56501",
       "published_at": "2026-12-03T04:20:42Z",
       "title": "GME, EBAY Stocks In Focus: GameStop’s ‘Game Informer Vault’ Auction Bid Reaches $100M On eBay",
       "tag": "News",
@@ -56,7 +119,7 @@
       "summary": null
     },
     {
-      "id": "rss-15-30544",
+      "id": "rss-13-10983",
       "published_at": "2026-12-02T22:20:02Z",
       "title": "DoorDash vs. GameStop: Which Consumer Stock Is a Better Buy for 2027?",
       "tag": "News",
@@ -65,7 +128,7 @@
       "summary": null
     },
     {
-      "id": "rss-18-41391",
+      "id": "rss-18-9172",
       "published_at": "2026-11-30T18:39:00Z",
       "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List",
       "tag": "News",
@@ -74,7 +137,7 @@
       "summary": null
     },
     {
-      "id": "rss-16-91652",
+      "id": "rss-14-55767",
       "published_at": "2026-11-29T15:00:00Z",
       "title": "From SpaceX to Jersey Mike’s, companies are finally taking retail investors seriously",
       "tag": "News",
@@ -83,7 +146,7 @@
       "summary": null
     },
     {
-      "id": "rss-4-27445",
+      "id": "rss-7-49027",
       "published_at": "2026-11-25T23:11:00Z",
       "title": "Roaring Kitty Redux",
       "tag": "News",
@@ -92,7 +155,7 @@
       "summary": null
     },
     {
-      "id": "rss-19-79710",
+      "id": "rss-19-55544",
       "published_at": "2026-11-25T21:45:02Z",
       "title": "GameStop (GME) Dips More Than Broader Market: What You Should Know",
       "tag": "News",
@@ -110,7 +173,7 @@
       "summary": "Report date: 2026-11-24"
     },
     {
-      "id": "rss-5-49982",
+      "id": "rss-8-52736",
       "published_at": "2026-11-25T15:12:32Z",
       "title": "Does GameStop (GME) Stock Look Cheap For Its Cash Flow?",
       "tag": "News",
@@ -119,7 +182,7 @@
       "summary": null
     },
     {
-      "id": "rss-6-32594",
+      "id": "rss-9-81956",
       "published_at": "2026-11-25T14:09:40Z",
       "title": "Will Buy Coverage Change GameStop Stock Narrative",
       "tag": "News",
@@ -128,75 +191,12 @@
       "summary": null
     },
     {
-      "id": "rss-7-33917",
+      "id": "rss-10-55343",
       "published_at": "2026-11-25T12:54:29Z",
       "title": "GameStop Tops Amazon in Stock Ratings Ahead of Holiday Season",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-tops-amazon-stock-ratings-125429295.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-8-46287",
-      "published_at": "2026-11-25T00:07:50Z",
-      "title": "Jim Cramer Says GameStop’s Turnaround Plan “Actually Works.” Should You Buy?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/11/24/jim-cramer-says-gamestops-turnaround-plan-actually-works-should-you-buy/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-9-38105",
-      "published_at": "2026-11-24T22:48:12Z",
-      "title": "Needham Says GameStop Is More Than a Meme Stock Now—and Sees 20% Upside",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/needham-says-gamestop-more-meme-224812161.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-10-37268",
-      "published_at": "2026-11-24T21:24:00Z",
-      "title": "GameStop Stock (GME) Has 4 Reasons to Rally Beyond Its Meme-Stock Fame",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-stock-gme-4-reasons-212400878.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-11-28818",
-      "published_at": "2026-11-24T19:58:07Z",
-      "title": "GME Stock Alert: GameStop Just Scored a New 'Buy' Rating",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.barchart.com/story/news/8991092/gme-stock-alert-gamestop-just-scored-a-new-buy-rating?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-12-36324",
-      "published_at": "2026-11-24T15:10:00Z",
-      "title": "Needham Starts GameStop at Buy, Says It's More Than a Meme Stock",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.cryptoprowl.com/releases/needham-starts-gamestop-at-buy-says-its-more-than-a-meme-stock-8051?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-46724",
-      "published_at": "2026-11-24T14:48:15Z",
-      "title": "Micron downgraded, GameStop initiated: Wall Street's top analyst calls",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/snap-upgraded-pinterest-downgrade-wall-135144855.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-94457",
-      "published_at": "2026-11-24T12:29:17Z",
-      "title": "Needham Initiates GameStop At ‘Buy’ — Says Collectibles Push And Improved Profitability Could Unlock Upside For GME",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/equity/needham-initiates-game-stop-at-buy-says-collectibles-push-and-improved-profitability-could-unlock-upside-for-gme/cNbsIUDR9k0?.tsrc=rss",
       "summary": null
     },
     {
