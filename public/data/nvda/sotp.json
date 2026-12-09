@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Derived SOTP Engine (SEC XBRL + Live Market Quotes)",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
-    "fetched_at": "2026-12-08T07:16:10Z",
+    "fetched_at": "2026-12-09T06:03:33Z",
     "filing_accession": "0001045810-26-000075",
     "formula_notes": "SOTP Floor = (Cash + Marketable Sec + Live MTM Assets + OpCo EV - Debt) / Shares Outstanding.",
     "status": "LIVE",
@@ -11,7 +11,7 @@
   },
   "data": {
     "ticker": "NVDA",
-    "spot_price": 130.87,
+    "spot_price": 129.86,
     "shares_basis": "DEI Filing Cover Shares",
     "shares_count": 24100000000.0,
     "dei_shares": 24100000000.0,
@@ -41,7 +41,7 @@
     "sotp_floor_pro_forma_carrying": 198.25,
     "sotp_floor_reported_par": 196.59,
     "sotp_floor_if_converted": 198.25,
-    "margin_of_safety_pct": 51.49,
+    "margin_of_safety_pct": 52.67,
     "components": [
       {
         "id": "cash",
@@ -262,7 +262,7 @@
       {
         "id": "cash_investments_pct_mcap",
         "label": "Gross Cash & Debt Sec / Market Cap",
-        "value": 2.2,
+        "value": 2.22,
         "benchmark_range": "1% - 5%",
         "naics_reference": "Balance Sheet Liquidity",
         "format": "percent",
@@ -271,7 +271,7 @@
       {
         "id": "net_floor_coverage",
         "label": "SOTP Valuation / Spot Price",
-        "value": 151.49,
+        "value": 152.67,
         "benchmark_range": "80% - 135%",
         "naics_reference": "EBIT Multiple Implied Value",
         "format": "percent",

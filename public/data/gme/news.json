@@ -2,8 +2,8 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GME&region=US&lang=en-US",
-    "fetched_at": "2026-12-08T07:15:39Z",
-    "filing_accession": "0001326380-26-000071",
+    "fetched_at": "2026-12-09T06:03:02Z",
+    "filing_accession": "0001326380-26-000075",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
     "stale_reason": null,
@@ -11,7 +11,142 @@
   },
   "data": [
     {
-      "id": "rss-11-12968",
+      "id": "rss-0-74660",
+      "published_at": "2026-12-09T04:29:19Z",
+      "title": "GameStop Stock Slips 5% Overnight as Collectibles Win the Quarter and Video Games Warm the Bench",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-stock-slips-5-overnight-042919319.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-13-20464",
+      "published_at": "2026-12-09T03:44:37Z",
+      "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-steadies-47k-fed-rate-034437983.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-10-52547",
+      "published_at": "2026-12-09T01:46:23Z",
+      "title": "GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-bitcoin-ryan-cohen-led-014623800.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-10231",
+      "published_at": "2026-12-09T01:33:11Z",
+      "title": "GME Stock Drops After Hours As Collectibles Revenue Growth Fails To Offset European Operations Pullback And Store Closures",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/gme-stock-drops-after-hours-as-collectibles-revenue-growth-fails-to-offset-european-operations-pullback-and-store-closures/cN5jWttR9vR?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-54733",
+      "published_at": "2026-12-09T00:21:25Z",
+      "title": "GameStop's eBay Bet Got So Big It Could Be Treated Like an Investment Fund. Should Shareholders Worry?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/08/gamestop-s-ebay-bet-got-so-big-it-could-be-treated-like-an-investment-fund-should-shareholders-worry/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-14-33667",
+      "published_at": "2026-12-09T00:08:00Z",
+      "title": "GameStop’s Booming Collectibles Business Drives Growth Despite Sales Miss",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/m/e16502d7-b889-3a4b-8fef-f11871a5797a/gamestop%E2%80%99s-booming.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-15-14446",
+      "published_at": "2026-12-09T00:04:52Z",
+      "title": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-exits-bitcoin-position-328-000452251.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-83499",
+      "published_at": "2026-12-08T23:37:00Z",
+      "title": "GameStop Dumps Entire BTC Position",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.cryptoprowl.com/releases/gamestop-dumps-entire-btc-position-8295?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-99977",
+      "published_at": "2026-12-08T22:16:53Z",
+      "title": "GameStop stock slips on revenue miss despite record Q3 operating income",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-stock-slips-revenue-miss-221653513.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-38836",
+      "published_at": "2026-12-08T21:45:03Z",
+      "title": "GameStop: Fiscal Q3 Earnings Snapshot",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-fiscal-q3-earnings-snapshot-214503528.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-80796",
+      "published_at": "2026-12-08T21:36:00Z",
+      "title": "GameStop Discloses Third Quarter 2026 Results",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-discloses-third-quarter-2026-213600072.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "sec-0001326380-26-000075",
+      "published_at": "2026-12-08T20:00:00Z",
+      "title": "Form 10-Q: SEC Form 10-Q (0001326380-26-000075)",
+      "tag": "Earnings",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/gme-20261031.htm",
+      "summary": "Report date: 2026-10-31"
+    },
+    {
+      "id": "sec-0001326380-26-000074",
+      "published_at": "2026-12-08T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001326380-26-000074)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/gme-20261208.htm",
+      "summary": "Report date: 2026-12-08"
+    },
+    {
+      "id": "rss-16-17474",
+      "published_at": "2026-12-08T11:40:50Z",
+      "title": "Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-7-14189",
+      "published_at": "2026-12-08T08:23:35Z",
+      "title": "GME Stock Edges Up Overnight: ‘Game Informer Vault’ Returns To eBay Ahead Of GameStop Earnings",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/gme-stock-edges-up-overnight-game-informer-vault-returns-to-e-bay-ahead-of-game-stop-earnings/cN501VTR9uU?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-11-37496",
       "published_at": "2026-12-08T03:19:45Z",
       "title": "GameStop (GME) Clears Legal Overhang, Is The Stock Fairly Valued?",
       "tag": "News",
@@ -20,7 +155,7 @@
       "summary": null
     },
     {
-      "id": "rss-15-18657",
+      "id": "rss-17-69875",
       "published_at": "2026-12-07T11:45:08Z",
       "title": "Ryan Cohen Throws eBay's Own Words Back at It After It Caps GameStop's Vault Auction at $100M",
       "tag": "News",
@@ -29,7 +164,7 @@
       "summary": null
     },
     {
-      "id": "rss-0-16957",
+      "id": "rss-8-51528",
       "published_at": "2026-12-07T08:07:17Z",
       "title": "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
       "tag": "Earnings",
@@ -38,7 +173,7 @@
       "summary": null
     },
     {
-      "id": "rss-1-224",
+      "id": "rss-9-25939",
       "published_at": "2026-12-07T02:01:58Z",
       "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
       "tag": "News",
@@ -47,7 +182,7 @@
       "summary": null
     },
     {
-      "id": "rss-12-46507",
+      "id": "rss-12-85231",
       "published_at": "2026-12-06T14:21:18Z",
       "title": "What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More",
       "tag": "Earnings",
@@ -56,111 +191,12 @@
       "summary": null
     },
     {
-      "id": "rss-16-61338",
+      "id": "rss-18-85358",
       "published_at": "2026-12-06T14:03:50Z",
       "title": "He’ll Sell His Retro Video Game Collection for $250,000 Expecting the IRS’s 28% Collectibles Rate. Video Games Aren’t on the List, but the Gain Will Make $24,500 More of His Social Security Taxable",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://247wallst.com/personal-finance/social-security/2026/12/06/hell-sell-his-retro-video-game-collection-for-250000-expecting-the-irss-28-collectibles-rate-video-games-arent-on-the-list-but-the-gain-will-make-24500-more-of-his-social-security-taxable/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-2-22211",
-      "published_at": "2026-12-05T19:22:40Z",
-      "title": "Ryan Cohen vs. eBay: GameStop’s $100 Million Auction Is Gone",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/05/ryan-cohen-vs-ebay-gamestops-100-million-auction-is-gone/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-3-909",
-      "published_at": "2026-12-04T13:09:03Z",
-      "title": "GameStop Stock Ahead of Earnings: Bulls, Bears, and the Big Swings",
-      "tag": "Earnings",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/04/gamestop-stock-ahead-of-earnings-bulls-bears-and-the-big-swings/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-4-34417",
-      "published_at": "2026-12-04T04:10:50Z",
-      "title": "'Neither Credible nor Attractive': GameStop CEO Ryan Cohen Fires Back at eBay Over the Game Informer Vault Bidding Limit",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/neither-credible-nor-attractive-gamestop-041050421.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-5-46662",
-      "published_at": "2026-12-04T03:24:18Z",
-      "title": "GameStop’s Ryan Cohen Slams eBay For Halting Game Archive Auction At $100M: ‘We Find It Neither Credible Nor Attractive’",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/equity/gamestop-ebay-100-million-game-informer-vault-auction-ryan-cohen/cN54SRMR9A6?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-17-42529",
-      "published_at": "2026-12-03T21:45:03Z",
-      "title": "GameStop (GME) Stock Sinks As Market Gains: What You Should Know",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-stock-sinks-market-214503557.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-6-56501",
-      "published_at": "2026-12-03T04:20:42Z",
-      "title": "GME, EBAY Stocks In Focus: GameStop’s ‘Game Informer Vault’ Auction Bid Reaches $100M On eBay",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/equity/gme-ebay-stocks-in-focus-game-stop-game-informer-vault-auction-100-million-e-bay/cN55QhGR9qO?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-10983",
-      "published_at": "2026-12-02T22:20:02Z",
-      "title": "DoorDash vs. GameStop: Which Consumer Stock Is a Better Buy for 2027?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/02/doordash-vs-gamestop-which-consumer-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-18-9172",
-      "published_at": "2026-11-30T18:39:00Z",
-      "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/59bc3644-7cf9-3b2b-ae60-dadd6616ddeb/best-buy%2C-amazon-and-other.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-55767",
-      "published_at": "2026-11-29T15:00:00Z",
-      "title": "From SpaceX to Jersey Mike’s, companies are finally taking retail investors seriously",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-jersey-mike-companies-finally-150000418.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-7-49027",
-      "published_at": "2026-11-25T23:11:00Z",
-      "title": "Roaring Kitty Redux",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/fe028813-b94f-3e63-915d-77db54e5b655/roaring-kitty-redux.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-19-55544",
-      "published_at": "2026-11-25T21:45:02Z",
-      "title": "GameStop (GME) Dips More Than Broader Market: What You Should Know",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-dips-more-broader-214502231.html?.tsrc=rss",
       "summary": null
     },
     {
@@ -171,33 +207,6 @@
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000071/gme-20261124.htm",
       "summary": "Report date: 2026-11-24"
-    },
-    {
-      "id": "rss-8-52736",
-      "published_at": "2026-11-25T15:12:32Z",
-      "title": "Does GameStop (GME) Stock Look Cheap For Its Cash Flow?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/does-gamestop-gme-stock-look-151232465.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-9-81956",
-      "published_at": "2026-11-25T14:09:40Z",
-      "title": "Will Buy Coverage Change GameStop Stock Narrative",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/buy-coverage-change-gamestop-stock-140940994.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-10-55343",
-      "published_at": "2026-11-25T12:54:29Z",
-      "title": "GameStop Tops Amazon in Stock Ratings Ahead of Holiday Season",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-tops-amazon-stock-ratings-125429295.html?.tsrc=rss",
-      "summary": null
     },
     {
       "id": "sec-0001326380-26-000064",
@@ -351,24 +360,6 @@
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000046/gme-20260831.htm",
       "summary": "Report date: 2026-08-31"
-    },
-    {
-      "id": "sec-0001326380-26-000042",
-      "published_at": "2026-08-03T20:00:00Z",
-      "title": "Form 8-K: SEC Form 8-K (0001326380-26-000042)",
-      "tag": "Filing",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000042/gme-20260802.htm",
-      "summary": "Report date: 2026-08-02"
-    },
-    {
-      "id": "sec-0001326380-26-000038",
-      "published_at": "2026-07-08T20:00:00Z",
-      "title": "Form 8-K: SEC Form 8-K (0001326380-26-000038)",
-      "tag": "Filing",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000038/gme-20260707.htm",
-      "summary": "Report date: 2026-07-07"
     }
   ]
 }
