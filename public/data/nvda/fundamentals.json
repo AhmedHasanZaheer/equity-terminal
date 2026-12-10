@@ -2,8 +2,8 @@
   "_meta": {
     "source": "SEC EDGAR Submissions, XBRL CompanyFacts & Form 4 XML",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
-    "fetched_at": "2026-12-09T06:03:33Z",
-    "filing_accession": "0001045810-26-000075",
+    "fetched_at": "2026-12-10T09:56:47Z",
+    "filing_accession": "0001045810-26-000101",
     "formula_notes": "Quarterly duration facts filtered to 65-110 day windows; Q4 derived from 10-K annual minus Q1-Q3; Form 4 XML parsed directly from EDGAR archives.",
     "status": "LIVE",
     "stale_reason": null,
@@ -17,62 +17,62 @@
     "sic_description": "Semiconductors & Related Devices",
     "dei_shares": {
       "tag": "EntityCommonStockSharesOutstanding",
-      "value": 24100000000.0,
+      "value": 24000000000.0,
       "unit": "shares",
-      "end": "2026-08-21",
+      "end": "2026-12-07",
       "start": null,
       "form": "10-Q",
-      "filed": "2026-08-26",
-      "accession": "0001045810-26-000075",
-      "frame": "CY2026Q3I"
+      "filed": "2026-12-09",
+      "accession": "0001045810-26-000101",
+      "frame": "CY2026Q4I"
     },
-    "ttm_operating_cash_flow_usd": 134360000000.0,
+    "ttm_operating_cash_flow_usd": 158863000000.0,
     "ttm_capex_usd": 269735000.0,
-    "ttm_fcf_usd": 134090265000.0,
+    "ttm_fcf_usd": 158593265000.0,
     "latest_facts": {
       "Assets": {
         "tag": "Assets",
-        "value": 320272000000.0,
+        "value": 372188000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": null,
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "frame": "CY2026Q2I"
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "frame": "CY2026Q3I"
       },
       "AvailableForSaleSecuritiesDebtSecurities": {
         "tag": "AvailableForSaleSecuritiesDebtSecurities",
-        "value": 46900000000.0,
+        "value": 36200000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": null,
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "frame": "CY2026Q2I"
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "frame": "CY2026Q3I"
       },
       "CashAndCashEquivalentsAtCarryingValue": {
         "tag": "CashAndCashEquivalentsAtCarryingValue",
-        "value": 22443000000.0,
+        "value": 29089000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": null,
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "frame": "CY2026Q2I"
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "frame": "CY2026Q3I"
       },
       "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": {
         "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
-        "value": 22443000000.0,
+        "value": 29089000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": null,
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "frame": "CY2026Q2I"
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "frame": "CY2026Q3I"
       },
       "CommonStockSharesOutstanding": {
         "tag": "CommonStockSharesOutstanding",
@@ -98,25 +98,25 @@
       },
       "DebtCurrent": {
         "tag": "DebtCurrent",
-        "value": 1000000000.0,
+        "value": 0.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": null,
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "frame": "CY2026Q2I"
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "frame": "CY2026Q3I"
       },
       "DebtSecuritiesCurrent": {
         "tag": "DebtSecuritiesCurrent",
-        "value": 34143000000.0,
+        "value": 24423000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": null,
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "frame": "CY2026Q2I"
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "frame": "CY2026Q3I"
       },
       "EquitySecuritiesFVNINoncurrent": {
         "tag": "EquitySecuritiesFVNINoncurrent",
@@ -131,69 +131,69 @@
       },
       "EquitySecuritiesFvNi": {
         "tag": "EquitySecuritiesFvNi",
-        "value": 42783000000.0,
+        "value": 44219000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": null,
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "frame": "CY2026Q2I"
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "frame": "CY2026Q3I"
       },
       "GrossProfit": {
         "tag": "GrossProfit",
-        "value": 133299000000.0,
+        "value": 219976000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": "2026-01-26",
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
         "frame": null
       },
       "Liabilities": {
         "tag": "Liabilities",
-        "value": 91288000000.0,
+        "value": 105522000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": null,
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "frame": "CY2026Q2I"
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "frame": "CY2026Q3I"
       },
       "LongTermDebt": {
         "tag": "LongTermDebt",
-        "value": 33366000000.0,
+        "value": 32371000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": null,
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "frame": "CY2026Q2I"
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "frame": "CY2026Q3I"
       },
       "LongTermDebtCurrent": {
         "tag": "LongTermDebtCurrent",
-        "value": 1000000000.0,
+        "value": 0.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": null,
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "frame": "CY2026Q2I"
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "frame": "CY2026Q3I"
       },
       "LongTermDebtNoncurrent": {
         "tag": "LongTermDebtNoncurrent",
-        "value": 32366000000.0,
+        "value": 32371000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": null,
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "frame": "CY2026Q2I"
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "frame": "CY2026Q3I"
       },
       "MarketableSecuritiesCurrent": {
         "tag": "MarketableSecuritiesCurrent",
@@ -208,24 +208,24 @@
       },
       "NetIncomeLoss": {
         "tag": "NetIncomeLoss",
-        "value": 118010000000.0,
+        "value": 183297000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": "2026-01-26",
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
         "frame": null
       },
       "OperatingIncomeLoss": {
         "tag": "OperatingIncomeLoss",
-        "value": 117270000000.0,
+        "value": 194791000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": "2026-01-26",
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
         "frame": null
       },
       "RevenueFromContractWithCustomerExcludingAssessedTax": {
@@ -241,39 +241,62 @@
       },
       "Revenues": {
         "tag": "Revenues",
-        "value": 177837000000.0,
+        "value": 293681000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": "2026-01-26",
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
         "frame": null
       },
       "StockholdersEquity": {
         "tag": "StockholdersEquity",
-        "value": 228984000000.0,
+        "value": 266666000000.0,
         "unit": "USD",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": null,
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
-        "frame": "CY2026Q2I"
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "frame": "CY2026Q3I"
       },
       "WeightedAverageNumberOfDilutedSharesOutstanding": {
         "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
-        "value": 24338000000.0,
+        "value": 24287000000.0,
         "unit": "shares",
-        "end": "2026-07-26",
+        "end": "2026-10-25",
         "start": "2026-01-26",
         "form": "10-Q",
-        "filed": "2026-08-26",
-        "accession": "0001045810-26-000075",
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
         "frame": null
       }
     },
     "quarterly_statements": [
+      {
+        "period_end": "2026-10-25",
+        "fiscal_period": "2026-10",
+        "form": "10-Q",
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "revenue": 115844000000.0,
+        "gross_profit": 86676000000.0,
+        "operating_income": 77520000000.0,
+        "net_income": 65287000000.0,
+        "sga_expense": 1702000000.0,
+        "cash_and_equivalents": 29089000000.0,
+        "marketable_securities": null,
+        "equity_investments": 44219000000.0,
+        "crypto_units": null,
+        "crypto_carrying_value": null,
+        "total_debt": 32371000000.0,
+        "total_assets": 372188000000.0,
+        "total_liabilities": 105522000000.0,
+        "stockholders_equity": 266666000000.0,
+        "basic_shares": null,
+        "diluted_shares": 24186000000.0
+      },
       {
         "period_end": "2026-07-26",
         "fiscal_period": "2026-07",
@@ -347,8 +370,8 @@
         "period_end": "2025-10-26",
         "fiscal_period": "2025-10",
         "form": "10-Q",
-        "filed": "2025-11-19",
-        "accession": "0001045810-25-000230",
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
         "revenue": 57006000000.0,
         "gross_profit": 41849000000.0,
         "operating_income": 36010000000.0,
@@ -434,29 +457,6 @@
         "stockholders_equity": 79327000000.0,
         "basic_shares": 24477000000.0,
         "diluted_shares": 24804000000.0
-      },
-      {
-        "period_end": "2024-10-27",
-        "fiscal_period": "2024-10",
-        "form": "10-Q",
-        "filed": "2025-11-19",
-        "accession": "0001045810-25-000230",
-        "revenue": 35082000000.0,
-        "gross_profit": 26156000000.0,
-        "operating_income": 21869000000.0,
-        "net_income": 19309000000.0,
-        "sga_expense": 897000000.0,
-        "cash_and_equivalents": 9107000000.0,
-        "marketable_securities": 29380000000.0,
-        "equity_investments": 2237000000.0,
-        "crypto_units": null,
-        "crypto_carrying_value": null,
-        "total_debt": 8462000000.0,
-        "total_assets": 96013000000.0,
-        "total_liabilities": 30114000000.0,
-        "stockholders_equity": 65899000000.0,
-        "basic_shares": null,
-        "diluted_shares": 24774000000.0
       }
     ],
     "annual_statements": [
@@ -577,6 +577,33 @@
       }
     ],
     "filings": [
+      {
+        "accession": "0001818224-26-000008",
+        "form": "4",
+        "filing_date": "2026-12-09",
+        "report_date": "2026-12-07",
+        "primary_document": "xslF345X06/wk-form4_1796852890.xml",
+        "description": "FORM 4",
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/xslF345X06/wk-form4_1796852890.xml"
+      },
+      {
+        "accession": "0001045810-26-000101",
+        "form": "10-Q",
+        "filing_date": "2026-12-09",
+        "report_date": "2026-10-25",
+        "primary_document": "nvda-20261025.htm",
+        "description": "10-Q",
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      },
+      {
+        "accession": "0001045810-26-000100",
+        "form": "8-K",
+        "filing_date": "2026-12-09",
+        "report_date": "2026-12-07",
+        "primary_document": "nvda-20261207.htm",
+        "description": "8-K",
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+      },
       {
         "accession": "0001197647-26-000015",
         "form": "4",
@@ -864,36 +891,26 @@
         "primary_document": "xslF345X06/wk-form4_1782767137.xml",
         "description": "FORM 4",
         "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119765226000007/xslF345X06/wk-form4_1782767137.xml"
-      },
-      {
-        "accession": "0001768670-26-000004",
-        "form": "4",
-        "filing_date": "2026-06-29",
-        "report_date": "2026-06-25",
-        "primary_document": "xslF345X06/wk-form4_1782767093.xml",
-        "description": "FORM 4",
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000176867026000004/xslF345X06/wk-form4_1782767093.xml"
-      },
-      {
-        "accession": "0001284116-26-000004",
-        "form": "4",
-        "filing_date": "2026-06-29",
-        "report_date": "2026-06-25",
-        "primary_document": "xslF345X06/wk-form4_1782767057.xml",
-        "description": "FORM 4",
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000128411626000004/xslF345X06/wk-form4_1782767057.xml"
-      },
-      {
-        "accession": "0001197650-26-000002",
-        "form": "4",
-        "filing_date": "2026-06-29",
-        "report_date": "2026-06-25",
-        "primary_document": "xslF345X06/wk-form4_1782767025.xml",
-        "description": "FORM 4",
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119765026000002/xslF345X06/wk-form4_1782767025.xml"
       }
     ],
     "insider_transactions": [
+      {
+        "filing_date": "2026-12-09",
+        "transaction_date": "2026-12-07",
+        "accession": "0001818224-26-000008",
+        "owner_name": "Dabiri John",
+        "owner_title": "Director",
+        "is_director": true,
+        "is_officer": false,
+        "is_ten_percent": false,
+        "transaction_code": "S",
+        "acquired_disposed": "D",
+        "shares": 439.0,
+        "price_per_share": 129.72,
+        "notional_usd": 56947.08,
+        "shares_owned_after": 14935.0,
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/xslF345X06/wk-form4_1796852890.xml"
+      },
       {
         "filing_date": "2026-12-04",
         "transaction_date": "2026-12-02",
@@ -1386,23 +1403,6 @@
         "notional_usd": 9702109.76,
         "shares_owned_after": 70100666.0,
         "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000012/xslF345X06/wk-form4_1789765856.xml"
-      },
-      {
-        "filing_date": "2026-09-11",
-        "transaction_date": "2026-09-09",
-        "accession": "0002152188-26-000005",
-        "owner_name": "Parker Nicholas P.",
-        "owner_title": "EVP, Worldwide Field Ops",
-        "is_director": false,
-        "is_officer": true,
-        "is_ten_percent": false,
-        "transaction_code": "A",
-        "acquired_disposed": "A",
-        "shares": 172507.0,
-        "price_per_share": 0.0,
-        "notional_usd": 0.0,
-        "shares_owned_after": 172507.0,
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000005/xslF345X06/wk-form4_1789160684.xml"
       }
     ]
   }

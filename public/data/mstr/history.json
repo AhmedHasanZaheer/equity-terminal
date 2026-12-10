@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Daily Regime Ledger (Derived from market, sotp, options & market_structure)",
     "source_url": "/data/mstr/history.json",
-    "fetched_at": "2026-12-09T06:03:31Z",
+    "fetched_at": "2026-12-10T09:56:45Z",
     "filing_accession": null,
     "formula_notes": "Backfilled historical dates include verified OHLCV close & FINRA RegSHO short-vol % only; options GEX/IV & SOTP floor remain null until observed on live ingest dates.",
     "status": "LIVE",
@@ -490,6 +490,19 @@
       "front_atm_iv": 84.65,
       "finra_short_vol_pct": 30.64,
       "pcr_oi": 0.419
+    },
+    {
+      "date": "2026-12-09",
+      "spot": 70.1,
+      "sotp_floor_pro_forma": 64.16,
+      "sotp_premium_pct": 9.26,
+      "net_gex": -8640825.85,
+      "gamma_flip": 70.36,
+      "call_wall": 70.0,
+      "put_wall": 70.0,
+      "front_atm_iv": 187.78,
+      "finra_short_vol_pct": 25.91,
+      "pcr_oi": 0.739
     }
   ]
 }

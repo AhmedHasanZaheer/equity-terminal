@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Derived SOTP Engine (SEC XBRL + Live Market Quotes)",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326380.json",
-    "fetched_at": "2026-12-09T06:02:51Z",
+    "fetched_at": "2026-12-10T09:55:53Z",
     "filing_accession": "0001326380-26-000075",
     "formula_notes": "SOTP Floor = (Cash + Marketable Sec + Live MTM Assets + OpCo EV - Debt) / Shares Outstanding.",
     "status": "LIVE",
@@ -11,7 +11,7 @@
   },
   "data": {
     "ticker": "GME",
-    "spot_price": 25.41,
+    "spot_price": 25.33,
     "shares_basis": "DEI Filing Cover Shares",
     "shares_count": 504885143.0,
     "dei_shares": 504885143.0,
@@ -26,22 +26,22 @@
     "opco_default_multiple": 6.0,
     "opco_min_multiple": 0.0,
     "opco_max_multiple": 15.0,
-    "gross_assets_mtm_usd": 13364125237.0,
+    "gross_assets_mtm_usd": 13296972407.29,
     "gross_assets_carrying_usd": 14019900000.0,
     "total_debt_par_usd": 4200000000.0,
     "total_debt_adjusted_par_usd": 2800000000.0,
     "total_debt_carrying_usd": 4167800000.0,
     "total_debt_adjusted_usd": 2778200000.0,
-    "net_equity_mtm_usd": 10564125237.0,
+    "net_equity_mtm_usd": 10496972407.29,
     "net_equity_carrying_usd": 11241700000.0,
-    "sotp_floor_mtm": 20.92,
+    "sotp_floor_mtm": 20.79,
     "sotp_floor_carrying": 22.27,
-    "sotp_floor_post_exchange": 20.92,
-    "sotp_floor_pro_forma_par": 20.92,
-    "sotp_floor_pro_forma_carrying": 20.97,
-    "sotp_floor_reported_par": 18.86,
-    "sotp_floor_if_converted": 20.92,
-    "margin_of_safety_pct": -17.66,
+    "sotp_floor_post_exchange": 20.79,
+    "sotp_floor_pro_forma_par": 20.79,
+    "sotp_floor_pro_forma_carrying": 20.83,
+    "sotp_floor_reported_par": 18.73,
+    "sotp_floor_if_converted": 20.79,
+    "margin_of_safety_pct": -17.92,
     "components": [
       {
         "id": "cash",
@@ -81,10 +81,10 @@
         "category": "equity_stake",
         "units": 43390383.0,
         "unit_label": "shares",
-        "live_price": 108.15,
-        "mtm_value_usd": 4692669921.45,
+        "live_price": 106.58,
+        "mtm_value_usd": 4624547020.14,
         "carrying_value_usd": 5278000000.0,
-        "mtm_per_share": 9.2945,
+        "mtm_per_share": 9.1596,
         "carrying_per_share": 10.4539,
         "xbrl_tag": "EquitySecuritiesFVNINoncurrent",
         "filing_accession": "0001326380-26-000075",
@@ -97,10 +97,10 @@
         "category": "crypto",
         "units": 4710.0,
         "unit_label": "BTC",
-        "live_price": 47485.205,
-        "mtm_value_usd": 223655315.55,
+        "live_price": 47691.165,
+        "mtm_value_usd": 224625387.15,
         "carrying_value_usd": 294100000.0,
-        "mtm_per_share": 0.443,
+        "mtm_per_share": 0.4449,
         "carrying_per_share": 0.5825,
         "xbrl_tag": null,
         "filing_accession": "0001326380-26-000055",
@@ -210,12 +210,12 @@
       {
         "source": "eBay Inc. Equity Stake (EBAY)",
         "target": "Gross SOTP Enterprise Value",
-        "value": 4692.7
+        "value": 4624.5
       },
       {
         "source": "Bitcoin Treasury Reserve (4,710 BTC)",
         "target": "Gross SOTP Enterprise Value",
-        "value": 223.7
+        "value": 224.6
       },
       {
         "source": "Core Retail & Collectibles OpCo",
@@ -230,61 +230,61 @@
       {
         "source": "Gross SOTP Enterprise Value",
         "target": "Implied SOTP Equity Floor",
-        "value": 10564.1
+        "value": 10497.0
       }
     ],
     "sensitivity_grid": {
       "row_label": "EBAY Price ($)",
       "col_label": "BTC-USD Price ($)",
       "row_values": [
-        81.11,
-        94.63,
-        108.15,
-        121.67,
-        135.19
+        79.94,
+        93.26,
+        106.58,
+        119.9,
+        133.22
       ],
       "col_values": [
-        35613.9,
-        41549.55,
-        47485.21,
-        53420.86,
-        59356.51
+        35768.37,
+        41729.77,
+        47691.17,
+        53652.56,
+        59613.96
       ],
       "matrix": [
         [
-          18.49,
-          18.54,
-          18.6,
-          18.66,
-          18.71
+          18.39,
+          18.45,
+          18.5,
+          18.56,
+          18.61
         ],
         [
+          19.53,
+          19.59,
           19.65,
-          19.71,
-          19.76,
-          19.82,
-          19.87
+          19.7,
+          19.76
         ],
         [
-          20.81,
-          20.87,
-          20.92,
-          20.98,
-          21.03
+          20.68,
+          20.74,
+          20.79,
+          20.85,
+          20.9
         ],
         [
-          21.97,
-          22.03,
-          22.09,
-          22.14,
-          22.2
+          21.82,
+          21.88,
+          21.94,
+          21.99,
+          22.05
         ],
         [
+          22.97,
+          23.02,
+          23.08,
           23.14,
-          23.19,
-          23.25,
-          23.3,
-          23.36
+          23.19
         ]
       ]
     },
@@ -310,7 +310,7 @@
       {
         "id": "cash_investments_pct_mcap",
         "label": "Gross Cash & Investments / Market Cap",
-        "value": 76.0,
+        "value": 75.71,
         "benchmark_range": "10% - 25% (Retail Peer Median)",
         "naics_reference": "Holding-Co / Treasury Coverage",
         "format": "percent",
@@ -319,7 +319,7 @@
       {
         "id": "net_floor_coverage",
         "label": "SOTP Floor / Spot Price",
-        "value": 82.34,
+        "value": 82.08,
         "benchmark_range": "75% - 105% Downside Floor",
         "naics_reference": "Balance Sheet Support",
         "format": "percent",

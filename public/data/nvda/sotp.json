@@ -2,8 +2,8 @@
   "_meta": {
     "source": "Derived SOTP Engine (SEC XBRL + Live Market Quotes)",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
-    "fetched_at": "2026-12-09T06:03:33Z",
-    "filing_accession": "0001045810-26-000075",
+    "fetched_at": "2026-12-10T09:56:48Z",
+    "filing_accession": "0001045810-26-000101",
     "formula_notes": "SOTP Floor = (Cash + Marketable Sec + Live MTM Assets + OpCo EV - Debt) / Shares Outstanding.",
     "status": "LIVE",
     "stale_reason": null,
@@ -11,37 +11,37 @@
   },
   "data": {
     "ticker": "NVDA",
-    "spot_price": 129.86,
+    "spot_price": 132.82,
     "shares_basis": "DEI Filing Cover Shares",
-    "shares_count": 24100000000.0,
-    "dei_shares": 24100000000.0,
+    "shares_count": 24000000000.0,
+    "dei_shares": 24000000000.0,
     "basic_shares": 24304000000.0,
-    "diluted_shares": 24338000000.0,
-    "if_converted_shares": 24338000000.0,
+    "diluted_shares": 24287000000.0,
+    "if_converted_shares": 24287000000.0,
     "default_capital_structure": "reported",
     "post_filing_cash_adjustment_usd": 0.0,
     "post_filing_cash_note": null,
     "opco_metric_name": "operating_income_ttm",
-    "opco_metric_ttm_usd": 197579000000.0,
+    "opco_metric_ttm_usd": 239089000000.0,
     "opco_default_multiple": 24.0,
     "opco_min_multiple": 10.0,
     "opco_max_multiple": 45.0,
-    "gross_assets_mtm_usd": 4811239000000.0,
-    "gross_assets_carrying_usd": 4811239000000.0,
-    "total_debt_par_usd": 33366000000.0,
-    "total_debt_adjusted_par_usd": 33366000000.0,
-    "total_debt_carrying_usd": 33366000000.0,
-    "total_debt_adjusted_usd": 33366000000.0,
-    "net_equity_mtm_usd": 4777873000000.0,
-    "net_equity_carrying_usd": 4777873000000.0,
-    "sotp_floor_mtm": 198.25,
-    "sotp_floor_carrying": 198.25,
-    "sotp_floor_post_exchange": 198.25,
-    "sotp_floor_pro_forma_par": 198.25,
-    "sotp_floor_pro_forma_carrying": 198.25,
-    "sotp_floor_reported_par": 196.59,
-    "sotp_floor_if_converted": 198.25,
-    "margin_of_safety_pct": 52.67,
+    "gross_assets_mtm_usd": 5803425000000.0,
+    "gross_assets_carrying_usd": 5803425000000.0,
+    "total_debt_par_usd": 32371000000.0,
+    "total_debt_adjusted_par_usd": 32371000000.0,
+    "total_debt_carrying_usd": 32371000000.0,
+    "total_debt_adjusted_usd": 32371000000.0,
+    "net_equity_mtm_usd": 5771054000000.0,
+    "net_equity_carrying_usd": 5771054000000.0,
+    "sotp_floor_mtm": 240.46,
+    "sotp_floor_carrying": 240.46,
+    "sotp_floor_post_exchange": 240.46,
+    "sotp_floor_pro_forma_par": 240.46,
+    "sotp_floor_pro_forma_carrying": 240.46,
+    "sotp_floor_reported_par": 237.45,
+    "sotp_floor_if_converted": 240.46,
+    "margin_of_safety_pct": 81.04,
     "components": [
       {
         "id": "cash",
@@ -50,12 +50,12 @@
         "units": null,
         "unit_label": null,
         "live_price": null,
-        "mtm_value_usd": 22443000000.0,
-        "carrying_value_usd": 22443000000.0,
-        "mtm_per_share": 0.9312,
-        "carrying_per_share": 0.9312,
+        "mtm_value_usd": 29089000000.0,
+        "carrying_value_usd": 29089000000.0,
+        "mtm_per_share": 1.212,
+        "carrying_per_share": 1.212,
         "xbrl_tag": "CashAndCashEquivalentsAtCarryingValue",
-        "filing_accession": "0001045810-26-000075",
+        "filing_accession": "0001045810-26-000101",
         "quote_symbol": null,
         "notes": "Unrestricted cash & cash equivalents from latest 10-Q/10-K balance sheet."
       },
@@ -66,12 +66,12 @@
         "units": null,
         "unit_label": null,
         "live_price": null,
-        "mtm_value_usd": 46900000000.0,
-        "carrying_value_usd": 46900000000.0,
-        "mtm_per_share": 1.9461,
-        "carrying_per_share": 1.9461,
+        "mtm_value_usd": 36200000000.0,
+        "carrying_value_usd": 36200000000.0,
+        "mtm_per_share": 1.5083,
+        "carrying_per_share": 1.5083,
         "xbrl_tag": "AvailableForSaleSecuritiesDebtSecurities",
-        "filing_accession": "0001045810-26-000075",
+        "filing_accession": "0001045810-26-000101",
         "quote_symbol": null,
         "notes": "Current & non-current marketable securities per SEC XBRL."
       },
@@ -79,28 +79,28 @@
         "id": "opco",
         "label": "AI Data Center & Accelerated Compute OpCo",
         "category": "opco",
-        "units": 197579000000.0,
+        "units": 239089000000.0,
         "unit_label": "TTM EBIT @ 24.0x",
         "live_price": 24.0,
-        "mtm_value_usd": 4741896000000.0,
-        "carrying_value_usd": 4741896000000.0,
-        "mtm_per_share": 196.7592,
-        "carrying_per_share": 196.7592,
+        "mtm_value_usd": 5738136000000.0,
+        "carrying_value_usd": 5738136000000.0,
+        "mtm_per_share": 239.089,
+        "carrying_per_share": 239.089,
         "xbrl_tag": "OperatingIncomeLoss",
         "filing_accession": null,
         "quote_symbol": null,
-        "notes": "TTM Operating Income ($197,579.0M) × 24.0x default multiple."
+        "notes": "TTM Operating Income ($239,089.0M) × 24.0x default multiple."
       }
     ],
     "debt_items": [
       {
         "id": "nvda_term_debt_noncurrent",
         "label": "Long-Term Debt (Non-Current)",
-        "par_value_usd": 32366000000.0,
-        "adjusted_par_value_usd": 32366000000.0,
-        "carrying_value_usd": 32366000000.0,
+        "par_value_usd": 32371000000.0,
+        "adjusted_par_value_usd": 32371000000.0,
+        "carrying_value_usd": 32371000000.0,
         "post_filing_adjustment_usd": 0.0,
-        "adjusted_value_usd": 32366000000.0,
+        "adjusted_value_usd": 32371000000.0,
         "coupon_pct": null,
         "maturity_date": null,
         "put_date": null,
@@ -113,16 +113,16 @@
         "edgar_url": null,
         "post_filing_note": null,
         "xbrl_tag": "LongTermDebtNoncurrent",
-        "filing_accession": "0001045810-26-000075"
+        "filing_accession": "0001045810-26-000101"
       },
       {
         "id": "nvda_term_debt_current",
         "label": "Current Maturities of Long-Term Debt",
-        "par_value_usd": 1000000000.0,
-        "adjusted_par_value_usd": 1000000000.0,
-        "carrying_value_usd": 1000000000.0,
+        "par_value_usd": 0.0,
+        "adjusted_par_value_usd": 0.0,
+        "carrying_value_usd": 0.0,
         "post_filing_adjustment_usd": 0.0,
-        "adjusted_value_usd": 1000000000.0,
+        "adjusted_value_usd": 0.0,
         "coupon_pct": null,
         "maturity_date": null,
         "put_date": null,
@@ -135,7 +135,7 @@
         "edgar_url": null,
         "post_filing_note": null,
         "xbrl_tag": "LongTermDebtCurrent",
-        "filing_accession": "0001045810-26-000075"
+        "filing_accession": "0001045810-26-000101"
       }
     ],
     "sankey_nodes": [
@@ -162,27 +162,27 @@
       {
         "source": "Cash & Cash Equivalents",
         "target": "Gross SOTP Enterprise Value",
-        "value": 22443.0
+        "value": 29089.0
       },
       {
         "source": "Marketable Securities",
         "target": "Gross SOTP Enterprise Value",
-        "value": 46900.0
+        "value": 36200.0
       },
       {
         "source": "AI Data Center & Accelerated Compute OpCo",
         "target": "Gross SOTP Enterprise Value",
-        "value": 4741896.0
+        "value": 5738136.0
       },
       {
         "source": "Gross SOTP Enterprise Value",
         "target": "Total Debt Deduction",
-        "value": 33366.0
+        "value": 32371.0
       },
       {
         "source": "Gross SOTP Enterprise Value",
         "target": "Implied SOTP Equity Floor",
-        "value": 4777873.0
+        "value": 5771054.0
       }
     ],
     "sensitivity_grid": {
@@ -204,39 +204,39 @@
       ],
       "matrix": [
         [
-          119.25,
-          119.4,
-          119.55,
-          119.7,
-          119.85
+          144.55,
+          144.69,
+          144.82,
+          144.96,
+          145.1
         ],
         [
-          158.6,
-          158.75,
-          158.9,
-          159.05,
-          159.2
+          192.37,
+          192.51,
+          192.64,
+          192.78,
+          192.92
         ],
         [
-          197.95,
-          198.1,
-          198.25,
-          198.4,
-          198.55
+          240.19,
+          240.32,
+          240.46,
+          240.6,
+          240.73
         ],
         [
-          237.31,
-          237.45,
-          237.6,
-          237.75,
-          237.9
+          288.0,
+          288.14,
+          288.28,
+          288.42,
+          288.55
         ],
         [
-          276.66,
-          276.81,
-          276.96,
-          277.1,
-          277.25
+          335.82,
+          335.96,
+          336.1,
+          336.23,
+          336.37
         ]
       ]
     },
@@ -244,7 +244,7 @@
       {
         "id": "gross_margin",
         "label": "TTM Gross Margin",
-        "value": 74.67,
+        "value": 74.92,
         "benchmark_range": "70.0% - 76.0%",
         "naics_reference": "NAICS 334413 AI Semiconductors",
         "format": "percent",
@@ -253,7 +253,7 @@
       {
         "id": "operating_margin",
         "label": "TTM Operating Margin",
-        "value": 65.21,
+        "value": 66.08,
         "benchmark_range": "58.0% - 68.0%",
         "naics_reference": "NAICS 334413 AI Semiconductors",
         "format": "percent",
@@ -262,7 +262,7 @@
       {
         "id": "cash_investments_pct_mcap",
         "label": "Gross Cash & Debt Sec / Market Cap",
-        "value": 2.22,
+        "value": 2.05,
         "benchmark_range": "1% - 5%",
         "naics_reference": "Balance Sheet Liquidity",
         "format": "percent",
@@ -271,7 +271,7 @@
       {
         "id": "net_floor_coverage",
         "label": "SOTP Valuation / Spot Price",
-        "value": 152.67,
+        "value": 181.04,
         "benchmark_range": "80% - 135%",
         "naics_reference": "EBIT Multiple Implied Value",
         "format": "percent",
@@ -280,7 +280,7 @@
       {
         "id": "dilution_overhang",
         "label": "Diluted / Basic Share Spread",
-        "value": 0.99,
+        "value": 1.2,
         "benchmark_range": "0% - 2%",
         "naics_reference": "Capital Return & Dilution",
         "format": "percent",

@@ -2,7 +2,7 @@
   "_meta": {
     "source": "SEC EDGAR Submissions, XBRL CompanyFacts & Form 4 XML",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050446.json",
-    "fetched_at": "2026-12-09T06:03:18Z",
+    "fetched_at": "2026-12-10T09:56:29Z",
     "filing_accession": "0001050446-26-000060",
     "formula_notes": "Quarterly duration facts filtered to 65-110 day windows; Q4 derived from 10-K annual minus Q1-Q3; Form 4 XML parsed directly from EDGAR archives.",
     "status": "LIVE",
@@ -524,6 +524,15 @@
     ],
     "filings": [
       {
+        "accession": "0001193125-26-492054",
+        "form": "4",
+        "filing_date": "2026-12-09",
+        "report_date": "2026-12-07",
+        "primary_document": "xslF345X06/ownership.xml",
+        "description": "4",
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526492054/xslF345X06/ownership.xml"
+      },
+      {
         "accession": "0001193125-26-488929",
         "form": "8-K",
         "filing_date": "2026-12-07",
@@ -828,18 +837,60 @@
         "primary_document": "mstr-20260817.htm",
         "description": "8-K",
         "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526353240/mstr-20260817.htm"
-      },
-      {
-        "accession": "0001193125-26-342315",
-        "form": "4",
-        "filing_date": "2026-08-10",
-        "report_date": "2026-08-07",
-        "primary_document": "xslF345X06/ownership.xml",
-        "description": "4",
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526342315/xslF345X06/ownership.xml"
       }
     ],
     "insider_transactions": [
+      {
+        "filing_date": "2026-12-09",
+        "transaction_date": "2026-12-08",
+        "accession": "0001193125-26-492054",
+        "owner_name": "Chow Thomas C.",
+        "owner_title": "EVP & General Counsel",
+        "is_director": false,
+        "is_officer": true,
+        "is_ten_percent": false,
+        "transaction_code": "S",
+        "acquired_disposed": "D",
+        "shares": 89.0,
+        "price_per_share": 64.99,
+        "notional_usd": 5784.11,
+        "shares_owned_after": 2854.0,
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526492054/xslF345X06/ownership.xml"
+      },
+      {
+        "filing_date": "2026-12-09",
+        "transaction_date": "2026-12-08",
+        "accession": "0001193125-26-492054",
+        "owner_name": "Chow Thomas C.",
+        "owner_title": "EVP & General Counsel",
+        "is_director": false,
+        "is_officer": true,
+        "is_ten_percent": false,
+        "transaction_code": "S",
+        "acquired_disposed": "D",
+        "shares": 817.0,
+        "price_per_share": 63.566,
+        "notional_usd": 51933.42,
+        "shares_owned_after": 2037.0,
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526492054/xslF345X06/ownership.xml"
+      },
+      {
+        "filing_date": "2026-12-09",
+        "transaction_date": "2026-12-07",
+        "accession": "0001193125-26-492054",
+        "owner_name": "Chow Thomas C.",
+        "owner_title": "EVP & General Counsel",
+        "is_director": false,
+        "is_officer": true,
+        "is_ten_percent": false,
+        "transaction_code": "M",
+        "acquired_disposed": "A",
+        "shares": 2943.0,
+        "price_per_share": 65.07,
+        "notional_usd": 191501.01,
+        "shares_owned_after": 2943.0,
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526492054/xslF345X06/ownership.xml"
+      },
       {
         "filing_date": "2026-11-06",
         "transaction_date": "2026-11-04",
@@ -1604,40 +1655,6 @@
         "notional_usd": 125000.0,
         "shares_owned_after": 28406.0,
         "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526314630/xslF345X06/ownership.xml"
-      },
-      {
-        "filing_date": "2026-06-24",
-        "transaction_date": "2026-06-23",
-        "accession": "0001309191-26-000031",
-        "owner_name": "Patten Jarrod M",
-        "owner_title": "Director",
-        "is_director": true,
-        "is_officer": false,
-        "is_ten_percent": false,
-        "transaction_code": "M",
-        "acquired_disposed": "A",
-        "shares": 1500.0,
-        "price_per_share": 18.236,
-        "notional_usd": 27354.0,
-        "shares_owned_after": 29906.0,
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000031/xslF345X06/ownership.xml"
-      },
-      {
-        "filing_date": "2026-06-24",
-        "transaction_date": "2026-06-23",
-        "accession": "0001309191-26-000031",
-        "owner_name": "Patten Jarrod M",
-        "owner_title": "Director",
-        "is_director": true,
-        "is_officer": false,
-        "is_ten_percent": false,
-        "transaction_code": "S",
-        "acquired_disposed": "D",
-        "shares": 1500.0,
-        "price_per_share": 106.08,
-        "notional_usd": 159120.0,
-        "shares_owned_after": 28406.0,
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000130919126000031/xslF345X06/ownership.xml"
       }
     ]
   }
