@@ -2,8 +2,8 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AAPL&region=US&lang=en-US",
-    "fetched_at": "2026-12-10T09:56:27Z",
-    "filing_accession": "0001140361-26-046868",
+    "fetched_at": "2026-12-11T11:06:18Z",
+    "filing_accession": "0001140361-26-047716",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
     "stale_reason": null,
@@ -11,147 +11,147 @@
   },
   "data": [
     {
-      "id": "rss-0-42865",
-      "published_at": "2026-12-10T08:34:25Z",
-      "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
+      "id": "rss-0-51457",
+      "published_at": "2026-12-11T09:32:09Z",
+      "title": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb?.tsrc=rss",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-9-73378",
-      "published_at": "2026-12-10T07:17:45Z",
-      "title": "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
+      "id": "rss-8-1663",
+      "published_at": "2026-12-11T07:17:04Z",
+      "title": "Does Board Refresh Change The Bull Case For Insulet (PODD)?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/does-board-refresh-change-bull-071704768.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-9-94103",
+      "published_at": "2026-12-11T02:45:57Z",
+      "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-78625",
+      "published_at": "2026-12-11T01:23:50Z",
+      "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-83117",
+      "published_at": "2026-12-11T00:20:02Z",
+      "title": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/10/warren-buffett-s-favorite-tech-stock-was-apple-here-s-what-berkshire-s-usd76-billion-stake-says-heading-into-2027/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-10-47356",
+      "published_at": "2026-12-10T20:33:07Z",
+      "title": "The Walton Family’s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-november-sales-jumps-64-but-stock-keeps-sliding/cN5ZH3OR9Du?.tsrc=rss",
+      "url": "https://247wallst.com/investing/2026/12/10/the-walton-familys-walton-investment-team-reported-a-6-5-billion-13f-portfolio-across-just-23-positions-up-4-6-from-the-prior-quarter/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-4-29236",
-      "published_at": "2026-12-09T22:51:48Z",
-      "title": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
+      "id": "rss-11-53220",
+      "published_at": "2026-12-10T20:29:30Z",
+      "title": "How the Fed just crushed the stock market",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-225148825.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-5-44196",
-      "published_at": "2026-12-09T22:50:51Z",
-      "title": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
+      "id": "rss-3-38924",
+      "published_at": "2026-12-10T20:23:24Z",
+      "title": "Amazon Takes Aim at Apple's Turf With Major AI Push",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-apples-turf-202324971.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-1-17156",
-      "published_at": "2026-12-09T22:49:58Z",
-      "title": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
+      "id": "sec-0001140361-26-047716",
+      "published_at": "2026-12-10T20:00:00Z",
+      "title": "Form 4: FORM 4 (0001140361-26-047716)",
+      "tag": "Insider",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126047716/xslF345X06/form4.xml",
+      "summary": "Report date: 2026-12-08"
+    },
+    {
+      "id": "rss-12-67878",
+      "published_at": "2026-12-10T19:52:40Z",
+      "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-inc-aapl-attracting-224958601.html?.tsrc=rss",
+      "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-6-28759",
-      "published_at": "2026-12-09T22:48:52Z",
-      "title": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
-      "tag": "News",
+      "id": "rss-6-34708",
+      "published_at": "2026-12-10T19:38:28Z",
+      "title": "Billionaire Cliff Asness’ AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
+      "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-inc-googl-one-best-224852642.html?.tsrc=rss",
+      "url": "https://247wallst.com/investing/2026/12/10/billionaire-cliff-asness-aqr-capital-management-reported-a-337-billion-13f-portfolio-up-nearly-18-from-the-prior-quarter/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-7-44037",
-      "published_at": "2026-12-09T22:48:09Z",
-      "title": "Why Is Billionaire Richard Chilton Betting Nearly $168 Million on Amphenol Corporation (APH)?",
+      "id": "rss-4-93325",
+      "published_at": "2026-12-10T19:30:10Z",
+      "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-224809852.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-15-44474",
-      "published_at": "2026-12-09T20:42:04Z",
-      "title": "HSBC Sees Major Stock Market Shift Heading Into 2027",
+      "id": "rss-13-38224",
+      "published_at": "2026-12-10T18:47:46Z",
+      "title": "Prediction: Qualcomm Could Become an AI Winner Without Winning the Data Center",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-major-stock-market-204204028.html?.tsrc=rss",
+      "url": "https://247wallst.com/investing/2026/12/10/prediction-qualcomm-could-become-an-ai-winner-without-winning-the-data-center/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-10-37733",
-      "published_at": "2026-12-09T20:41:55Z",
-      "title": "A $2 Billion Reason Why Apple Stock In Focus Today",
+      "id": "rss-5-73545",
+      "published_at": "2026-12-10T18:05:02Z",
+      "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/2-billion-reason-why-apple-204155747.html?.tsrc=rss",
+      "url": "https://www.fool.com/investing/2026/12/10/nvidia-and-apple-stocks-wall-street-says-to-buy-1-and-avoid-the-other-for-2027/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-11-97110",
-      "published_at": "2026-12-09T20:36:38Z",
-      "title": "Tech Insiders Are Dumping Billions: Inside the 5 Biggest Executive Stock Sales of December 2026",
+      "id": "rss-14-23715",
+      "published_at": "2026-12-10T18:01:22Z",
+      "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tech-insiders-dumping-billions-inside-203638224.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-8-62287",
-      "published_at": "2026-12-09T19:30:00Z",
-      "title": "Outage reports hit Cloudflare as bitcoin fans troll the company",
+      "id": "rss-7-82175",
+      "published_at": "2026-12-10T17:52:29Z",
+      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/video/outage-reports-hit-cloudflare-bitcoin-193000315.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-12-87923",
-      "published_at": "2026-12-09T19:27:16Z",
-      "title": "Michael Platt’s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here’s Why Options Make That Number Misleading.",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/09/michael-platts-bluecrest-reported-more-than-300-positions-worth-about-2-8-billion-heres-why-options-make-that-number-misleading/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-2-91780",
-      "published_at": "2026-12-09T19:05:01Z",
-      "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-40747",
-      "published_at": "2026-12-09T19:00:00Z",
-      "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-3-72847",
-      "published_at": "2026-12-09T18:17:36Z",
-      "title": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-87442",
-      "published_at": "2026-12-09T17:44:01Z",
-      "title": "Corning vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/09/corning-vs-honeywell-technologies-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html?.tsrc=rss",
       "summary": null
     },
     {
@@ -323,15 +323,6 @@
       "tag": "Insider",
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126038669/xslF345X06/form4.xml",
-      "summary": "Report date: 2026-10-01"
-    },
-    {
-      "id": "sec-0001140361-26-038667",
-      "published_at": "2026-10-05T20:00:00Z",
-      "title": "Form 4: FORM 4 (0001140361-26-038667)",
-      "tag": "Insider",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126038667/xslF345X06/form4.xml",
       "summary": "Report date: 2026-10-01"
     }
   ]
