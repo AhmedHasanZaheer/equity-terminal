@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSTR&region=US&lang=en-US",
-    "fetched_at": "2026-12-11T11:06:44Z",
+    "fetched_at": "2026-12-12T11:26:08Z",
     "filing_accession": "0001193125-26-492054",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,7 +11,106 @@
   },
   "data": [
     {
-      "id": "rss-0-65931",
+      "id": "rss-0-25928",
+      "published_at": "2026-12-12T10:13:16Z",
+      "title": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drop-bull-case-changed-101316523.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-38581",
+      "published_at": "2026-12-11T22:28:44Z",
+      "title": "Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else”",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/strategy-sinks-6-as-bitcoin-extends-slide-after-hawkish-fed-saylor-says-worry-about-everything-else?ref=yahoofinance&tlnk=yf-261211-wx633qx8&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-14-68644",
+      "published_at": "2026-12-11T22:17:00Z",
+      "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-64077",
+      "published_at": "2026-12-11T21:50:01Z",
+      "title": "Strategy (MSTR) Stock Drops Despite Market Gains: Important Facts to Note",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-stock-drops-despite-215001115.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-15-54979",
+      "published_at": "2026-12-11T20:52:00Z",
+      "title": "TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.cryptoprowl.com/releases/td-cowen-trims-bitcoin-ether-forecasts-after-quantum-selloff-cuts-crypto-treasury-targets-8357?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-46266",
+      "published_at": "2026-12-11T20:47:52Z",
+      "title": "TD Cowen’s $180 Target Says Strategy’s Selloff Went Too Far",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/td-cowens-180-target-says-strategys-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261211-9rf33q8p&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-75446",
+      "published_at": "2026-12-11T18:21:48Z",
+      "title": "Preferred Stock ETFs Pay More Than Most Dividend Stocks. What $300,000 in Them Pays a Month, and Why the Price Rarely Grows",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/personal-finance/2026/12/11/preferred-stock-etfs-pay-more-than-most-dividend-stocks-what-300000-in-them-pays-a-month-and-why-the-price-rarely-grows/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-77508",
+      "published_at": "2026-12-11T18:03:44Z",
+      "title": "Strategy’s Valuation Premium Could Become Its Biggest Stock Catalyst",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/12/11/strategys-valuation-premium-could-become-its-biggest-stock-catalyst/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-17-50821",
+      "published_at": "2026-12-11T16:32:55Z",
+      "title": "MARA Sinks 7% as Bitcoin Extends Slide After Hawkish Fed",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/mara-sinks-7-as-bitcoin-extends-slide-after-hawkish-fed?ref=yahoofinance&tlnk=yf-261211-67p62whf&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-21673",
+      "published_at": "2026-12-11T11:39:43Z",
+      "title": "Bitcoin “Would Go to Zero,” Says Jeffrey Gundlach. Strategy Has the Most to Lose",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/bitcoin-would-go-to-zero-says-jeffrey-gundlach-strategy-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261211-q7grxfv8&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-11-34481",
+      "published_at": "2026-12-11T11:11:11Z",
+      "title": "Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drops-4-fed-warning-111111117.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-80886",
       "published_at": "2026-12-11T04:35:08Z",
       "title": "Strategy Is Down 58% in 2026 and Trades Below Its Bitcoin: Dead Money, or Due for a Bounce?",
       "tag": "News",
@@ -20,7 +119,7 @@
       "summary": null
     },
     {
-      "id": "rss-16-16169",
+      "id": "rss-18-26160",
       "published_at": "2026-12-11T03:13:51Z",
       "title": "Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
       "tag": "News",
@@ -29,7 +128,16 @@
       "summary": null
     },
     {
-      "id": "rss-1-56247",
+      "id": "rss-7-50411",
+      "published_at": "2026-12-11T00:34:14Z",
+      "title": "Strategy sold $320 MSTR to buy back STRC. Was that a mistake?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://blockspace.media/short/strategy-sold-320-mstr-to-buy-back-strc-was-that-a-mistake/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-8-6800",
       "published_at": "2026-12-10T20:46:34Z",
       "title": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
       "tag": "News",
@@ -38,7 +146,7 @@
       "summary": null
     },
     {
-      "id": "rss-11-63984",
+      "id": "rss-12-81341",
       "published_at": "2026-12-10T20:46:33Z",
       "title": "Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
       "tag": "News",
@@ -47,7 +155,7 @@
       "summary": null
     },
     {
-      "id": "rss-2-32008",
+      "id": "rss-9-36822",
       "published_at": "2026-12-10T20:29:57Z",
       "title": "Elon’s Warning for Neoclouds, Nebius’ PA Data Center Delay, Strategy’s STRC Blunder",
       "tag": "News",
@@ -56,7 +164,7 @@
       "summary": null
     },
     {
-      "id": "rss-3-58596",
+      "id": "rss-10-2440",
       "published_at": "2026-12-10T15:57:08Z",
       "title": "Strategy Is Down 6% Despite Google Research Showing a Bitcoin Quantum Attack Would Need 13 Machines Built on Technology That Doesn’t Exist Yet",
       "tag": "News",
@@ -65,66 +173,12 @@
       "summary": null
     },
     {
-      "id": "rss-12-1136",
+      "id": "rss-13-76825",
       "published_at": "2026-12-10T15:55:20Z",
       "title": "Caterpillar (CAT) Pulled back Amid AI Infrastructure Pacing Scrutiny",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-pulled-back-amid-155520835.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-93981",
-      "published_at": "2026-12-10T13:00:00Z",
-      "title": "Crypto ETFs Rebound as Quantum Fears Ease: Can the Rally Last in 2027?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-etfs-rebound-quantum-fears-130000004.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-4-3637",
-      "published_at": "2026-12-10T12:35:31Z",
-      "title": "Since BlackRock’s Bitcoin ETF Launched, Bitcoin Is Flat. Gold Is Up 89%. Bad News for Strategy",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/since-blackrocks-bitcoin-etf-launched-bitcoin-is-flat-gold-is-up-89-bad-news-for-strategy?ref=yahoofinance&tlnk=yf-261210-9pp77qhf&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-5-29354",
-      "published_at": "2026-12-10T12:15:58Z",
-      "title": "Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/10/strategy-faces-a-5-9b-debt-cliff-while-riot-unlocks-9-8b-in-ai-deals-in-early-2027-one-balance-sheet-is-built-to-break/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-6-32786",
-      "published_at": "2026-12-10T05:18:38Z",
-      "title": "Strategy’s Bitcoin Pile Sits on an “Unrealized Loss of $24 Billion,” per Michael Batnick. Oops.",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/strategys-bitcoin-pile-sits-on-an-unrealized-loss-of-24-billion-per-michael-batnick-oops?ref=yahoofinance&tlnk=yf-261210-8p86xqj6&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-7-44721",
-      "published_at": "2026-12-10T01:26:52Z",
-      "title": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/btc-coin-mstr-asst-hood-jump-google-research-bitcoin-quantum-threat/cN5ZZsIR9DB?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-17-12942",
-      "published_at": "2026-12-09T21:55:00Z",
-      "title": "Top Research Reports for ASML, AbbVie & Tencent",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-asml-abbvie-215500107.html?.tsrc=rss",
       "summary": null
     },
     {
@@ -135,60 +189,6 @@
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526492054/xslF345X06/ownership.xml",
       "summary": "Report date: 2026-12-07"
-    },
-    {
-      "id": "rss-9-74377",
-      "published_at": "2026-12-09T17:58:07Z",
-      "title": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/09/michael-burry-called-bitcoin-rat-poison-a-60-year-old-who-bought-1000-strategy-shares-at-59-just-watched-it-jump-8-anyway-heres-how-much-his-gain-has-grown/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-40289",
-      "published_at": "2026-12-09T16:59:04Z",
-      "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-10-1224",
-      "published_at": "2026-12-09T15:48:10Z",
-      "title": "Strategy Soars 9% as Bitcoin Races Toward $50,000: Saylor Calls Selloff a “Quantum Panic”",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/strategy-soars-9-as-bitcoin-races-toward-50000-saylor-calls-selloff-a-quantum-panic?ref=yahoofinance&tlnk=yf-261209-ffwjvw2q&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-18-84817",
-      "published_at": "2026-12-09T15:24:00Z",
-      "title": "GameStop’s Bitcoin Loss Could’ve Been Even Worse",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/0a72276c-f92c-3a13-a712-9df3a3c0b7bb/gamestop%E2%80%99s-bitcoin-loss.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-8-44764",
-      "published_at": "2026-12-09T14:42:29Z",
-      "title": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-above-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-170744417.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-15-88067",
-      "published_at": "2026-12-09T13:35:58Z",
-      "title": "Saylor walks back lost-coins post, calls quantum selloff a ‘Quantum Panic’",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://99bitcoins.com/news/saylor-quantum-walkback-no-specific-proposal/?.tsrc=rss",
-      "summary": null
     },
     {
       "id": "sec-0001193125-26-488929",

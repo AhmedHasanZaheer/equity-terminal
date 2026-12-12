@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AAPL&region=US&lang=en-US",
-    "fetched_at": "2026-12-11T11:06:18Z",
+    "fetched_at": "2026-12-12T11:25:53Z",
     "filing_accession": "0001140361-26-047716",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,75 +11,165 @@
   },
   "data": [
     {
-      "id": "rss-0-51457",
-      "published_at": "2026-12-11T09:32:09Z",
-      "title": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
+      "id": "rss-0-88191",
+      "published_at": "2026-12-12T09:35:02Z",
+      "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html?.tsrc=rss",
+      "url": "https://www.fool.com/investing/2026/12/12/apple-is-up-29-this-year-is-it-a-buy-heading-into-2027/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-8-1663",
-      "published_at": "2026-12-11T07:17:04Z",
-      "title": "Does Board Refresh Change The Bull Case For Insulet (PODD)?",
+      "id": "rss-1-87725",
+      "published_at": "2026-12-12T05:57:57Z",
+      "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/does-board-refresh-change-bull-071704768.html?.tsrc=rss",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-9-94103",
-      "published_at": "2026-12-11T02:45:57Z",
-      "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+      "id": "rss-2-14813",
+      "published_at": "2026-12-12T04:19:33Z",
+      "title": "Bad News: Memory Prices Are “Up About 350% in a Year,” per CNBC. Apple’s CFO Pins Most of Its Margin Pressure on It",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html?.tsrc=rss",
+      "url": "https://www.tikr.com/blog/bad-news-memory-prices-are-up-about-350-in-a-year-per-cnbc-apples-cfo-pins-most-of-its-margin-pressure-on-it?ref=yahoofinance&tlnk=yf-261212-r3cmxr5q&.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-1-78625",
-      "published_at": "2026-12-11T01:23:50Z",
-      "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
+      "id": "rss-3-12467",
+      "published_at": "2026-12-11T23:00:00Z",
+      "title": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-2-83117",
-      "published_at": "2026-12-11T00:20:02Z",
-      "title": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+      "id": "rss-12-68644",
+      "published_at": "2026-12-11T22:17:00Z",
+      "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/10/warren-buffett-s-favorite-tech-stock-was-apple-here-s-what-berkshire-s-usd76-billion-stake-says-heading-into-2027/?.tsrc=rss",
+      "url": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-10-47356",
-      "published_at": "2026-12-10T20:33:07Z",
-      "title": "The Walton Family’s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
-      "tag": "Earnings",
+      "id": "rss-13-88176",
+      "published_at": "2026-12-11T22:13:10Z",
+      "title": "Anthropic is winning as cracks emerge in the AI boom",
+      "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/10/the-walton-familys-walton-investment-team-reported-a-6-5-billion-13f-portfolio-across-just-23-positions-up-4-6-from-the-prior-quarter/?.tsrc=rss",
+      "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-11-53220",
-      "published_at": "2026-12-10T20:29:30Z",
-      "title": "How the Fed just crushed the stock market",
+      "id": "rss-8-26943",
+      "published_at": "2026-12-11T21:12:00Z",
+      "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-3-38924",
-      "published_at": "2026-12-10T20:23:24Z",
-      "title": "Amazon Takes Aim at Apple's Turf With Major AI Push",
+      "id": "rss-14-71106",
+      "published_at": "2026-12-11T20:39:25Z",
+      "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-apples-turf-202324971.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-9-87780",
+      "published_at": "2026-12-11T20:37:00Z",
+      "title": "Amazon makes bold move that could change how you use Alexa",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.thestreet.com/investing/amazon-makes-bold-move-that-could-change-how-you-use-alexa?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-15-61884",
+      "published_at": "2026-12-11T19:33:20Z",
+      "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-55736",
+      "published_at": "2026-12-11T18:54:11Z",
+      "title": "Apple’s Siri settlement isn’t the only payout closing soon—here are 6 more big ones you might qualify for",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/small-business/articles/apple-siri-settlement-isn-t-185411263.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-10020",
+      "published_at": "2026-12-11T18:33:10Z",
+      "title": "Jim Cramer Calls Intel His “Biggest Investing Mistake of 2026”",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/12/11/jim-cramer-calls-intel-his-biggest-investing-mistake-of-2026/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-34995",
+      "published_at": "2026-12-11T18:22:52Z",
+      "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/12/11/apple-market-cap-hits-5-trillion-could-hold-top-spot-for-years/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-68129",
+      "published_at": "2026-12-11T17:57:39Z",
+      "title": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/12/11/tim-cook-and-seven-insiders-sold-167-5-million-in-apple-stock-amid-growing-industry-fears-cupertino-finally-lost-its-mojo-in-the-ai-race/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-10-59951",
+      "published_at": "2026-12-11T17:30:50Z",
+      "title": "Meta Stock Jumps As JPMorgan Names It Among Top Internet Picks For 2027, Muse Tops EU App Store Charts",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/meta-stock-jumps-as-jp-morgan-names-it-among-top-internet-picks-for-2027-muse-tops-eu-app-store-charts/cN580FaR9yD?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-11-47135",
+      "published_at": "2026-12-11T17:20:02Z",
+      "title": "31% of Berkshire's Portfolio Is Invested in Apple and Alphabet. Here's the Better Buy for 2027.",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/11/31-of-berkshire-s-portfolio-is-invested-in-apple-and-alphabet-here-s-the-better-buy-for-2027/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-17-95154",
+      "published_at": "2026-12-11T17:18:38Z",
+      "title": "She Stays in Her Own Home at 84 With a Robot Companion on the Counter and a Medicaid-Paid Aide, Avoiding the Nursing Home. After She Dies, the State Bills Her Estate $120,000 for the Care at Home",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/personal-finance/2026/12/11/she-stays-in-her-own-home-at-84-with-a-robot-companion-on-the-counter-and-a-medicaid-paid-aide-avoiding-the-nursing-home-after-she-dies-the-state-bills-her-estate-120000-for-the-care-at-home/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-7-37703",
+      "published_at": "2026-12-11T16:50:00Z",
+      "title": "You might be eligible for up to $95 if you've bought an iPhone in the past two years. Here's how to get it",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/articles/might-eligible-95-youve-bought-165000475.html?.tsrc=rss",
       "summary": null
     },
     {
@@ -90,69 +180,6 @@
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126047716/xslF345X06/form4.xml",
       "summary": "Report date: 2026-12-08"
-    },
-    {
-      "id": "rss-12-67878",
-      "published_at": "2026-12-10T19:52:40Z",
-      "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-6-34708",
-      "published_at": "2026-12-10T19:38:28Z",
-      "title": "Billionaire Cliff Asness’ AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
-      "tag": "Earnings",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/10/billionaire-cliff-asness-aqr-capital-management-reported-a-337-billion-13f-portfolio-up-nearly-18-from-the-prior-quarter/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-4-93325",
-      "published_at": "2026-12-10T19:30:10Z",
-      "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-brother-cashed-last-193010270.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-38224",
-      "published_at": "2026-12-10T18:47:46Z",
-      "title": "Prediction: Qualcomm Could Become an AI Winner Without Winning the Data Center",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/10/prediction-qualcomm-could-become-an-ai-winner-without-winning-the-data-center/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-5-73545",
-      "published_at": "2026-12-10T18:05:02Z",
-      "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/10/nvidia-and-apple-stocks-wall-street-says-to-buy-1-and-avoid-the-other-for-2027/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-23715",
-      "published_at": "2026-12-10T18:01:22Z",
-      "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-7-82175",
-      "published_at": "2026-12-10T17:52:29Z",
-      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html?.tsrc=rss",
-      "summary": null
     },
     {
       "id": "sec-0001140361-26-046868",
