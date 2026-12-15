@@ -2,8 +2,8 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GME&region=US&lang=en-US",
-    "fetched_at": "2026-12-12T11:25:39Z",
-    "filing_accession": "0001193125-26-493260",
+    "fetched_at": "2026-12-15T15:38:45Z",
+    "filing_accession": "0001326380-26-000086",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
     "stale_reason": null,
@@ -11,7 +11,115 @@
   },
   "data": [
     {
-      "id": "rss-0-48772",
+      "id": "sec-0001326380-26-000086",
+      "published_at": "2026-12-15T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001326380-26-000086)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000086/gme-20261214.htm",
+      "summary": "Report date: 2026-12-14"
+    },
+    {
+      "id": "rss-14-16484",
+      "published_at": "2026-12-14T19:11:57Z",
+      "title": "Take-Two Interactive Slides 7% Days After OpenAI Launched an Astra Model With Native Video. Is AI Coming for Video Game Makers?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/12/14/take-two-interactive-slides-7-days-after-openai-launched-an-astra-model-with-native-video-is-ai-coming-for-video-game-makers/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-0-9360",
+      "published_at": "2026-12-14T18:53:01Z",
+      "title": "“That’s the AMC Playbook”: GameStop Sinks 21% in a Week on Plan to Sell Up to 600 Million Shares",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/thats-the-amc-playbook-gamestop-sinks-21-in-a-week-on-plan-to-sell-up-to-600-million-shares?ref=yahoofinance&tlnk=yf-261214-8j77g8r3&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-13128",
+      "published_at": "2026-12-14T16:47:19Z",
+      "title": "GameStop Doesn’t Need to Become the Next Amazon to Surprise Investors",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/12/14/gamestop-doesnt-need-to-become-the-next-amazon-to-surprise-investors/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-15-61327",
+      "published_at": "2026-12-14T15:07:00Z",
+      "title": "Take-Two Stock Trades at 26.93X P/E: Should You Buy, Sell or Hold?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/two-stock-trades-26-93x-150700107.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-12178",
+      "published_at": "2026-12-14T14:11:54Z",
+      "title": "GameStop's 600 Million Share Plan Raises Fresh Concerns",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestops-600-million-share-plan-141154171.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-90064",
+      "published_at": "2026-12-14T13:36:00Z",
+      "title": "Company News for Dec 14, 2026",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-14-2026-133600903.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-39762",
+      "published_at": "2026-12-14T11:35:01Z",
+      "title": "GameStop Is Now a Collectibles Company. Can That Business Carry It?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/14/gamestop-now-collectibles-company-can-that-business-carry-it/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-69864",
+      "published_at": "2026-12-14T07:50:02Z",
+      "title": "Meme Stock GameStop Just Sold All Its Bitcoin. Is This the End of the Bitcoin Treasury Model?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/14/meme-stock-gamestop-just-sold-all-its-bitcoin-is-this-the-end-of-the-bitcoin-treasury-model/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-29110",
+      "published_at": "2026-12-14T02:04:48Z",
+      "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tsla-gme-nvda-avgo-lulu-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5vhWcR9C2?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-88060",
+      "published_at": "2026-12-13T17:33:00Z",
+      "title": "GameStop's 600 million-share gamble raises a big question",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.thestreet.com/investing/gamestops-600-million-share-gamble-raises-a-big-question?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-7-25142",
+      "published_at": "2026-12-12T13:25:00Z",
+      "title": "Why GameStop’s Collectibles Boom May Not Be Enough to Sustain Its Turnaround",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.marketbeat.com/articles/why-gamestops-collectibles-boom-may-not-be-enough-to-sustain-its-turnaround/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-8-24171",
       "published_at": "2026-12-12T07:08:30Z",
       "title": "What Is GameStop (GME) Planning With 600 Million New Shares?",
       "tag": "News",
@@ -20,7 +128,7 @@
       "summary": null
     },
     {
-      "id": "rss-1-37232",
+      "id": "rss-9-43874",
       "published_at": "2026-12-11T22:26:00Z",
       "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
       "tag": "News",
@@ -29,7 +137,7 @@
       "summary": null
     },
     {
-      "id": "rss-2-35302",
+      "id": "rss-10-75047",
       "published_at": "2026-12-11T20:26:03Z",
       "title": "Dan Ives Says GameStop's 600 Million-Share Offering Could Bring eBay to the Negotiating Table",
       "tag": "News",
@@ -38,7 +146,7 @@
       "summary": null
     },
     {
-      "id": "rss-3-85354",
+      "id": "rss-11-35488",
       "published_at": "2026-12-11T19:44:30Z",
       "title": "GME Stock On Track For Worst Day In 18 Months: Dilution Selloff Follows Fundraising Plan Ives Says Could Force eBay Talks",
       "tag": "News",
@@ -47,7 +155,7 @@
       "summary": null
     },
     {
-      "id": "rss-4-97448",
+      "id": "rss-12-67625",
       "published_at": "2026-12-11T18:43:15Z",
       "title": "Lunchtime News: GameStop Dilutes, Principal Locks Out Savers, and Oil Crashes Below $85",
       "tag": "News",
@@ -56,129 +164,12 @@
       "summary": null
     },
     {
-      "id": "rss-5-54216",
+      "id": "rss-13-88448",
       "published_at": "2026-12-11T18:28:18Z",
       "title": "Why GameStop Stock Crashed on Friday",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://www.fool.com/investing/2026/12/11/why-gamestop-stock-crashed-on-friday/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-6-52189",
-      "published_at": "2026-12-11T18:23:00Z",
-      "title": "GameStop Sinks on Planned Stock Offering. EBay Is the Prize It Wants.",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/e6b00f1b-f23d-3225-acfe-a0339d7bbc6a/gamestop-sinks-on-planned.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-7-95771",
-      "published_at": "2026-12-11T18:17:40Z",
-      "title": "GameStop’s Plan to Sell Up to 600 Million Shares Sent the Stock Down 13%. It Makes Up Nearly 2% of Retail ETF XRT",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/etf/2026/12/11/gamestops-plan-to-sell-up-to-600-million-shares-sent-the-stock-down-13-it-makes-up-nearly-2-of-retail-etf-xrt/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-8-74540",
-      "published_at": "2026-12-11T16:44:36Z",
-      "title": "GameStop stock drops on new fundraising effort. Investors don't seem to love the idea.",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/article/gamestop-stock-drops-on-new-fundraising-effort-investors-dont-seem-to-love-the-idea-165928123.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-9-58783",
-      "published_at": "2026-12-11T16:16:12Z",
-      "title": "GameStop’s Better-Than-Expected Revenue In Collectibles Business Drove Strength In The Quarter, Says Analyst",
-      "tag": "Earnings",
-      "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/equity/game-stop-s-better-than-expected-revenue-in-collectibles-business-drove-strength-in-the-quarter-says-analyst/cN58h8MR9yA?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-17-89237",
-      "published_at": "2026-12-11T16:03:59Z",
-      "title": "GameStop Falls 15.6% After New Share Filing",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-falls-15-6-share-160359290.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-10-44932",
-      "published_at": "2026-12-11T15:56:57Z",
-      "title": "GameStop Plummets on Plans to Offer 600 Million Shares",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-plummets-plans-offer-600-155657045.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-11-84705",
-      "published_at": "2026-12-11T15:53:00Z",
-      "title": "GameStop shares fall nearly 10% after filing to sell up to 600 million new shares",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.proactiveinvestors.com/companies/news/1103418/gamestop-shares-fall-nearly-10-after-filing-to-sell-up-to-600-million-new-shares-1103418.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-12-99408",
-      "published_at": "2026-12-11T15:23:33Z",
-      "title": "GameStop Wants to Sell More Shares Than It Has Right Now",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/11/gamestop-wants-to-sell-more-shares-than-it-has-right-now/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-16-14850",
-      "published_at": "2026-12-11T15:13:40Z",
-      "title": "GameStop Sold All Its Bitcoin at a Loss. How Much Worse Could It Have Been?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/11/gamestop-sold-all-its-bitcoin-at-a-loss-how-much-worse-could-it-have-been/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-60648",
-      "published_at": "2026-12-11T14:58:53Z",
-      "title": "GameStop’s Cohen may raise another $15B for his audacious eBay takeover plan",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-cohen-may-raise-another-145853708.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-34137",
-      "published_at": "2026-12-11T14:41:08Z",
-      "title": "GameStop Sinks 13% on Massive Sale of Up to 600 Million Shares That Could Fund eBay Pursuit",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/gamestop-sinks-13-on-massive-sale-of-up-to-600-million-shares-that-could-fund-ebay-pursuit?ref=yahoofinance&tlnk=yf-261211-6gwrgmmc&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-18-17213",
-      "published_at": "2026-12-11T14:12:24Z",
-      "title": "Sector Update: Consumer Stocks Advance Pre-Bell Friday",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-pre-141224890.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-15-32083",
-      "published_at": "2026-12-11T13:24:17Z",
-      "title": "5 Things Investors Need to Know About Friday’s Markets",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-11-2026-12363267?.tsrc=rss",
       "summary": null
     },
     {
@@ -350,15 +341,6 @@
       "tag": "Insider",
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1326380/000186828826000004/xslF345X06/wk-form4_1788905495.xml",
-      "summary": "Report date: 2026-09-08"
-    },
-    {
-      "id": "sec-0001326380-26-000050",
-      "published_at": "2026-09-08T20:00:00Z",
-      "title": "Form 8-K: SEC Form 8-K (0001326380-26-000050)",
-      "tag": "Filing",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000050/gme-20260908.htm",
       "summary": "Report date: 2026-09-08"
     }
   ]
