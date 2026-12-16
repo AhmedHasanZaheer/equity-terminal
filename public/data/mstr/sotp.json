@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Derived SOTP Engine (SEC XBRL + Live Market Quotes)",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050446.json",
-    "fetched_at": "2026-12-15T15:39:11Z",
+    "fetched_at": "2026-12-16T09:36:53Z",
     "filing_accession": "0001050446-26-000060",
     "formula_notes": "SOTP Floor = (Cash + Marketable Sec + Live MTM Assets + OpCo EV - Debt) / Shares Outstanding.",
     "status": "LIVE",
@@ -11,7 +11,7 @@
   },
   "data": {
     "ticker": "MSTR",
-    "spot_price": 57.26,
+    "spot_price": 56.76,
     "shares_basis": "Basic Shares Outstanding",
     "shares_count": 362441000.0,
     "dei_shares": null,
@@ -26,22 +26,22 @@
     "opco_default_multiple": 2.0,
     "opco_min_multiple": 0.0,
     "opco_max_multiple": 6.0,
-    "gross_assets_mtm_usd": 41746229541.15,
+    "gross_assets_mtm_usd": 40818132573.62,
     "gross_assets_carrying_usd": 74315629000.0,
     "total_debt_par_usd": 20823839000.0,
     "total_debt_adjusted_par_usd": 20823839000.0,
     "total_debt_carrying_usd": 19770250000.0,
     "total_debt_adjusted_usd": 19770250000.0,
-    "net_equity_mtm_usd": 20922390541.15,
+    "net_equity_mtm_usd": 19994293573.62,
     "net_equity_carrying_usd": 54545379000.0,
-    "sotp_floor_mtm": 57.73,
+    "sotp_floor_mtm": 55.17,
     "sotp_floor_carrying": 150.49,
-    "sotp_floor_post_exchange": 57.73,
-    "sotp_floor_pro_forma_par": 57.73,
-    "sotp_floor_pro_forma_carrying": 60.63,
-    "sotp_floor_reported_par": 57.73,
-    "sotp_floor_if_converted": 57.73,
-    "margin_of_safety_pct": 0.81,
+    "sotp_floor_post_exchange": 55.17,
+    "sotp_floor_pro_forma_par": 55.17,
+    "sotp_floor_pro_forma_carrying": 58.07,
+    "sotp_floor_reported_par": 55.17,
+    "sotp_floor_if_converted": 55.17,
+    "margin_of_safety_pct": -2.81,
     "components": [
       {
         "id": "cash",
@@ -65,10 +65,10 @@
         "category": "crypto",
         "units": 851305.0,
         "unit_label": "BTC",
-        "live_price": 44936.43,
-        "mtm_value_usd": 38254607541.15,
+        "live_price": 43846.225,
+        "mtm_value_usd": 37326510573.62,
         "carrying_value_usd": 70824007000.0,
-        "mtm_per_share": 105.5471,
+        "mtm_per_share": 102.9864,
         "carrying_per_share": 195.4084,
         "xbrl_tag": "CryptoAssetFairValue",
         "filing_accession": "0001050446-26-000060",
@@ -277,7 +277,7 @@
       {
         "source": "Bitcoin Treasury Reserve (851,305 BTC)",
         "target": "Gross SOTP Enterprise Value",
-        "value": 38254.6
+        "value": 37326.5
       },
       {
         "source": "Enterprise Analytics Software OpCo",
@@ -292,18 +292,18 @@
       {
         "source": "Gross SOTP Enterprise Value",
         "target": "Implied SOTP Equity Floor",
-        "value": 20922.4
+        "value": 19994.3
       }
     ],
     "sensitivity_grid": {
       "row_label": "BTC-USD Price ($)",
       "col_label": "Share Dilution / Issuance (%)",
       "row_values": [
-        33702.32,
-        39319.38,
-        44936.43,
-        50553.48,
-        56170.54
+        32884.67,
+        38365.45,
+        43846.22,
+        49327.0,
+        54807.78
       ],
       "col_values": [
         -10.0,
@@ -314,39 +314,39 @@
       ],
       "matrix": [
         [
-          34.82,
-          32.99,
-          31.34,
-          29.85,
-          28.49
+          32.69,
+          30.97,
+          29.42,
+          28.02,
+          26.74
         ],
         [
-          49.48,
-          46.88,
-          44.53,
-          42.41,
-          40.48
+          46.99,
+          44.52,
+          42.29,
+          40.28,
+          38.45
         ],
         [
-          64.14,
-          60.76,
-          57.73,
-          54.98,
-          52.48
+          61.3,
+          58.07,
+          55.17,
+          52.54,
+          50.15
         ],
         [
-          78.8,
-          74.65,
-          70.92,
-          67.54,
-          64.47
+          75.6,
+          71.62,
+          68.04,
+          64.8,
+          61.85
         ],
         [
-          93.46,
-          88.54,
-          84.11,
-          80.11,
-          76.47
+          89.9,
+          85.17,
+          80.91,
+          77.06,
+          73.56
         ]
       ]
     },
@@ -363,7 +363,7 @@
       {
         "id": "cash_investments_pct_mcap",
         "label": "Gross BTC & Cash / Market Cap",
-        "value": 196.38,
+        "value": 193.6,
         "benchmark_range": "90% - 140%",
         "naics_reference": "Digital Asset Treasury Coverage",
         "format": "percent",
@@ -372,7 +372,7 @@
       {
         "id": "net_floor_coverage",
         "label": "Net Common SOTP Floor / Spot",
-        "value": 100.81,
+        "value": 97.19,
         "benchmark_range": "60% - 105% (1 / mNAV)",
         "naics_reference": "Post-Senior-Claims Equity NAV",
         "format": "percent",

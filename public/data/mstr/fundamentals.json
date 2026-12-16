@@ -2,7 +2,7 @@
   "_meta": {
     "source": "SEC EDGAR Submissions, XBRL CompanyFacts & Form 4 XML",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050446.json",
-    "fetched_at": "2026-12-15T15:39:10Z",
+    "fetched_at": "2026-12-16T09:36:52Z",
     "filing_accession": "0001050446-26-000060",
     "formula_notes": "Quarterly duration facts filtered to 65-110 day windows; Q4 derived from 10-K annual minus Q1-Q3; Form 4 XML parsed directly from EDGAR archives.",
     "status": "LIVE",
@@ -524,6 +524,15 @@
     ],
     "filings": [
       {
+        "accession": "0001193125-26-497483",
+        "form": "4",
+        "filing_date": "2026-12-15",
+        "report_date": "2026-12-11",
+        "primary_document": "xslF345X06/ownership.xml",
+        "description": "4",
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526497483/xslF345X06/ownership.xml"
+      },
+      {
         "accession": "0001193125-26-495265",
         "form": "8-K",
         "filing_date": "2026-12-14",
@@ -828,18 +837,43 @@
         "primary_document": "xslF345X06/ownership.xml",
         "description": "4",
         "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526368879/xslF345X06/ownership.xml"
-      },
-      {
-        "accession": "0001193125-26-361845",
-        "form": "8-K",
-        "filing_date": "2026-08-24",
-        "report_date": "2026-08-24",
-        "primary_document": "mstr-20260824.htm",
-        "description": "8-K",
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526361845/mstr-20260824.htm"
       }
     ],
     "insider_transactions": [
+      {
+        "filing_date": "2026-12-15",
+        "transaction_date": "2026-12-11",
+        "accession": "0001193125-26-497483",
+        "owner_name": "Patten Jarrod M",
+        "owner_title": "Director",
+        "is_director": true,
+        "is_officer": false,
+        "is_ten_percent": false,
+        "transaction_code": "M",
+        "acquired_disposed": "A",
+        "shares": 950.0,
+        "price_per_share": 18.236,
+        "notional_usd": 17324.2,
+        "shares_owned_after": 29356.0,
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526497483/xslF345X06/ownership.xml"
+      },
+      {
+        "filing_date": "2026-12-15",
+        "transaction_date": "2026-12-11",
+        "accession": "0001193125-26-497483",
+        "owner_name": "Patten Jarrod M",
+        "owner_title": "Director",
+        "is_director": true,
+        "is_officer": false,
+        "is_ten_percent": false,
+        "transaction_code": "S",
+        "acquired_disposed": "D",
+        "shares": 950.0,
+        "price_per_share": 61.355,
+        "notional_usd": 58287.25,
+        "shares_owned_after": 28406.0,
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526497483/xslF345X06/ownership.xml"
+      },
       {
         "filing_date": "2026-12-09",
         "transaction_date": "2026-12-08",
@@ -1621,40 +1655,6 @@
         "notional_usd": 180287.25,
         "shares_owned_after": 28406.0,
         "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526321074/xslF345X06/ownership.xml"
-      },
-      {
-        "filing_date": "2026-07-23",
-        "transaction_date": "2026-07-22",
-        "accession": "0001193125-26-314630",
-        "owner_name": "Patten Jarrod M",
-        "owner_title": "Director",
-        "is_director": true,
-        "is_officer": false,
-        "is_ten_percent": false,
-        "transaction_code": "M",
-        "acquired_disposed": "A",
-        "shares": 1250.0,
-        "price_per_share": 18.236,
-        "notional_usd": 22795.0,
-        "shares_owned_after": 29656.0,
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526314630/xslF345X06/ownership.xml"
-      },
-      {
-        "filing_date": "2026-07-23",
-        "transaction_date": "2026-07-22",
-        "accession": "0001193125-26-314630",
-        "owner_name": "Patten Jarrod M",
-        "owner_title": "Director",
-        "is_director": true,
-        "is_officer": false,
-        "is_ten_percent": false,
-        "transaction_code": "S",
-        "acquired_disposed": "D",
-        "shares": 1250.0,
-        "price_per_share": 100.0,
-        "notional_usd": 125000.0,
-        "shares_owned_after": 28406.0,
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526314630/xslF345X06/ownership.xml"
       }
     ]
   }
