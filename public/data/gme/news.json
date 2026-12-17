@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GME&region=US&lang=en-US",
-    "fetched_at": "2026-12-16T09:36:39Z",
+    "fetched_at": "2026-12-17T01:54:26Z",
     "filing_accession": "0001326380-26-000086",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,7 +11,16 @@
   },
   "data": [
     {
-      "id": "rss-12-41472",
+      "id": "rss-0-96148",
+      "published_at": "2026-12-16T13:00:04Z",
+      "title": "Investors Heavily Search GameStop Corp. (GME): Here is What You Need to Know",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-gamestop-corp-130004895.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-12-94883",
       "published_at": "2026-12-15T21:24:01Z",
       "title": "GameStop vs. Shopify: Which Retail Stock Is a Better Buy for 2027?",
       "tag": "News",
@@ -20,7 +29,7 @@
       "summary": null
     },
     {
-      "id": "rss-13-32080",
+      "id": "rss-13-13925",
       "published_at": "2026-12-15T20:50:00Z",
       "title": "Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
       "tag": "News",
@@ -38,7 +47,7 @@
       "summary": "Report date: 2026-12-14"
     },
     {
-      "id": "rss-14-43992",
+      "id": "rss-14-31768",
       "published_at": "2026-12-14T19:11:57Z",
       "title": "Take-Two Interactive Slides 7% Days After OpenAI Launched an Astra Model With Native Video. Is AI Coming for Video Game Makers?",
       "tag": "News",
@@ -47,7 +56,7 @@
       "summary": null
     },
     {
-      "id": "rss-0-58149",
+      "id": "rss-1-42956",
       "published_at": "2026-12-14T18:53:01Z",
       "title": "“That’s the AMC Playbook”: GameStop Sinks 21% in a Week on Plan to Sell Up to 600 Million Shares",
       "tag": "News",
@@ -56,7 +65,7 @@
       "summary": null
     },
     {
-      "id": "rss-1-67875",
+      "id": "rss-2-16963",
       "published_at": "2026-12-14T16:47:19Z",
       "title": "GameStop Doesn’t Need to Become the Next Amazon to Surprise Investors",
       "tag": "News",
@@ -65,7 +74,7 @@
       "summary": null
     },
     {
-      "id": "rss-15-62360",
+      "id": "rss-15-31946",
       "published_at": "2026-12-14T15:07:00Z",
       "title": "Take-Two Stock Trades at 26.93X P/E: Should You Buy, Sell or Hold?",
       "tag": "News",
@@ -74,7 +83,7 @@
       "summary": null
     },
     {
-      "id": "rss-2-23860",
+      "id": "rss-3-38272",
       "published_at": "2026-12-14T14:11:54Z",
       "title": "GameStop's 600 Million Share Plan Raises Fresh Concerns",
       "tag": "News",
@@ -83,7 +92,7 @@
       "summary": null
     },
     {
-      "id": "rss-3-18460",
+      "id": "rss-4-97617",
       "published_at": "2026-12-14T13:36:00Z",
       "title": "Company News for Dec 14, 2026",
       "tag": "News",
@@ -92,7 +101,7 @@
       "summary": null
     },
     {
-      "id": "rss-4-69696",
+      "id": "rss-5-3401",
       "published_at": "2026-12-14T11:35:01Z",
       "title": "GameStop Is Now a Collectibles Company. Can That Business Carry It?",
       "tag": "News",
@@ -101,7 +110,7 @@
       "summary": null
     },
     {
-      "id": "rss-16-1681",
+      "id": "rss-16-51697",
       "published_at": "2026-12-14T07:50:02Z",
       "title": "Meme Stock GameStop Just Sold All Its Bitcoin. Is This the End of the Bitcoin Treasury Model?",
       "tag": "News",
@@ -110,7 +119,7 @@
       "summary": null
     },
     {
-      "id": "rss-5-38842",
+      "id": "rss-6-41985",
       "published_at": "2026-12-14T02:04:48Z",
       "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
       "tag": "News",
@@ -119,7 +128,7 @@
       "summary": null
     },
     {
-      "id": "rss-6-66007",
+      "id": "rss-7-17611",
       "published_at": "2026-12-13T17:33:00Z",
       "title": "GameStop's 600 million-share gamble raises a big question",
       "tag": "News",
@@ -128,7 +137,7 @@
       "summary": null
     },
     {
-      "id": "rss-7-82139",
+      "id": "rss-8-76499",
       "published_at": "2026-12-12T13:25:00Z",
       "title": "Why GameStop’s Collectibles Boom May Not Be Enough to Sustain Its Turnaround",
       "tag": "News",
@@ -137,7 +146,7 @@
       "summary": null
     },
     {
-      "id": "rss-8-93365",
+      "id": "rss-9-7220",
       "published_at": "2026-12-12T07:08:30Z",
       "title": "What Is GameStop (GME) Planning With 600 Million New Shares?",
       "tag": "News",
@@ -146,7 +155,7 @@
       "summary": null
     },
     {
-      "id": "rss-9-64913",
+      "id": "rss-10-992",
       "published_at": "2026-12-11T22:26:00Z",
       "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
       "tag": "News",
@@ -155,21 +164,12 @@
       "summary": null
     },
     {
-      "id": "rss-10-97572",
+      "id": "rss-11-18271",
       "published_at": "2026-12-11T20:26:03Z",
       "title": "Dan Ives Says GameStop's 600 Million-Share Offering Could Bring eBay to the Negotiating Table",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64095878/dan-ives-gamestop-ebay-share-offering?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-11-6928",
-      "published_at": "2026-12-11T19:44:30Z",
-      "title": "GME Stock On Track For Worst Day In 18 Months: Dilution Selloff Follows Fundraising Plan Ives Says Could Force eBay Talks",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/equity/gme-stock-on-track-for-worst-day-in-18-months-dilution-selloff-follows-fundraising-plan-ives-says-could-force-e-bay-talks/cN58ledR9y6?.tsrc=rss",
       "summary": null
     },
     {

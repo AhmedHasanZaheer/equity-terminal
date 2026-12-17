@@ -2,7 +2,7 @@
   "_meta": {
     "source": "yfinance Equities + Coinbase Spot + FRED US Treasury",
     "source_url": "https://finance.yahoo.com/quote/NVDA",
-    "fetched_at": "2026-12-16T09:37:12Z",
+    "fetched_at": "2026-12-17T01:54:55Z",
     "filing_accession": null,
     "formula_notes": "Daily OHLCV unadjusted; Risk-free rate sourced from FRED DGS3MO CSV.",
     "status": "LIVE",
@@ -12,31 +12,23 @@
   "data": {
     "ticker": "NVDA",
     "quote": {
-      "price": 119.22,
-      "previous_close": 117.7165,
-      "change": 1.5035,
-      "change_pct": 1.28,
-      "open": 123.15,
-      "day_high": 123.565,
-      "day_low": 119.11,
-      "volume": 296020776,
-      "avg_volume": 211904030,
-      "market_cap": 2861280000000.0,
+      "price": 123.28,
+      "previous_close": 118.33,
+      "change": 4.95,
+      "change_pct": 4.18,
+      "open": 121.53,
+      "day_high": 124.44,
+      "day_low": 118.25,
+      "volume": 304905155,
+      "avg_volume": 215196226,
+      "market_cap": 2958720000000.0,
       "fifty_two_week_high": 243.3699951171875,
       "fifty_two_week_low": 119.11000061035156,
-      "dividend_yield": 0.004362,
+      "dividend_yield": 0.004218,
       "currency": "USD",
-      "market_state": "PRE"
+      "market_state": "POSTPOST"
     },
     "history": [
-      {
-        "time": "2024-12-16",
-        "open": 134.18,
-        "high": 134.4,
-        "low": 130.42,
-        "close": 132.0,
-        "volume": 237951100
-      },
       {
         "time": "2024-12-17",
         "open": 129.09,
@@ -4028,14 +4020,18 @@
         "low": 123.54,
         "close": 123.62,
         "volume": 213261600
+      },
+      {
+        "time": "2026-12-15",
+        "open": 123.14,
+        "high": 123.57,
+        "low": 119.11,
+        "close": 119.22,
+        "volume": 303972000
       }
     ],
     "benchmark_symbol": "SPY",
     "benchmark_history": [
-      {
-        "time": "2024-12-16",
-        "close": 606.79
-      },
       {
         "time": "2024-12-17",
         "close": 604.29
@@ -6031,6 +6027,10 @@
       {
         "time": "2026-12-14",
         "close": 697.43
+      },
+      {
+        "time": "2026-12-15",
+        "close": 688.57
       }
     ],
     "earnings_history": [
@@ -6069,15 +6069,15 @@
       "label": "US Treasury 3M Constant Maturity",
       "rate_pct": 4.39,
       "rate_decimal": 0.0439,
-      "observation_date": "2026-12-14",
+      "observation_date": "2026-12-15",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO"
     },
     "treasury_10y": {
       "series_id": "DGS10",
       "label": "US Treasury 10Y Constant Maturity",
-      "rate_pct": 4.86,
-      "rate_decimal": 0.0486,
-      "observation_date": "2026-12-14",
+      "rate_pct": 4.84,
+      "rate_decimal": 0.0484,
+      "observation_date": "2026-12-15",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
     }
   }
