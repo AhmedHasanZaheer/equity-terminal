@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GME&region=US&lang=en-US",
-    "fetched_at": "2026-12-17T01:54:26Z",
+    "fetched_at": "2026-12-18T00:56:20Z",
     "filing_accession": "0001326380-26-000086",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,7 +11,25 @@
   },
   "data": [
     {
-      "id": "rss-0-96148",
+      "id": "rss-12-90094",
+      "published_at": "2026-12-17T20:36:01Z",
+      "title": "GameStop Just Sold All Its Bitcoin. Should You?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/17/gamestop-just-sold-all-its-bitcoin-should-you/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-0-39175",
+      "published_at": "2026-12-17T12:10:06Z",
+      "title": "GameStop (GME) Extends Ryan Cohen Option Vote Deadline To 36 Months",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-gme-extends-ryan-cohen-121006569.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-85611",
       "published_at": "2026-12-16T13:00:04Z",
       "title": "Investors Heavily Search GameStop Corp. (GME): Here is What You Need to Know",
       "tag": "News",
@@ -20,7 +38,7 @@
       "summary": null
     },
     {
-      "id": "rss-12-94883",
+      "id": "rss-13-17967",
       "published_at": "2026-12-15T21:24:01Z",
       "title": "GameStop vs. Shopify: Which Retail Stock Is a Better Buy for 2027?",
       "tag": "News",
@@ -29,7 +47,7 @@
       "summary": null
     },
     {
-      "id": "rss-13-13925",
+      "id": "rss-14-9219",
       "published_at": "2026-12-15T20:50:00Z",
       "title": "Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
       "tag": "News",
@@ -47,7 +65,7 @@
       "summary": "Report date: 2026-12-14"
     },
     {
-      "id": "rss-14-31768",
+      "id": "rss-15-24720",
       "published_at": "2026-12-14T19:11:57Z",
       "title": "Take-Two Interactive Slides 7% Days After OpenAI Launched an Astra Model With Native Video. Is AI Coming for Video Game Makers?",
       "tag": "News",
@@ -56,7 +74,7 @@
       "summary": null
     },
     {
-      "id": "rss-1-42956",
+      "id": "rss-2-50978",
       "published_at": "2026-12-14T18:53:01Z",
       "title": "“That’s the AMC Playbook”: GameStop Sinks 21% in a Week on Plan to Sell Up to 600 Million Shares",
       "tag": "News",
@@ -65,7 +83,7 @@
       "summary": null
     },
     {
-      "id": "rss-2-16963",
+      "id": "rss-3-4866",
       "published_at": "2026-12-14T16:47:19Z",
       "title": "GameStop Doesn’t Need to Become the Next Amazon to Surprise Investors",
       "tag": "News",
@@ -74,7 +92,7 @@
       "summary": null
     },
     {
-      "id": "rss-15-31946",
+      "id": "rss-16-27929",
       "published_at": "2026-12-14T15:07:00Z",
       "title": "Take-Two Stock Trades at 26.93X P/E: Should You Buy, Sell or Hold?",
       "tag": "News",
@@ -83,7 +101,7 @@
       "summary": null
     },
     {
-      "id": "rss-3-38272",
+      "id": "rss-4-53999",
       "published_at": "2026-12-14T14:11:54Z",
       "title": "GameStop's 600 Million Share Plan Raises Fresh Concerns",
       "tag": "News",
@@ -92,7 +110,7 @@
       "summary": null
     },
     {
-      "id": "rss-4-97617",
+      "id": "rss-5-2833",
       "published_at": "2026-12-14T13:36:00Z",
       "title": "Company News for Dec 14, 2026",
       "tag": "News",
@@ -101,7 +119,7 @@
       "summary": null
     },
     {
-      "id": "rss-5-3401",
+      "id": "rss-6-8516",
       "published_at": "2026-12-14T11:35:01Z",
       "title": "GameStop Is Now a Collectibles Company. Can That Business Carry It?",
       "tag": "News",
@@ -110,7 +128,7 @@
       "summary": null
     },
     {
-      "id": "rss-16-51697",
+      "id": "rss-17-18956",
       "published_at": "2026-12-14T07:50:02Z",
       "title": "Meme Stock GameStop Just Sold All Its Bitcoin. Is This the End of the Bitcoin Treasury Model?",
       "tag": "News",
@@ -119,7 +137,7 @@
       "summary": null
     },
     {
-      "id": "rss-6-41985",
+      "id": "rss-7-4545",
       "published_at": "2026-12-14T02:04:48Z",
       "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
       "tag": "News",
@@ -128,7 +146,7 @@
       "summary": null
     },
     {
-      "id": "rss-7-17611",
+      "id": "rss-8-40542",
       "published_at": "2026-12-13T17:33:00Z",
       "title": "GameStop's 600 million-share gamble raises a big question",
       "tag": "News",
@@ -137,7 +155,7 @@
       "summary": null
     },
     {
-      "id": "rss-8-76499",
+      "id": "rss-9-26100",
       "published_at": "2026-12-12T13:25:00Z",
       "title": "Why GameStop’s Collectibles Boom May Not Be Enough to Sustain Its Turnaround",
       "tag": "News",
@@ -146,7 +164,7 @@
       "summary": null
     },
     {
-      "id": "rss-9-7220",
+      "id": "rss-10-61973",
       "published_at": "2026-12-12T07:08:30Z",
       "title": "What Is GameStop (GME) Planning With 600 Million New Shares?",
       "tag": "News",
@@ -155,21 +173,12 @@
       "summary": null
     },
     {
-      "id": "rss-10-992",
+      "id": "rss-11-94159",
       "published_at": "2026-12-11T22:26:00Z",
       "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://finance.yahoo.com/m/8d78dbcf-4694-33be-bd9c-01f415374d93/dell%2C-nvidia%2C-chevron%2C.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-11-18271",
-      "published_at": "2026-12-11T20:26:03Z",
-      "title": "Dan Ives Says GameStop's 600 Million-Share Offering Could Bring eBay to the Negotiating Table",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64095878/dan-ives-gamestop-ebay-share-offering?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
       "summary": null
     },
     {

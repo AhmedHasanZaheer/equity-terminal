@@ -2,7 +2,7 @@
   "_meta": {
     "source": "FINRA RegSHO + FINRA Weekly ATS + SEC FTD + OCC FLEX + 13F Holders",
     "source_url": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-    "fetched_at": "2026-12-17T01:54:26Z",
+    "fetched_at": "2026-12-18T00:56:20Z",
     "filing_accession": null,
     "formula_notes": null,
     "status": "LIVE",
@@ -14,8 +14,8 @@
     "short_volume": {
       "_meta": {
         "source": "FINRA RegSHO Daily Short Sale Volume (CNMS)",
-        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261216.txt",
-        "fetched_at": "2026-12-17T01:54:23Z",
+        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261217.txt",
+        "fetched_at": "2026-12-18T00:56:17Z",
         "filing_accession": null,
         "formula_notes": "Short % = ShortVolume / TotalVolume * 100 across FINRA Consolidated NMS TRF/ADF reports.",
         "status": "LIVE",
@@ -23,14 +23,6 @@
         "last_attempted_at": null
       },
       "days": [
-        {
-          "date": "2026-11-04",
-          "short_volume": 1722427.12,
-          "short_exempt_volume": 35625.0,
-          "total_volume": 3188561.55,
-          "short_pct": 54.02,
-          "market": "B,Q,N"
-        },
         {
           "date": "2026-11-05",
           "short_volume": 1531431.96,
@@ -262,6 +254,14 @@
           "total_volume": 4526555.5,
           "short_pct": 73.06,
           "market": "B,Q,N"
+        },
+        {
+          "date": "2026-12-17",
+          "short_volume": 2575851.07,
+          "short_exempt_volume": 40363.0,
+          "total_volume": 4393992.93,
+          "short_pct": 58.62,
+          "market": "B,Q,N"
         }
       ]
     },
@@ -269,7 +269,7 @@
       "_meta": {
         "source": "FINRA OTC Transparency Weekly ATS Summary",
         "source_url": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-        "fetched_at": "2026-12-17T01:54:23Z",
+        "fetched_at": "2026-12-18T00:56:17Z",
         "filing_accession": null,
         "formula_notes": "ATS_W_SMBL aggregate weekly volume plus ATS_W_SMBL_FIRM MPID venue breakdown for week starting 2026-11-23.",
         "status": "LIVE",
@@ -673,7 +673,7 @@
       "_meta": {
         "source": "SEC CNS Fails-to-Deliver Data",
         "source_url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202611b.zip",
-        "fetched_at": "2026-12-17T01:54:24Z",
+        "fetched_at": "2026-12-18T00:56:19Z",
         "filing_accession": null,
         "formula_notes": "Notional USD = Quantity (Fails) × Settlement Price from SEC half-month CNS ZIP archives.",
         "status": "LIVE",
@@ -867,7 +867,7 @@
       "_meta": {
         "source": "OCC Daily Equity FLEX Open Interest Report",
         "source_url": "https://marketdata.theocc.com/flex-reports?reportType=OI&optionType=E&reportDate=20261216",
-        "fetched_at": "2026-12-17T01:54:25Z",
+        "fetched_at": "2026-12-18T00:56:20Z",
         "filing_accession": null,
         "formula_notes": "Notional OI USD = Open Interest × OCC Mark Price × 100. Paired C+P contracts with matching expiry, strike & OI are flagged as synthetic combo blocks.",
         "status": "LIVE",
@@ -1025,7 +1025,7 @@
       "_meta": {
         "source": "FINRA / Exchange Bi-Monthly Short Interest (via yfinance)",
         "source_url": "https://finance.yahoo.com/quote/GME",
-        "fetched_at": "2026-12-17T01:54:26Z",
+        "fetched_at": "2026-12-18T00:56:20Z",
         "filing_accession": null,
         "formula_notes": "Short % of Float = Shares Short / Public Float; Days to Cover = Shares Short / Avg Volume.",
         "status": "LIVE",
@@ -1044,7 +1044,7 @@
       "_meta": {
         "source": "SEC Form 13F Institutional & Mutual Fund Holdings (via yfinance)",
         "source_url": "https://finance.yahoo.com/quote/GME/holders",
-        "fetched_at": "2026-12-17T01:54:26Z",
+        "fetched_at": "2026-12-18T00:56:20Z",
         "filing_accession": null,
         "formula_notes": "Top 15 13F institutions and top 15 mutual funds kept strictly separate to prevent parent/fund double counting.",
         "status": "LIVE",
@@ -1056,7 +1056,7 @@
           "holder": "Blackrock Inc.",
           "shares": 37203772,
           "pct_held": 7.37,
-          "value_usd": 775698660.0,
+          "value_usd": 789836062.0,
           "pct_change": 1.25,
           "date_reported": "2026-09-30"
         },
@@ -1064,7 +1064,7 @@
           "holder": "Vanguard Capital Management LLC",
           "shares": 18279403,
           "pct_held": 3.62,
-          "value_usd": 381125559.0,
+          "value_usd": 388071717.0,
           "pct_change": -0.36,
           "date_reported": "2026-09-30"
         },
@@ -1072,7 +1072,7 @@
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 17251744,
           "pct_held": 3.42,
-          "value_usd": 359698868.0,
+          "value_usd": 366254517.0,
           "pct_change": -0.46,
           "date_reported": "2026-09-30"
         },
@@ -1080,7 +1080,7 @@
           "holder": "State Street Corporation",
           "shares": 13140929,
           "pct_held": 2.6,
-          "value_usd": 273988374.0,
+          "value_usd": 278981916.0,
           "pct_change": 0.71,
           "date_reported": "2026-09-30"
         },
@@ -1088,7 +1088,7 @@
           "holder": "Dimensional Fund Advisors LP",
           "shares": 8644930,
           "pct_held": 1.71,
-          "value_usd": 180246793.0,
+          "value_usd": 183531859.0,
           "pct_change": 25.33,
           "date_reported": "2026-09-30"
         },
@@ -1096,7 +1096,7 @@
           "holder": "Geode Capital Management, LLC",
           "shares": 7462697,
           "pct_held": 1.48,
-          "value_usd": 155597235.0,
+          "value_usd": 158433053.0,
           "pct_change": -2.42,
           "date_reported": "2026-09-30"
         },
@@ -1104,7 +1104,7 @@
           "holder": "Morgan Stanley",
           "shares": 6337563,
           "pct_held": 1.26,
-          "value_usd": 132138190.0,
+          "value_usd": 134546459.0,
           "pct_change": 264.53,
           "date_reported": "2026-09-30"
         },
@@ -1112,7 +1112,7 @@
           "holder": "NORGES BANK",
           "shares": 5201045,
           "pct_held": 1.03,
-          "value_usd": 108441790.0,
+          "value_usd": 110418182.0,
           "pct_change": 30.19,
           "date_reported": "2026-06-30"
         },
@@ -1120,7 +1120,7 @@
           "holder": "Charles Schwab Investment Management, Inc.",
           "shares": 4149117,
           "pct_held": 0.82,
-          "value_usd": 86509091.0,
+          "value_usd": 88085752.0,
           "pct_change": 11.61,
           "date_reported": "2026-09-30"
         },
@@ -1128,7 +1128,7 @@
           "holder": "Jane Street Group, LLC",
           "shares": 3836599,
           "pct_held": 0.76,
-          "value_usd": 79993090.0,
+          "value_usd": 81450995.0,
           "pct_change": 13001.35,
           "date_reported": "2026-09-30"
         }
@@ -1138,7 +1138,7 @@
           "holder": "iShares Trust-iShares Core S&P Mid-Cap ETF",
           "shares": 14549272,
           "pct_held": 2.88,
-          "value_usd": 303352326.0,
+          "value_usd": 308881037.0,
           "pct_change": 0.71,
           "date_reported": "2026-09-30"
         },
@@ -1146,7 +1146,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
           "shares": 12875303,
           "pct_held": 2.55,
-          "value_usd": 268450072.0,
+          "value_usd": 273342676.0,
           "pct_change": 0.45,
           "date_reported": "2026-09-30"
         },
@@ -1154,7 +1154,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Small-Cap Index Fund",
           "shares": 9084499,
           "pct_held": 1.8,
-          "value_usd": 189411807.0,
+          "value_usd": 192863909.0,
           "pct_change": -1.94,
           "date_reported": "2026-09-30"
         },
@@ -1162,7 +1162,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Small-Cap Value Index Fund",
           "shares": 5910170,
           "pct_held": 1.17,
-          "value_usd": 123227046.0,
+          "value_usd": 125472906.0,
           "pct_change": 0.74,
           "date_reported": "2026-09-30"
         },
@@ -1170,7 +1170,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Extended Market Index Fund",
           "shares": 4598332,
           "pct_held": 0.91,
-          "value_usd": 95875223.0,
+          "value_usd": 97622586.0,
           "pct_change": -2.81,
           "date_reported": "2026-09-30"
         },
@@ -1178,7 +1178,7 @@
           "holder": "SPDR S&P MIDCAP 400 ETF TRT-State Street SPDR S&P Mid Cap 400 ETF TRT",
           "shares": 3054773,
           "pct_held": 0.61,
-          "value_usd": 63692018.0,
+          "value_usd": 64852829.0,
           "pct_change": 1.18,
           "date_reported": "2026-10-31"
         },
@@ -1186,7 +1186,7 @@
           "holder": "SPDR SERIES TRUST-State Street SPDR Portfolio S&P 400 Mid Cap ETF",
           "shares": 2225265,
           "pct_held": 0.44,
-          "value_usd": 46396776.0,
+          "value_usd": 47242374.0,
           "pct_change": 3.08,
           "date_reported": "2026-10-31"
         },
@@ -1194,7 +1194,7 @@
           "holder": "iShares Trust-iShares S&P Mid-Cap 400 Value ETF",
           "shares": 2105938,
           "pct_held": 0.42,
-          "value_usd": 43908808.0,
+          "value_usd": 44709062.0,
           "pct_change": 0.12,
           "date_reported": "2026-09-30"
         },
@@ -1202,7 +1202,7 @@
           "holder": "Fidelity Concord Street Trust-Fidelity Extended Market Index Fund",
           "shares": 1830447,
           "pct_held": 0.36,
-          "value_usd": 38164820.0,
+          "value_usd": 38860388.0,
           "pct_change": -2.61,
           "date_reported": "2026-10-31"
         },
@@ -1210,7 +1210,7 @@
           "holder": "iShares Trust-iShares Russell Mid-Cap ETF",
           "shares": 1690295,
           "pct_held": 0.33,
-          "value_usd": 35242651.0,
+          "value_usd": 35884962.0,
           "pct_change": 1.14,
           "date_reported": "2026-09-30"
         }
