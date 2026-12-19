@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=NVDA&region=US&lang=en-US",
-    "fetched_at": "2026-12-18T00:56:54Z",
+    "fetched_at": "2026-12-19T00:51:43Z",
     "filing_accession": "0001696841-26-000022",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,147 +11,183 @@
   },
   "data": [
     {
-      "id": "rss-0-16610",
-      "published_at": "2026-12-18T00:46:14Z",
-      "title": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
+      "id": "rss-0-98078",
+      "published_at": "2026-12-19T00:25:47Z",
+      "title": "Does AI Server Demand Change The Bull Case For Dell (DELL)?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/ai/articles/does-ai-server-demand-change-002547920.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-15-96676",
+      "published_at": "2026-12-19T00:20:03Z",
+      "title": "Fallen Behind on Retirement Savings in 2026? How to Get Back on Track in 2027.",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/retirement/2026/12/18/fallen-behind-on-retirement-savings-in-2026-how-to-get-back-on-track-in-2027/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-9-4633",
+      "published_at": "2026-12-19T00:01:17Z",
+      "title": "Why Quantinuum Stock Popped on Friday",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/18/why-quantinuum-stock-popped-on-friday/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-73435",
+      "published_at": "2026-12-18T23:00:04Z",
+      "title": "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-next-nvidia-cio-230004663.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-10-30497",
+      "published_at": "2026-12-18T22:55:02Z",
+      "title": "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/18/is-solana-ahead-in-the-quantum-race-its-co-founder-just-shared-a-timeline/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-11-47334",
+      "published_at": "2026-12-18T22:48:36Z",
+      "title": "Forget Nvidia: SpaceX Has More to Lose From Anthropic’s Possible $17 Billion Chip Borrowing",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/forget-nvidia-spacex-has-more-to-lose-from-anthropics-possible-17-billion-chip-borrowing?ref=yahoofinance&tlnk=yf-261218-85x4ccw8&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-69423",
+      "published_at": "2026-12-18T22:37:39Z",
+      "title": "Hedge Funds’ 5 Favorite Stocks Right Now",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-5-favorite-stocks-223739156.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-86967",
+      "published_at": "2026-12-18T22:33:17Z",
+      "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-17-79274",
+      "published_at": "2026-12-18T22:23:29Z",
+      "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-12-39540",
-      "published_at": "2026-12-18T00:39:38Z",
-      "title": "One Mistaken Assumption Could Signal an Opportunity in Oracle Stock",
+      "id": "rss-12-99968",
+      "published_at": "2026-12-18T22:20:02Z",
+      "title": "Anthropic Is Following SpaceX's Post-IPO Playbook. Investors Should Be Careful",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/17/one-mistaken-assumption-could-signal-an-opportunity-in-oracle-stock/?.tsrc=rss",
+      "url": "https://www.fool.com/investing/2026/12/18/anthropic-is-following-spacex-s-post-ipo-playbook-investors-should-be-careful/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-1-64618",
-      "published_at": "2026-12-18T00:29:22Z",
-      "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+      "id": "rss-18-21431",
+      "published_at": "2026-12-18T22:17:00Z",
+      "title": "The Bond Market Will Send You the Bill",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/m/135e3f13-f4e1-3226-98c7-73dc1e85f634/the-bond-market-will-send-you.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-67221",
+      "published_at": "2026-12-18T22:16:54Z",
+      "title": "Trump Brings Bessent, Lutnick In for ‘Unity’ Meeting Amid Feud",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-brings-bessent-lutnick-unity-221654911.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-8373",
+      "published_at": "2026-12-18T22:14:00Z",
+      "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-sandisk%2C-nvidia%2C.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-13-86844",
+      "published_at": "2026-12-18T22:12:14Z",
+      "title": "Wall Street stocks rally rolls on",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-14-98312",
+      "published_at": "2026-12-18T22:11:20Z",
+      "title": "What Arista Networks (ANET) Bulls Got Right Before A 76% Jump",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-bulls-got-221120138.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-50778",
+      "published_at": "2026-12-18T22:10:19Z",
+      "title": "How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-group-gs-using-221019268.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-19-37470",
+      "published_at": "2026-12-18T22:10:09Z",
+      "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-83167",
+      "published_at": "2026-12-18T21:55:30Z",
+      "title": "Here Group Limited Q1 2027 Earnings Call Summary",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-here-group-limited-q1-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-2-87575",
-      "published_at": "2026-12-18T00:26:01Z",
-      "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+      "id": "rss-7-80491",
+      "published_at": "2026-12-18T21:52:00Z",
+      "title": "U.S. Blacklists Megaspeed Unit as Chip Crackdown Expands. What It Means for Nvidia.",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
+      "url": "https://finance.yahoo.com/m/51fb4067-7a7a-3d7a-bcbd-77bf1d991b24/u.s.-blacklists-megaspeed.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-3-19437",
-      "published_at": "2026-12-18T00:14:53Z",
-      "title": "Could Cerebras Systems (CBRS) Change Its AI Positioning With This New Partnership?",
+      "id": "rss-8-90001",
+      "published_at": "2026-12-18T21:50:22Z",
+      "title": "Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/technology/ai/articles/could-cerebras-systems-cbrs-change-001453126.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-4-89390",
-      "published_at": "2026-12-18T00:00:00Z",
-      "title": "Jim Cramer sends strong signal to Nvidia, SpaceX stock investors",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-stunning-call-nvidia-spacex-stock?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-5-90017",
-      "published_at": "2026-12-17T23:20:02Z",
-      "title": "Is Nvidia Stock a Bargain or a Falling Knife?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/17/is-nvidia-stock-a-bargain-or-a-falling-knife/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-86948",
-      "published_at": "2026-12-17T23:19:28Z",
-      "title": "Apollo Stock And The AI Financing Wave What Comes Next",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apollo-stock-ai-financing-wave-231928391.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-6-62242",
-      "published_at": "2026-12-17T23:17:23Z",
-      "title": "Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rally-puts-3-231723333.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-7-43702",
-      "published_at": "2026-12-17T23:17:11Z",
-      "title": "Raydium executive says pairing meme coins with tokenized stocks brought Wall Street to traders without brokerage accounts",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.thestreet.com/crypto/markets/raydium-executive-says-pairing-meme-coins-with-tokenized-stocks-brought-wall-street-to-traders-without-brokerage-accounts?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-8-4011",
-      "published_at": "2026-12-17T23:14:18Z",
-      "title": "NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.marketbeat.com/instant-alerts/event-nvidia-executive-sees-robotics-training-budgets-rising-as-much-as-10-fold-in-a-year-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-9-60891",
-      "published_at": "2026-12-17T23:08:06Z",
-      "title": "Opinion: Nvidia Has “the Best Chip in the World” at 9.6x Forward Earnings, per David Katz. Time to Buy?",
-      "tag": "Earnings",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/opinion-nvidia-has-the-best-chip-in-the-world-at-9-6x-forward-earnings-per-david-katz-time-to-buy?ref=yahoofinance&tlnk=yf-261217-hwf5m5h2&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-46909",
-      "published_at": "2026-12-17T23:05:01Z",
-      "title": "Soup Is Back; Snacks Are Broken. Is Campbell's Stock a Buy?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/17/soup-is-back-snacks-are-broken-is-campbells-stock-a-buy/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-15-95371",
-      "published_at": "2026-12-17T22:57:00Z",
-      "title": "Buffett’s Death Brings Change to Berkshire’s Board. Tim Cook Would Be Good Addition.",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/fc695bb3-e466-34d9-9280-8a45197801cf/buffett%E2%80%99s-death-brings-change.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-10-31537",
-      "published_at": "2026-12-17T22:54:15Z",
-      "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-11-13706",
-      "published_at": "2026-12-17T22:44:01Z",
-      "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/17/prediction-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+      "url": "https://www.tikr.com/blog/nvidias-pricing-power-is-shrinking-before-our-eyes-investors-expect-amd-and-broadcom-get-the-opening?ref=yahoofinance&tlnk=yf-261218-hfph6rrw&.tsrc=rss",
       "summary": null
     },
     {

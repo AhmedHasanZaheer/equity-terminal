@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AAPL&region=US&lang=en-US",
-    "fetched_at": "2026-12-18T00:56:31Z",
+    "fetched_at": "2026-12-19T00:51:21Z",
     "filing_accession": "0001140361-26-048649",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,129 +11,174 @@
   },
   "data": [
     {
-      "id": "rss-6-89878",
-      "published_at": "2026-12-18T00:12:27Z",
-      "title": "Micron Technology Q1 Earnings Call Highlights",
+      "id": "rss-0-46917",
+      "published_at": "2026-12-19T00:34:06Z",
+      "title": "Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/12/18/tim-cook-calls-it-a-proud-milestone-as-apple-starts-assembling-mac-minis-in-houston-under-its-600-billion-u-s-commitment/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-7293",
+      "published_at": "2026-12-18T23:30:01Z",
+      "title": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/18/apples-newest-iphone-could-kick-off-a-big-upgrade-cycle-is-the-stock-a-buy-before-2027/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-65864",
+      "published_at": "2026-12-18T22:34:00Z",
+      "title": "Apple and 4 More Stocks Get Analyst Attention",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/m/9f583491-8878-343c-83e0-9fd9c943e075/apple-and-4-more-stocks-get.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-13-86967",
+      "published_at": "2026-12-18T22:33:17Z",
+      "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-8623",
+      "published_at": "2026-12-18T22:15:10Z",
+      "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-81156",
+      "published_at": "2026-12-18T21:32:02Z",
+      "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/18/if-apple-and-nvidia-had-the-same-valuation-this-is-how-much-nvidia-s-stock-would-be-worth/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-33883",
+      "published_at": "2026-12-18T21:16:21Z",
+      "title": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-211621976.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-12-67886",
+      "published_at": "2026-12-18T20:33:34Z",
+      "title": "VOO Owns More Than 500 Stocks. Vanguard Sells a 0.05% ETF That Keeps Only About 170 of the Biggest",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://www.marketbeat.com/instant-alerts/transcript-micron-technology-q1-earnings-call-highlights-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "url": "https://247wallst.com/investing/etf/2026/12/18/voo-owns-more-than-500-stocks-vanguard-sells-a-0-05-etf-that-keeps-only-about-170-of-the-biggest/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-0-94027",
-      "published_at": "2026-12-18T00:07:50Z",
-      "title": "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
+      "id": "rss-14-25556",
+      "published_at": "2026-12-18T19:41:02Z",
+      "title": "America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/?.tsrc=rss",
+      "url": "https://www.tikr.com/blog/america-is-on-track-to-manufacture-40-50-of-its-advanced-chips-says-trumps-commerce-chief-tsmc-is-footing-288-billion?ref=yahoofinance&tlnk=yf-261218-c6cwqxwg&.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-1-12703",
-      "published_at": "2026-12-17T23:19:25Z",
-      "title": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
+      "id": "rss-6-65593",
+      "published_at": "2026-12-18T19:33:31Z",
+      "title": "Why $250,000 Arriving All at Once at 67 Needs a Different Plan Than a Paycheck, and the 3 ETFs That Fit It",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-apple-aapl-8-231925046.html?.tsrc=rss",
+      "url": "https://247wallst.com/investing/etf/2026/12/18/why-250000-arriving-all-at-once-at-67-needs-a-different-plan-than-a-paycheck-and-the-3-etfs-that-fit-it/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-2-1655",
-      "published_at": "2026-12-17T23:07:28Z",
-      "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
+      "id": "rss-7-61480",
+      "published_at": "2026-12-18T19:11:35Z",
+      "title": "Apple (AAPL) Is Scaling Back Vision Pro Development",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/?.tsrc=rss",
+      "url": "https://finance.yahoo.com/technology/articles/apple-aapl-scaling-back-vision-191135981.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-3-95371",
-      "published_at": "2026-12-17T22:57:00Z",
-      "title": "Buffett’s Death Brings Change to Berkshire’s Board. Tim Cook Would Be Good Addition.",
+      "id": "rss-8-40204",
+      "published_at": "2026-12-18T18:56:08Z",
+      "title": "How you might qualify for Apple's iPhone settlement",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/fc695bb3-e466-34d9-9280-8a45197801cf/buffett%E2%80%99s-death-brings-change.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/video/might-qualify-apples-iphone-settlement-185608924.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-7-32507",
-      "published_at": "2026-12-17T22:16:00Z",
-      "title": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn’t Care.",
+      "id": "rss-9-25421",
+      "published_at": "2026-12-18T18:07:52Z",
+      "title": "MoffettNathanson Flags Growing Risks for Apple Stock in 2027",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/7262dd0f-c245-3a8d-b110-7f5f916965d3/growth-stocks%3F-value-stocks%3F.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/moffettnathanson-flags-growing-risks-apple-180752372.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-12-45909",
-      "published_at": "2026-12-17T22:09:24Z",
-      "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+      "id": "rss-15-67753",
+      "published_at": "2026-12-18T17:03:32Z",
+      "title": "Alphabet Stock: What Is Behind Thursday's Move?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.trefis.com/stock/googl/articles/636833/alphabet-stock-what-is-behind-thursday-s-move/2026-12-18?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-69997",
+      "published_at": "2026-12-18T15:50:19Z",
+      "title": "There's a 600% Reason You Should Check Which S&P 500 ETF You're Invested In",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.kiplinger.com/investing/etfs/rsp-vs-spy-why-these-sp-500-etfs-have-such-different-20-year-returns?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-18-67244",
+      "published_at": "2026-12-18T15:30:18Z",
+      "title": "BC-Most Active Stocks",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018815.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-17-89849",
+      "published_at": "2026-12-18T15:20:02Z",
+      "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html?.tsrc=rss",
+      "url": "https://www.fool.com/investing/2026/12/18/tsmc-s-november-revenue-surged-once-again-is-this-a-signal-to-buy-nvidia-stock/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-4-53926",
-      "published_at": "2026-12-17T22:07:56Z",
-      "title": "CNBC’s Joe Terranova Says the Best Investors Can Hope for Right Now Is Market Stabilization",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/17/cnbcs-joe-terranova-says-the-best-investors-can-hope-for-right-now-is-market-stabilization/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-8-35703",
-      "published_at": "2026-12-17T21:33:25Z",
-      "title": "Joel Greenblatt Wrote ‘The Little Book That Beats the Market.’ His Firm Runs an S&P 500 ETF That Has Averaged About 13% a Year Since 2020",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/etf/2026/12/17/joel-greenblatt-wrote-the-little-book-that-beats-the-market-his-firm-runs-an-sp-500-etf-that-has-averaged-about-13-a-year-since-2020/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-9-46157",
-      "published_at": "2026-12-17T21:23:05Z",
-      "title": "Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-10-40649",
-      "published_at": "2026-12-17T21:21:03Z",
-      "title": "Micron stock falls despite handily topping estimates amid high expectations",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-11-5745",
-      "published_at": "2026-12-17T21:13:33Z",
-      "title": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
+      "id": "rss-10-62841",
+      "published_at": "2026-12-18T15:08:00Z",
+      "title": "MU Q1 Earnings: Buybacks, GARP Appeal, & Apple Deal",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://beincrypto.com/micron-earnings-record-36-billion-buyback/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mu-q1-earnings-buybacks-garp-150800726.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-13-12337",
-      "published_at": "2026-12-17T21:05:00Z",
-      "title": "Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-brk-b-could-2027-210500092.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-53236",
-      "published_at": "2026-12-17T20:03:50Z",
-      "title": "Why GE Vernova Stock Keeps Climbing",
+      "id": "rss-11-54167",
+      "published_at": "2026-12-18T14:40:00Z",
+      "title": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/investing/2026/12/17/why-ge-vernova-stock-keeps-climbing/?.tsrc=rss",
+      "url": "https://finance.yahoo.com/technology/articles/system-chip-soc-global-strategic-144000723.html?.tsrc=rss",
       "summary": null
     },
     {
@@ -153,33 +198,6 @@
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/xslF345X06/form4.xml",
       "summary": "Report date: 2026-12-15"
-    },
-    {
-      "id": "rss-5-78027",
-      "published_at": "2026-12-17T19:58:30Z",
-      "title": "The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/17/the-nasdaq-is-back-in-the-green-for-2026-but-tech-stocks-are-still-22-off-their-high/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-15-3424",
-      "published_at": "2026-12-17T19:11:05Z",
-      "title": "“A Monster Print From Micron” Is Coming, per Adam Parker. Today’s Report Decides Whether the Selloff Was Wrong",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/a-monster-print-from-micron-is-coming-per-adam-parker-todays-report-decides-whether-the-selloff-was-wrong?ref=yahoofinance&tlnk=yf-261217-44h3wm72&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-16-89447",
-      "published_at": "2026-12-17T18:51:41Z",
-      "title": "Wells Fargo Cuts Micron Target 39% Hours Before Earnings",
-      "tag": "Earnings",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-cuts-micron-target-185141206.html?.tsrc=rss",
-      "summary": null
     },
     {
       "id": "sec-0001140361-26-047716",
