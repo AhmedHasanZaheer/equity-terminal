@@ -2,7 +2,7 @@
   "_meta": {
     "source": "FINRA RegSHO + FINRA Weekly ATS + SEC FTD + OCC FLEX + 13F Holders",
     "source_url": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-    "fetched_at": "2026-12-19T00:51:08Z",
+    "fetched_at": "2026-12-22T02:50:39Z",
     "filing_accession": null,
     "formula_notes": null,
     "status": "LIVE",
@@ -14,8 +14,8 @@
     "short_volume": {
       "_meta": {
         "source": "FINRA RegSHO Daily Short Sale Volume (CNMS)",
-        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261218.txt",
-        "fetched_at": "2026-12-19T00:51:04Z",
+        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261221.txt",
+        "fetched_at": "2026-12-22T02:50:35Z",
         "filing_accession": null,
         "formula_notes": "Short % = ShortVolume / TotalVolume * 100 across FINRA Consolidated NMS TRF/ADF reports.",
         "status": "LIVE",
@@ -23,14 +23,6 @@
         "last_attempted_at": null
       },
       "days": [
-        {
-          "date": "2026-11-06",
-          "short_volume": 1276100.17,
-          "short_exempt_volume": 4881.0,
-          "total_volume": 2364386.07,
-          "short_pct": 53.97,
-          "market": "B,Q,N"
-        },
         {
           "date": "2026-11-09",
           "short_volume": 1502755.8,
@@ -262,6 +254,14 @@
           "total_volume": 5236979.96,
           "short_pct": 57.85,
           "market": "B,Q,N"
+        },
+        {
+          "date": "2026-12-21",
+          "short_volume": 1904176.69,
+          "short_exempt_volume": 3606.0,
+          "total_volume": 3158469.87,
+          "short_pct": 60.29,
+          "market": "B,Q,N"
         }
       ]
     },
@@ -269,21 +269,14 @@
       "_meta": {
         "source": "FINRA OTC Transparency Weekly ATS Summary",
         "source_url": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-        "fetched_at": "2026-12-19T00:51:05Z",
+        "fetched_at": "2026-12-22T02:50:36Z",
         "filing_accession": null,
-        "formula_notes": "ATS_W_SMBL aggregate weekly volume plus ATS_W_SMBL_FIRM MPID venue breakdown for week starting 2026-11-23.",
+        "formula_notes": "ATS_W_SMBL aggregate weekly volume plus ATS_W_SMBL_FIRM MPID venue breakdown for week starting 2026-11-30.",
         "status": "LIVE",
         "stale_reason": null,
         "last_attempted_at": null
       },
       "weekly_totals": [
-        {
-          "week_start_date": "2026-07-13",
-          "total_shares": 2279004,
-          "total_trades": 45287,
-          "total_notional_usd": 50512992.97,
-          "tier": "T1"
-        },
         {
           "week_start_date": "2026-07-20",
           "total_shares": 2512055,
@@ -416,256 +409,263 @@
           "total_trades": 42136,
           "total_notional_usd": 95890176.48,
           "tier": "T1"
+        },
+        {
+          "week_start_date": "2026-11-30",
+          "total_shares": 4391597,
+          "total_trades": 59533,
+          "total_notional_usd": 112193505.44,
+          "tier": "T1"
         }
       ],
       "venue_breakdown": [
         {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
           "mpid": "INCR",
           "market_participant_name": "INCR INTELLIGENT CROSS LLC",
-          "total_shares": 502632,
-          "total_trades": 6468,
-          "share_of_ats_pct": 14.12
+          "total_shares": 533816,
+          "total_trades": 9072,
+          "share_of_ats_pct": 12.16
         },
         {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
           "mpid": "UBSA",
           "market_participant_name": "UBSA UBS ATS",
-          "total_shares": 357374,
-          "total_trades": 4484,
-          "share_of_ats_pct": 10.04
+          "total_shares": 498772,
+          "total_trades": 7552,
+          "share_of_ats_pct": 11.36
         },
         {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
           "mpid": "SGMT",
           "market_participant_name": "SGMT SIGMA X2",
-          "total_shares": 265679,
-          "total_trades": 4119,
-          "share_of_ats_pct": 7.46
+          "total_shares": 420329,
+          "total_trades": 7099,
+          "share_of_ats_pct": 9.57
         },
         {
-          "week_start_date": "2026-11-23",
-          "mpid": "BIDS",
-          "market_participant_name": "BIDS BIDS ATS",
-          "total_shares": 247490,
-          "total_trades": 270,
-          "share_of_ats_pct": 6.95
-        },
-        {
-          "week_start_date": "2026-11-23",
-          "mpid": "CGXS",
-          "market_participant_name": "CGXS ONECHRONOS",
-          "total_shares": 232120,
-          "total_trades": 2223,
-          "share_of_ats_pct": 6.52
-        },
-        {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
           "mpid": "MSTX",
           "market_participant_name": "MSTX MS TRAJECTORY CROSS (ATS-1)",
-          "total_shares": 223691,
-          "total_trades": 3313,
-          "share_of_ats_pct": 6.28
+          "total_shares": 406357,
+          "total_trades": 6624,
+          "share_of_ats_pct": 9.25
         },
         {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
           "mpid": "EBXL",
           "market_participant_name": "EBXL LEVEL ATS",
-          "total_shares": 207602,
-          "total_trades": 4318,
-          "share_of_ats_pct": 5.83
+          "total_shares": 343183,
+          "total_trades": 7242,
+          "share_of_ats_pct": 7.81
         },
         {
-          "week_start_date": "2026-11-23",
-          "mpid": "IATS",
-          "market_participant_name": "IATS IBKR ATS",
-          "total_shares": 198551,
-          "total_trades": 1077,
-          "share_of_ats_pct": 5.58
+          "week_start_date": "2026-11-30",
+          "mpid": "CGXS",
+          "market_participant_name": "CGXS ONECHRONOS",
+          "total_shares": 300159,
+          "total_trades": 2673,
+          "share_of_ats_pct": 6.83
         },
         {
-          "week_start_date": "2026-11-23",
-          "mpid": "MLIX",
-          "market_participant_name": "MLIX INSTINCT X",
-          "total_shares": 195088,
-          "total_trades": 2149,
-          "share_of_ats_pct": 5.48
+          "week_start_date": "2026-11-30",
+          "mpid": "BIDS",
+          "market_participant_name": "BIDS BIDS ATS",
+          "total_shares": 223393,
+          "total_trades": 317,
+          "share_of_ats_pct": 5.09
         },
         {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
           "mpid": "MSPL",
           "market_participant_name": "MSPL MS POOL (ATS-4)",
-          "total_shares": 187600,
-          "total_trades": 1157,
-          "share_of_ats_pct": 5.27
+          "total_shares": 217200,
+          "total_trades": 1084,
+          "share_of_ats_pct": 4.95
         },
         {
-          "week_start_date": "2026-11-23",
-          "mpid": "LATS",
-          "market_participant_name": "LATS THE BARCLAYS ATS",
-          "total_shares": 127712,
-          "total_trades": 1100,
-          "share_of_ats_pct": 3.59
+          "week_start_date": "2026-11-30",
+          "mpid": "MLIX",
+          "market_participant_name": "MLIX INSTINCT X",
+          "total_shares": 216486,
+          "total_trades": 2325,
+          "share_of_ats_pct": 4.93
         },
         {
-          "week_start_date": "2026-11-23",
-          "mpid": "PURE",
-          "market_participant_name": "PURE PURESTREAM",
-          "total_shares": 122368,
-          "total_trades": 3510,
-          "share_of_ats_pct": 3.44
-        },
-        {
-          "week_start_date": "2026-11-23",
-          "mpid": "JPMX",
-          "market_participant_name": "JPMX JPM-X",
-          "total_shares": 118729,
-          "total_trades": 1425,
-          "share_of_ats_pct": 3.33
-        },
-        {
-          "week_start_date": "2026-11-23",
-          "mpid": "KCGM",
-          "market_participant_name": "KCGM VIRTU MATCHIT ATS",
-          "total_shares": 99500,
-          "total_trades": 1130,
-          "share_of_ats_pct": 2.79
-        },
-        {
-          "week_start_date": "2026-11-23",
-          "mpid": "ITGP",
-          "market_participant_name": "ITGP POSIT",
-          "total_shares": 80919,
-          "total_trades": 448,
-          "share_of_ats_pct": 2.27
-        },
-        {
-          "week_start_date": "2026-11-23",
-          "mpid": "ICBX",
-          "market_participant_name": "ICBX CBX",
-          "total_shares": 73923,
-          "total_trades": 1072,
-          "share_of_ats_pct": 2.08
-        },
-        {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
           "mpid": "JPBX",
           "market_participant_name": "JPBX JPB-X",
-          "total_shares": 64014,
-          "total_trades": 627,
-          "share_of_ats_pct": 1.8
+          "total_shares": 143107,
+          "total_trades": 1636,
+          "share_of_ats_pct": 3.26
         },
         {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
+          "mpid": "IATS",
+          "market_participant_name": "IATS IBKR ATS",
+          "total_shares": 135210,
+          "total_trades": 1025,
+          "share_of_ats_pct": 3.08
+        },
+        {
+          "week_start_date": "2026-11-30",
+          "mpid": "JPMX",
+          "market_participant_name": "JPMX JPM-X",
+          "total_shares": 113119,
+          "total_trades": 1427,
+          "share_of_ats_pct": 2.58
+        },
+        {
+          "week_start_date": "2026-11-30",
+          "mpid": "PURE",
+          "market_participant_name": "PURE PURESTREAM",
+          "total_shares": 112855,
+          "total_trades": 3647,
+          "share_of_ats_pct": 2.57
+        },
+        {
+          "week_start_date": "2026-11-30",
+          "mpid": "LATS",
+          "market_participant_name": "LATS THE BARCLAYS ATS",
+          "total_shares": 110898,
+          "total_trades": 1340,
+          "share_of_ats_pct": 2.53
+        },
+        {
+          "week_start_date": "2026-11-30",
+          "mpid": "KCGM",
+          "market_participant_name": "KCGM VIRTU MATCHIT ATS",
+          "total_shares": 105242,
+          "total_trades": 1388,
+          "share_of_ats_pct": 2.4
+        },
+        {
+          "week_start_date": "2026-11-30",
+          "mpid": "ITGP",
+          "market_participant_name": "ITGP POSIT",
+          "total_shares": 101784,
+          "total_trades": 651,
+          "share_of_ats_pct": 2.32
+        },
+        {
+          "week_start_date": "2026-11-30",
+          "mpid": "ICBX",
+          "market_participant_name": "ICBX CBX",
+          "total_shares": 91885,
+          "total_trades": 946,
+          "share_of_ats_pct": 2.09
+        },
+        {
+          "week_start_date": "2026-11-30",
           "mpid": "XSTM",
           "market_participant_name": "XSTM CROSSSTREAM",
-          "total_shares": 57799,
-          "total_trades": 274,
-          "share_of_ats_pct": 1.62
+          "total_shares": 77793,
+          "total_trades": 442,
+          "share_of_ats_pct": 1.77
         },
         {
-          "week_start_date": "2026-11-23",
-          "mpid": "MSRP",
-          "market_participant_name": "MSRP MS RPOOL (ATS-6)",
-          "total_shares": 41628,
-          "total_trades": 453,
-          "share_of_ats_pct": 1.17
-        },
-        {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
           "mpid": "BNPX",
           "market_participant_name": "BNPX BNPP CORTEX ATS",
-          "total_shares": 36286,
-          "total_trades": 906,
-          "share_of_ats_pct": 1.02
+          "total_shares": 54813,
+          "total_trades": 1085,
+          "share_of_ats_pct": 1.25
         },
         {
-          "week_start_date": "2026-11-23",
-          "mpid": "ONEC",
-          "market_participant_name": "ONEC CITI-ONE ATS",
-          "total_shares": 35013,
-          "total_trades": 700,
-          "share_of_ats_pct": 0.98
-        },
-        {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
           "mpid": "BOSS",
           "market_participant_name": "BOSS BRUCE MARKETS, LLC.",
-          "total_shares": 21973,
-          "total_trades": 377,
-          "share_of_ats_pct": 0.62
+          "total_shares": 49677,
+          "total_trades": 569,
+          "share_of_ats_pct": 1.13
         },
         {
-          "week_start_date": "2026-11-23",
-          "mpid": "ALPX",
-          "market_participant_name": "ALPX ALPHAX US",
-          "total_shares": 17650,
-          "total_trades": 128,
-          "share_of_ats_pct": 0.5
+          "week_start_date": "2026-11-30",
+          "mpid": "ONEC",
+          "market_participant_name": "ONEC CITI-ONE ATS",
+          "total_shares": 47312,
+          "total_trades": 546,
+          "share_of_ats_pct": 1.08
         },
         {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
+          "mpid": "MSRP",
+          "market_participant_name": "MSRP MS RPOOL (ATS-6)",
+          "total_shares": 24922,
+          "total_trades": 339,
+          "share_of_ats_pct": 0.57
+        },
+        {
+          "week_start_date": "2026-11-30",
           "mpid": "BLUE",
           "market_participant_name": "BLUE BOATS",
-          "total_shares": 17205,
-          "total_trades": 316,
-          "share_of_ats_pct": 0.48
+          "total_shares": 23675,
+          "total_trades": 404,
+          "share_of_ats_pct": 0.54
         },
         {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
           "mpid": "BLKX",
           "market_participant_name": "BLKX INSTINET BLOCKCROSS",
-          "total_shares": 10200,
-          "total_trades": 2,
-          "share_of_ats_pct": 0.29
+          "total_shares": 23631,
+          "total_trades": 4,
+          "share_of_ats_pct": 0.54
         },
         {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
           "mpid": "LQNA",
           "market_participant_name": "LQNA LIQUIDNET H2O ATS",
-          "total_shares": 10141,
-          "total_trades": 19,
-          "share_of_ats_pct": 0.28
+          "total_shares": 7798,
+          "total_trades": 16,
+          "share_of_ats_pct": 0.18
         },
         {
-          "week_start_date": "2026-11-23",
+          "week_start_date": "2026-11-30",
           "mpid": "MOAT",
           "market_participant_name": "MOAT MOSAIC ATS",
-          "total_shares": 3000,
-          "total_trades": 23,
+          "total_shares": 3600,
+          "total_trades": 30,
           "share_of_ats_pct": 0.08
         },
         {
-          "week_start_date": "2026-11-23",
-          "mpid": "IEOS",
-          "market_participant_name": "IEOS IBKR EOS ATS",
-          "total_shares": 1686,
-          "total_trades": 12,
-          "share_of_ats_pct": 0.05
+          "week_start_date": "2026-11-30",
+          "mpid": "ALPX",
+          "market_participant_name": "ALPX ALPHAX US",
+          "total_shares": 1610,
+          "total_trades": 17,
+          "share_of_ats_pct": 0.04
         },
         {
-          "week_start_date": "2026-11-23",
-          "mpid": "CODX",
-          "market_participant_name": "CODX CODA MARKETS, INC.",
-          "total_shares": 1205,
-          "total_trades": 14,
+          "week_start_date": "2026-11-30",
+          "mpid": "MOON",
+          "market_participant_name": "MOON MOON ATS",
+          "total_shares": 1183,
+          "total_trades": 9,
           "share_of_ats_pct": 0.03
         },
         {
-          "week_start_date": "2026-11-23",
-          "mpid": "MOON",
-          "market_participant_name": "MOON MOON ATS",
-          "total_shares": 799,
-          "total_trades": 15,
+          "week_start_date": "2026-11-30",
+          "mpid": "MSAB",
+          "market_participant_name": "MSAB MS CLOSING CROSS (ATS-7)",
+          "total_shares": 839,
+          "total_trades": 11,
           "share_of_ats_pct": 0.02
         },
         {
-          "week_start_date": "2026-11-23",
-          "mpid": "MSAB",
-          "market_participant_name": "MSAB MS CLOSING CROSS (ATS-7)",
-          "total_shares": 740,
-          "total_trades": 7,
+          "week_start_date": "2026-11-30",
+          "mpid": "CODX",
+          "market_participant_name": "CODX CODA MARKETS, INC.",
+          "total_shares": 667,
+          "total_trades": 6,
           "share_of_ats_pct": 0.02
+        },
+        {
+          "week_start_date": "2026-11-30",
+          "mpid": "IEOS",
+          "market_participant_name": "IEOS IBKR EOS ATS",
+          "total_shares": 282,
+          "total_trades": 7,
+          "share_of_ats_pct": 0.01
         }
       ]
     },
@@ -673,7 +673,7 @@
       "_meta": {
         "source": "SEC CNS Fails-to-Deliver Data",
         "source_url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202611b.zip",
-        "fetched_at": "2026-12-19T00:51:06Z",
+        "fetched_at": "2026-12-22T02:50:37Z",
         "filing_accession": null,
         "formula_notes": "Notional USD = Quantity (Fails) × Settlement Price from SEC half-month CNS ZIP archives.",
         "status": "LIVE",
@@ -866,157 +866,79 @@
     "occ_flex": {
       "_meta": {
         "source": "OCC Daily Equity FLEX Open Interest Report",
-        "source_url": "https://marketdata.theocc.com/flex-reports?reportType=OI&optionType=E&reportDate=20261217",
-        "fetched_at": "2026-12-19T00:51:07Z",
+        "source_url": "https://marketdata.theocc.com/flex-reports?reportType=OI&optionType=E&reportDate=20261221",
+        "fetched_at": "2026-12-22T02:50:39Z",
         "filing_accession": null,
         "formula_notes": "Notional OI USD = Open Interest × OCC Mark Price × 100. Paired C+P contracts with matching expiry, strike & OI are flagged as synthetic combo blocks.",
         "status": "LIVE",
         "stale_reason": null,
         "last_attempted_at": null
       },
-      "report_date": "2026-12-17",
+      "report_date": "2026-12-21",
       "records": [
         {
-          "report_date": "2026-12-17",
-          "raw_symbol": "2GME",
-          "root_symbol": "GME",
-          "style": "European",
-          "option_type": "C",
-          "expiration": "2026-12-18",
-          "strike": 25.0,
-          "mark_price": 0.018,
-          "open_interest": 3400,
-          "notional_oi_usd": 6120.0,
-          "paired_combo_id": "SYNTH-01"
-        },
-        {
-          "report_date": "2026-12-17",
-          "raw_symbol": "2GME",
-          "root_symbol": "GME",
-          "style": "European",
-          "option_type": "P",
-          "expiration": "2026-12-18",
-          "strike": 25.0,
-          "mark_price": 3.7842,
-          "open_interest": 3400,
-          "notional_oi_usd": 1286628.0,
-          "paired_combo_id": "SYNTH-01"
-        },
-        {
-          "report_date": "2026-12-17",
-          "raw_symbol": "2GME",
-          "root_symbol": "GME",
-          "style": "European",
-          "option_type": "C",
-          "expiration": "2026-12-18",
-          "strike": 25.01,
-          "mark_price": 0.018,
-          "open_interest": 2045,
-          "notional_oi_usd": 3681.0,
-          "paired_combo_id": "SYNTH-02"
-        },
-        {
-          "report_date": "2026-12-17",
-          "raw_symbol": "2GME",
-          "root_symbol": "GME",
-          "style": "European",
-          "option_type": "P",
-          "expiration": "2026-12-18",
-          "strike": 25.01,
-          "mark_price": 3.7942,
-          "open_interest": 2045,
-          "notional_oi_usd": 775913.9,
-          "paired_combo_id": "SYNTH-02"
-        },
-        {
-          "report_date": "2026-12-17",
-          "raw_symbol": "2GME",
-          "root_symbol": "GME",
-          "style": "European",
-          "option_type": "C",
-          "expiration": "2026-12-18",
-          "strike": 27.0,
-          "mark_price": 0.0136,
-          "open_interest": 10000,
-          "notional_oi_usd": 13600.0,
-          "paired_combo_id": "SYNTH-03"
-        },
-        {
-          "report_date": "2026-12-17",
-          "raw_symbol": "2GME",
-          "root_symbol": "GME",
-          "style": "European",
-          "option_type": "P",
-          "expiration": "2026-12-18",
-          "strike": 27.0,
-          "mark_price": 5.7795,
-          "open_interest": 10000,
-          "notional_oi_usd": 5779500.0,
-          "paired_combo_id": "SYNTH-03"
-        },
-        {
-          "report_date": "2026-12-17",
+          "report_date": "2026-12-21",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "C",
           "expiration": "2027-01-15",
           "strike": 25.0,
-          "mark_price": 0.27,
+          "mark_price": 0.1408,
           "open_interest": 15000,
-          "notional_oi_usd": 405000.0,
-          "paired_combo_id": "SYNTH-04"
+          "notional_oi_usd": 211200.0,
+          "paired_combo_id": "SYNTH-01"
         },
         {
-          "report_date": "2026-12-17",
+          "report_date": "2026-12-21",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "P",
           "expiration": "2027-01-15",
           "strike": 25.0,
-          "mark_price": 3.9675,
+          "mark_price": 4.7351,
           "open_interest": 15000,
-          "notional_oi_usd": 5951250.0,
-          "paired_combo_id": "SYNTH-04"
+          "notional_oi_usd": 7102650.0,
+          "paired_combo_id": "SYNTH-01"
         },
         {
-          "report_date": "2026-12-17",
+          "report_date": "2026-12-21",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "C",
           "expiration": "2027-02-19",
           "strike": 25.01,
-          "mark_price": 0.7049,
+          "mark_price": 0.3895,
           "open_interest": 2510,
-          "notional_oi_usd": 176929.9,
-          "paired_combo_id": "SYNTH-05"
+          "notional_oi_usd": 97764.5,
+          "paired_combo_id": "SYNTH-02"
         },
         {
-          "report_date": "2026-12-17",
+          "report_date": "2026-12-21",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "P",
           "expiration": "2027-02-19",
           "strike": 25.01,
-          "mark_price": 4.2538,
+          "mark_price": 4.7738,
           "open_interest": 2510,
-          "notional_oi_usd": 1067703.8,
-          "paired_combo_id": "SYNTH-05"
+          "notional_oi_usd": 1198223.8,
+          "paired_combo_id": "SYNTH-02"
         },
         {
-          "report_date": "2026-12-17",
+          "report_date": "2026-12-21",
           "raw_symbol": "1GME",
           "root_symbol": "GME",
           "style": "American",
           "option_type": "C",
           "expiration": "2028-01-20",
           "strike": 32.0,
-          "mark_price": 2.0447,
+          "mark_price": 1.6621,
           "open_interest": 7750,
-          "notional_oi_usd": 1584642.5,
+          "notional_oi_usd": 1288127.5,
           "paired_combo_id": null
         }
       ]
@@ -1025,7 +947,7 @@
       "_meta": {
         "source": "FINRA / Exchange Bi-Monthly Short Interest (via yfinance)",
         "source_url": "https://finance.yahoo.com/quote/GME",
-        "fetched_at": "2026-12-19T00:51:08Z",
+        "fetched_at": "2026-12-22T02:50:39Z",
         "filing_accession": null,
         "formula_notes": "Short % of Float = Shares Short / Public Float; Days to Cover = Shares Short / Avg Volume.",
         "status": "LIVE",
@@ -1044,7 +966,7 @@
       "_meta": {
         "source": "SEC Form 13F Institutional & Mutual Fund Holdings (via yfinance)",
         "source_url": "https://finance.yahoo.com/quote/GME/holders",
-        "fetched_at": "2026-12-19T00:51:08Z",
+        "fetched_at": "2026-12-22T02:50:39Z",
         "filing_accession": null,
         "formula_notes": "Top 15 13F institutions and top 15 mutual funds kept strictly separate to prevent parent/fund double counting.",
         "status": "LIVE",
@@ -1056,7 +978,7 @@
           "holder": "Blackrock Inc.",
           "shares": 37203772,
           "pct_held": 7.37,
-          "value_usd": 797276845.0,
+          "value_usd": 755980635.0,
           "pct_change": 1.25,
           "date_reported": "2026-09-30"
         },
@@ -1064,7 +986,7 @@
           "holder": "Vanguard Capital Management LLC",
           "shares": 18279403,
           "pct_held": 3.62,
-          "value_usd": 391727611.0,
+          "value_usd": 371437463.0,
           "pct_change": -0.36,
           "date_reported": "2026-09-30"
         },
@@ -1072,7 +994,7 @@
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 17251744,
           "pct_held": 3.42,
-          "value_usd": 369704879.0,
+          "value_usd": 350555432.0,
           "pct_change": -0.46,
           "date_reported": "2026-09-30"
         },
@@ -1080,7 +1002,7 @@
           "holder": "State Street Corporation",
           "shares": 13140929,
           "pct_held": 2.6,
-          "value_usd": 281610112.0,
+          "value_usd": 267023673.0,
           "pct_change": 0.71,
           "date_reported": "2026-09-30"
         },
@@ -1088,7 +1010,7 @@
           "holder": "Dimensional Fund Advisors LP",
           "shares": 8644930,
           "pct_held": 1.71,
-          "value_usd": 185260852.0,
+          "value_usd": 175664974.0,
           "pct_change": 25.33,
           "date_reported": "2026-09-30"
         },
@@ -1096,7 +1018,7 @@
           "holder": "Geode Capital Management, LLC",
           "shares": 7462697,
           "pct_held": 1.48,
-          "value_usd": 159925598.0,
+          "value_usd": 151642000.0,
           "pct_change": -2.42,
           "date_reported": "2026-09-30"
         },
@@ -1104,7 +1026,7 @@
           "holder": "Morgan Stanley",
           "shares": 6337563,
           "pct_held": 1.26,
-          "value_usd": 135813977.0,
+          "value_usd": 128779278.0,
           "pct_change": 264.53,
           "date_reported": "2026-09-30"
         },
@@ -1112,7 +1034,7 @@
           "holder": "NORGES BANK",
           "shares": 5201045,
           "pct_held": 1.03,
-          "value_usd": 111458395.0,
+          "value_usd": 105685232.0,
           "pct_change": 30.19,
           "date_reported": "2026-06-30"
         },
@@ -1120,7 +1042,7 @@
           "holder": "Charles Schwab Investment Management, Inc.",
           "shares": 4149117,
           "pct_held": 0.82,
-          "value_usd": 88915578.0,
+          "value_usd": 84310056.0,
           "pct_change": 11.61,
           "date_reported": "2026-09-30"
         },
@@ -1128,7 +1050,7 @@
           "holder": "Jane Street Group, LLC",
           "shares": 3836599,
           "pct_held": 0.76,
-          "value_usd": 82218317.0,
+          "value_usd": 77959690.0,
           "pct_change": 13001.35,
           "date_reported": "2026-09-30"
         }
@@ -1138,7 +1060,7 @@
           "holder": "iShares Trust-iShares Core S&P Mid-Cap ETF",
           "shares": 14677446,
           "pct_held": 2.91,
-          "value_usd": 314537672.0,
+          "value_usd": 298245698.0,
           "pct_change": 0.88,
           "date_reported": "2026-10-31"
         },
@@ -1146,7 +1068,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
           "shares": 12875303,
           "pct_held": 2.55,
-          "value_usd": 275917747.0,
+          "value_usd": 261626153.0,
           "pct_change": 0.45,
           "date_reported": "2026-09-30"
         },
@@ -1154,7 +1076,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Small-Cap Index Fund",
           "shares": 9084499,
           "pct_held": 1.8,
-          "value_usd": 194680816.0,
+          "value_usd": 184597016.0,
           "pct_change": -1.94,
           "date_reported": "2026-09-30"
         },
@@ -1162,7 +1084,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Small-Cap Value Index Fund",
           "shares": 5910170,
           "pct_held": 1.17,
-          "value_usd": 126654944.0,
+          "value_usd": 120094652.0,
           "pct_change": 0.74,
           "date_reported": "2026-09-30"
         },
@@ -1170,7 +1092,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Extended Market Index Fund",
           "shares": 4598332,
           "pct_held": 0.91,
-          "value_usd": 98542256.0,
+          "value_usd": 93438104.0,
           "pct_change": -2.81,
           "date_reported": "2026-09-30"
         },
@@ -1178,7 +1100,7 @@
           "holder": "SPDR S&P MIDCAP 400 ETF TRT-State Street SPDR S&P Mid Cap 400 ETF TRT",
           "shares": 3054773,
           "pct_held": 0.61,
-          "value_usd": 65463786.0,
+          "value_usd": 62072986.0,
           "pct_change": 1.18,
           "date_reported": "2026-10-31"
         },
@@ -1186,33 +1108,33 @@
           "holder": "SPDR SERIES TRUST-State Street SPDR Portfolio S&P 400 Mid Cap ETF",
           "shares": 2225265,
           "pct_held": 0.44,
-          "value_usd": 47687429.0,
+          "value_usd": 45217384.0,
           "pct_change": 3.08,
           "date_reported": "2026-10-31"
         },
         {
           "holder": "iShares Trust-iShares S&P Mid-Cap 400 Value ETF",
-          "shares": 2105938,
-          "pct_held": 0.42,
-          "value_usd": 45130251.0,
-          "pct_change": 0.12,
-          "date_reported": "2026-09-30"
+          "shares": 2082483,
+          "pct_held": 0.41,
+          "value_usd": 42316053.0,
+          "pct_change": -1.11,
+          "date_reported": "2026-10-31"
         },
         {
           "holder": "Fidelity Concord Street Trust-Fidelity Extended Market Index Fund",
           "shares": 1830447,
           "pct_held": 0.36,
-          "value_usd": 39226479.0,
+          "value_usd": 37194682.0,
           "pct_change": -2.61,
           "date_reported": "2026-10-31"
         },
         {
           "holder": "iShares Trust-iShares Russell Mid-Cap ETF",
-          "shares": 1690295,
-          "pct_held": 0.33,
-          "value_usd": 36223022.0,
-          "pct_change": 1.14,
-          "date_reported": "2026-09-30"
+          "shares": 1731623,
+          "pct_held": 0.34,
+          "value_usd": 35186578.0,
+          "pct_change": 2.45,
+          "date_reported": "2026-10-31"
         }
       ]
     }

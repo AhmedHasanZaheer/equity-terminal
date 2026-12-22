@@ -2,8 +2,8 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSTR&region=US&lang=en-US",
-    "fetched_at": "2026-12-19T00:51:32Z",
-    "filing_accession": "0001193125-26-501532",
+    "fetched_at": "2026-12-22T02:51:09Z",
+    "filing_accession": "0001193125-26-504333",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
     "stale_reason": null,
@@ -11,147 +11,192 @@
   },
   "data": [
     {
-      "id": "rss-16-27371",
-      "published_at": "2026-12-18T23:54:00Z",
-      "title": "Weekly Wrap: Bitcoin Posts Another Losing Week",
+      "id": "rss-14-9752",
+      "published_at": "2026-12-22T01:00:00Z",
+      "title": "Michael Saylor just got $4.5 billion poorer",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458?.tsrc=rss",
+      "url": "https://www.thestreet.com/crypto/markets/michael-saylor-just-got-4-5-billion-poorer?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-1-65743",
-      "published_at": "2026-12-18T17:09:00Z",
-      "title": "Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly",
+      "id": "sec-0001193125-26-504333",
+      "published_at": "2026-12-21T20:00:00Z",
+      "title": "Form 8-K: SEC Form 8-K (0001193125-26-504333)",
+      "tag": "Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm",
+      "summary": "Report date: 2026-12-21"
+    },
+    {
+      "id": "rss-1-19510",
+      "published_at": "2026-12-21T17:45:57Z",
+      "title": "Strategy Adds 1,500 BTC, Spends Nearly Five Times as Much Buying Back STRC",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/4f31062c-82d8-3331-bdeb-417ea98753e7/strategy-stock-is-at-the-whim.html?.tsrc=rss",
+      "url": "https://unchainedcrypto.com/strategy-adds-1500-btc-spends-nearly-five-times-as-much-buying-back-strc/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-2-2547",
-      "published_at": "2026-12-18T16:10:59Z",
-      "title": "Strategy (MSTR) Could Be 57% Undervalued On Bitcoin Price And Financing Risks",
+      "id": "rss-9-6941",
+      "published_at": "2026-12-21T17:45:08Z",
+      "title": "Barclays Cut Its Strategy Target to $75 From $175. It Still Sees 27% Upside",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-could-57-undervalued-161059010.html?.tsrc=rss",
+      "url": "https://www.tikr.com/blog/barclays-cut-its-strategy-target-to-75-from-175-it-still-sees-27-upside?ref=yahoofinance&tlnk=yf-261221-mx593fcf&.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-3-23841",
-      "published_at": "2026-12-18T16:05:28Z",
-      "title": "Strategy's STRC Yields 13%. Is The Price Safe?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.trefis.com/stock/mstr/articles/636204/strategy-s-preferred-stock-pays-13-at-90-is-that-safe-income/2026-12-18?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-4-28735",
-      "published_at": "2026-12-18T15:08:23Z",
-      "title": "Mesa Laboratories (MLAB) Gained on Organic Growth and Margin Expansion",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mesa-laboratories-mlab-gained-organic-150823530.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-5-41324",
-      "published_at": "2026-12-18T15:06:38Z",
-      "title": "UFP Technologies (UFPT) Rallies on Strong Quarterly Results, Organic Growth, and Margin Expansion",
+      "id": "rss-0-43313",
+      "published_at": "2026-12-21T17:00:00Z",
+      "title": "Strategy keeps stacking bitcoin through the drawdown",
       "tag": "Earnings",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ufp-technologies-ufpt-rallies-strong-150638899.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/video/strategy-keeps-stacking-bitcoin-drawdown-170000989.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-0-45629",
-      "published_at": "2026-12-18T14:59:58Z",
-      "title": "Crypto stocks slide as bitcoin falls back below $45,000",
+      "id": "rss-2-43698",
+      "published_at": "2026-12-21T16:57:48Z",
+      "title": "‘The Real Risk Lies in Rushing,’ Says Michael Saylor on Bitcoin’s Quantum Threat. Strategy Stock Is Down 61% This Year as Citi Cuts Its Target by More Than Half",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/crypto/article/crypto-stocks-slide-as-bitcoin-falls-back-below-45000-145958420.html?.tsrc=rss",
+      "url": "https://247wallst.com/investing/2026/12/21/the-real-risk-lies-in-rushing-says-michael-saylor-on-bitcoins-quantum-threat-strategy-stock-is-down-61-this-year-as-citi-cuts-its-target-by-more-than-half/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-6-58454",
-      "published_at": "2026-12-18T14:59:17Z",
-      "title": "Triumph Financial (TFIN) Lags on Trucking Headwinds Despite Factoring Silver Lining",
+      "id": "rss-10-73863",
+      "published_at": "2026-12-21T16:55:09Z",
+      "title": "Bitcoin is heading for something it has never done before",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/triumph-financial-tfin-lags-trucking-145917537.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/video/bitcoin-is-heading-for-something-it-has-never-done-before-165509678.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-7-71963",
-      "published_at": "2026-12-18T14:58:34Z",
-      "title": "Circle Falls 0.0%, Strategy Down 4% as Bitcoin Slides Below $44,000",
+      "id": "rss-3-35444",
+      "published_at": "2026-12-21T14:52:03Z",
+      "title": "Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/circle-falls-0-0-strategy-down-4-as-bitcoin-slides-below-44000?ref=yahoofinance&tlnk=yf-261218-pjv764c7&.tsrc=rss",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-extends-bitcoin-buying-streak-145203704.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-8-28560",
-      "published_at": "2026-12-18T14:57:10Z",
-      "title": "Bank7 (BSVN) Added to Portfolio on Highly Profitable Commercial Banking Outlook",
+      "id": "rss-15-44742",
+      "published_at": "2026-12-21T14:28:00Z",
+      "title": "Strategy Continues Buying Bitcoin Heading Into Year’s End",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bank7-bsvn-added-portfolio-highly-145710393.html?.tsrc=rss",
+      "url": "https://www.cryptoprowl.com/releases/strategy-continues-buying-bitcoin-heading-into-years-end-8465?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-9-96809",
-      "published_at": "2026-12-18T14:53:13Z",
-      "title": "Kevin O’Leary Says Bitcoin Could ‘Easily’ Fall to $25,000. Today Michael Saylor’s Strategy Is Down 4% as Citi Slashes Its Target to $105",
+      "id": "rss-16-76064",
+      "published_at": "2026-12-21T14:23:51Z",
+      "title": "BitMine Holds 5% of All Ethereum After Record 17-Month Buying Spree",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/18/kevin-oleary-says-bitcoin-could-easily-fall-to-25000-today-michael-saylors-strategy-is-down-4-as-citi-slashes-its-target-to-105/?.tsrc=rss",
+      "url": "https://beincrypto.com/bitmine-immersion-5-percent-ethereum-supply/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-10-31442",
-      "published_at": "2026-12-18T14:43:00Z",
-      "title": "853,500 BTC and Counting: Can Strategy Keep Its Bitcoin Bet Growing?",
+      "id": "rss-17-9606",
+      "published_at": "2026-12-21T14:08:54Z",
+      "title": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/853-500-btc-counting-strategy-144300059.html?.tsrc=rss",
+      "url": "https://247wallst.com/investing/etf/2026/12/21/2-signals-that-will-determine-whether-pffs-income-holds-up-in-2027/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-14-32059",
-      "published_at": "2026-12-18T13:52:13Z",
-      "title": "Robinhood Stock Has Its Best Day Since September",
+      "id": "rss-4-96129",
+      "published_at": "2026-12-21T13:27:48Z",
+      "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/18/robinhood-stock-has-its-best-day-since-september/?.tsrc=rss",
+      "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-15-91363",
-      "published_at": "2026-12-18T11:22:10Z",
-      "title": "Strategy Stock: Who Gets Paid Before You?",
+      "id": "rss-11-61123",
+      "published_at": "2026-12-21T13:05:42Z",
+      "title": "What Every Past Bitcoin Bear Market Says About the Next 12 Months",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://www.trefis.com/stock/mstr/articles/635996/strategy-stock-at-54-who-gets-paid-before-you/2026-12-18?.tsrc=rss",
+      "url": "https://247wallst.com/investing/2026/12/21/what-every-past-bitcoin-bear-market-says-about-the-next-12-months/?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-17-17814",
-      "published_at": "2026-12-18T10:15:00Z",
-      "title": "Leveraged ETFs Go on Wild Swings. Still, Some Are Worth Owning.",
+      "id": "rss-18-51128",
+      "published_at": "2026-12-21T11:55:00Z",
+      "title": "YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/m/2dca79b5-2cb4-3853-9017-fb9950ba91c6/leveraged-etfs-go-on-wild.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/markets/options/articles/yieldmax-etfs-announces-distributions-msst-115500921.html?.tsrc=rss",
       "summary": null
     },
     {
-      "id": "rss-11-2508",
-      "published_at": "2026-12-18T02:38:59Z",
-      "title": "MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive Warns Of More Risks",
+      "id": "rss-5-58394",
+      "published_at": "2026-12-21T06:59:28Z",
+      "title": "Strategy’s “Triple-Flywheel” Could Reach $100 Trillion, Michael Saylor Claims. It Only Works if the Stock Trades Above Its Bitcoin",
       "tag": "News",
       "source": "Yahoo Finance RSS",
-      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-btc-reclaims-45000-mstr-hood-asst-stocks-rally-price-target/cNddIveRaP2?.tsrc=rss",
+      "url": "https://www.tikr.com/blog/strategys-triple-flywheel-could-reach-100-trillion-michael-saylor-claims-it-only-works-if-the-stock-trades-above-its-bitcoin?ref=yahoofinance&tlnk=yf-261221-pmqc8mfp&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-19-41573",
+      "published_at": "2026-12-21T04:40:44Z",
+      "title": "Bitcoin down at $45k as ETF outflows, security fears dent crypto sentiment",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-46-000-044044620.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-12-65146",
+      "published_at": "2026-12-21T02:56:37Z",
+      "title": "Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-saylor-bitcoin-quantum-threat-satoshi-50-billion/cNdftA6Radq?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-70130",
+      "published_at": "2026-12-20T19:08:13Z",
+      "title": "Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-drew-death-spiral-190813699.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-7-33616",
+      "published_at": "2026-12-20T17:29:03Z",
+      "title": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/20/strategy-admits-it-sold-too-much-preferred-stock-to-buy-bitcoin-does-that-put-its-bitcoin-treasury-at-risk/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-8-12765",
+      "published_at": "2026-12-19T21:50:32Z",
+      "title": "Strategy Is Down 63% in a Year. What Will It Take to Get MSTR Stock Back to $160?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/strategy-is-down-63-in-a-year-what-will-it-take-to-get-mstr-stock-back-to-160?ref=yahoofinance&tlnk=yf-261219-wwqp9w2f&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-13-29037",
+      "published_at": "2026-12-19T21:36:16Z",
+      "title": "Bitmine Is Down 57% in a Year. Tom Lee Says the Selloff Is “Largely Behind Us.” Time to Load Up?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/bitmine-is-down-60-in-a-year-tom-lee-says-the-selloff-is-largely-behind-us-time-to-load-up?ref=yahoofinance&tlnk=yf-261219-2c7h8wf7&.tsrc=rss",
       "summary": null
     },
     {
@@ -162,33 +207,6 @@
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526501532/xslF345X06/ownership.xml",
       "summary": "Report date: 2026-12-15"
-    },
-    {
-      "id": "rss-12-89841",
-      "published_at": "2026-12-17T19:58:03Z",
-      "title": "Strategy admits it overissued STRC. The buybacks are the real problem",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://blockspace.media/short/strategy-admits-it-overissued-strc-lygos-jay-patel-says-the-buybacks-are-the-real-problem/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-1276",
-      "published_at": "2026-12-17T17:13:45Z",
-      "title": "What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/does-strategy-mstr-moving-1-171345067.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-18-62438",
-      "published_at": "2026-12-17T16:12:37Z",
-      "title": "Bitcoin vs MSTR: structural differences as the premium fades",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-vs-mstr-structural-differences-161237062.html?.tsrc=rss",
-      "summary": null
     },
     {
       "id": "sec-0001193125-26-498519",
@@ -351,15 +369,6 @@
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526424688/mstr-20261019.htm",
       "summary": "Report date: 2026-10-19"
-    },
-    {
-      "id": "sec-0001193125-26-423400",
-      "published_at": "2026-10-16T20:00:00Z",
-      "title": "Form 8-K: SEC Form 8-K (0001193125-26-423400)",
-      "tag": "Filing",
-      "source": "SEC EDGAR",
-      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
-      "summary": "Report date: 2026-10-15"
     }
   ]
 }
