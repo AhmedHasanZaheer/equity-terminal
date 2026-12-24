@@ -2,7 +2,7 @@
   "_meta": {
     "source": "SEC EDGAR Submissions, XBRL CompanyFacts & Form 4 XML",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
-    "fetched_at": "2026-12-23T01:39:01Z",
+    "fetched_at": "2026-12-24T01:45:38Z",
     "filing_accession": "0000320193-26-000026",
     "formula_notes": "Quarterly duration facts filtered to 65-110 day windows; Q4 derived from 10-K annual minus Q1-Q3; Form 4 XML parsed directly from EDGAR archives.",
     "status": "LIVE",
@@ -545,6 +545,15 @@
     ],
     "filings": [
       {
+        "accession": "0001140361-26-049485",
+        "form": "4",
+        "filing_date": "2026-12-23",
+        "report_date": "2026-12-22",
+        "primary_document": "xslF345X06/form4.xml",
+        "description": "FORM 4",
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049485/xslF345X06/form4.xml"
+      },
+      {
         "accession": "0001140361-26-048649",
         "form": "4",
         "filing_date": "2026-12-17",
@@ -849,18 +858,26 @@
         "primary_document": "xslF345X06/form4.xml",
         "description": "FORM 4",
         "edgar_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126035636/xslF345X06/form4.xml"
-      },
-      {
-        "accession": "0001140361-26-035362",
-        "form": "4",
-        "filing_date": "2026-09-01",
-        "report_date": "2026-09-01",
-        "primary_document": "xslF345X06/form4.xml",
-        "description": "FORM 4",
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126035362/xslF345X06/form4.xml"
       }
     ],
     "insider_transactions": [
+      {
+        "filing_date": "2026-12-23",
+        "transaction_date": "2026-12-22",
+        "accession": "0001140361-26-049485",
+        "owner_name": "Newstead Jennifer",
+        "owner_title": "SVP, GC and Government Affairs",
+        "is_director": false,
+        "is_officer": true,
+        "is_ten_percent": false,
+        "transaction_code": "S",
+        "acquired_disposed": "D",
+        "shares": 2480.0,
+        "price_per_share": 345.04,
+        "notional_usd": 855699.2,
+        "shares_owned_after": 27016.0,
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049485/xslF345X06/form4.xml"
+      },
       {
         "filing_date": "2026-12-17",
         "transaction_date": "2026-12-16",
@@ -1166,23 +1183,6 @@
         "notional_usd": 823720.64,
         "shares_owned_after": 32396.0,
         "edgar_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126041201/xslF345X06/form4.xml"
-      },
-      {
-        "filing_date": "2026-10-22",
-        "transaction_date": "2026-10-20",
-        "accession": "0001140361-26-040540",
-        "owner_name": "Newstead Jennifer",
-        "owner_title": "SVP, GC and Government Affairs",
-        "is_director": false,
-        "is_officer": true,
-        "is_ten_percent": false,
-        "transaction_code": "S",
-        "acquired_disposed": "D",
-        "shares": 2399.0,
-        "price_per_share": 339.62,
-        "notional_usd": 814748.38,
-        "shares_owned_after": 34795.0,
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126040540/xslF345X06/form4.xml"
       }
     ]
   }

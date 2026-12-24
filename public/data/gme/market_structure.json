@@ -2,7 +2,7 @@
   "_meta": {
     "source": "FINRA RegSHO + FINRA Weekly ATS + SEC FTD + OCC FLEX + 13F Holders",
     "source_url": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-    "fetched_at": "2026-12-23T01:38:59Z",
+    "fetched_at": "2026-12-24T01:45:36Z",
     "filing_accession": null,
     "formula_notes": null,
     "status": "LIVE",
@@ -14,8 +14,8 @@
     "short_volume": {
       "_meta": {
         "source": "FINRA RegSHO Daily Short Sale Volume (CNMS)",
-        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261222.txt",
-        "fetched_at": "2026-12-23T01:38:56Z",
+        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261223.txt",
+        "fetched_at": "2026-12-24T01:45:32Z",
         "filing_accession": null,
         "formula_notes": "Short % = ShortVolume / TotalVolume * 100 across FINRA Consolidated NMS TRF/ADF reports.",
         "status": "LIVE",
@@ -23,14 +23,6 @@
         "last_attempted_at": null
       },
       "days": [
-        {
-          "date": "2026-11-10",
-          "short_volume": 956729.4,
-          "short_exempt_volume": 7153.0,
-          "total_volume": 2196685.81,
-          "short_pct": 43.55,
-          "market": "B,Q,N"
-        },
         {
           "date": "2026-11-11",
           "short_volume": 1090991.91,
@@ -262,6 +254,14 @@
           "total_volume": 2034122.28,
           "short_pct": 64.63,
           "market": "B,Q,N"
+        },
+        {
+          "date": "2026-12-23",
+          "short_volume": 1110181.37,
+          "short_exempt_volume": 5887.0,
+          "total_volume": 2059144.4,
+          "short_pct": 53.91,
+          "market": "B,Q,N"
         }
       ]
     },
@@ -269,7 +269,7 @@
       "_meta": {
         "source": "FINRA OTC Transparency Weekly ATS Summary",
         "source_url": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-        "fetched_at": "2026-12-23T01:38:57Z",
+        "fetched_at": "2026-12-24T01:45:33Z",
         "filing_accession": null,
         "formula_notes": "ATS_W_SMBL aggregate weekly volume plus ATS_W_SMBL_FIRM MPID venue breakdown for week starting 2026-11-30.",
         "status": "LIVE",
@@ -673,7 +673,7 @@
       "_meta": {
         "source": "SEC CNS Fails-to-Deliver Data",
         "source_url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202611b.zip",
-        "fetched_at": "2026-12-23T01:38:57Z",
+        "fetched_at": "2026-12-24T01:45:34Z",
         "filing_accession": null,
         "formula_notes": "Notional USD = Quantity (Fails) × Settlement Price from SEC half-month CNS ZIP archives.",
         "status": "LIVE",
@@ -866,79 +866,105 @@
     "occ_flex": {
       "_meta": {
         "source": "OCC Daily Equity FLEX Open Interest Report",
-        "source_url": "https://marketdata.theocc.com/flex-reports?reportType=OI&optionType=E&reportDate=20261222",
-        "fetched_at": "2026-12-23T01:38:59Z",
+        "source_url": "https://marketdata.theocc.com/flex-reports?reportType=OI&optionType=E&reportDate=20261223",
+        "fetched_at": "2026-12-24T01:45:36Z",
         "filing_accession": null,
         "formula_notes": "Notional OI USD = Open Interest × OCC Mark Price × 100. Paired C+P contracts with matching expiry, strike & OI are flagged as synthetic combo blocks.",
         "status": "LIVE",
         "stale_reason": null,
         "last_attempted_at": null
       },
-      "report_date": "2026-12-22",
+      "report_date": "2026-12-23",
       "records": [
         {
-          "report_date": "2026-12-22",
+          "report_date": "2026-12-23",
+          "raw_symbol": "2GME",
+          "root_symbol": "GME",
+          "style": "European",
+          "option_type": "C",
+          "expiration": "2027-01-08",
+          "strike": 20.0,
+          "mark_price": 1.5213,
+          "open_interest": 6000,
+          "notional_oi_usd": 912780.0,
+          "paired_combo_id": "SYNTH-01"
+        },
+        {
+          "report_date": "2026-12-23",
+          "raw_symbol": "2GME",
+          "root_symbol": "GME",
+          "style": "European",
+          "option_type": "P",
+          "expiration": "2027-01-08",
+          "strike": 20.0,
+          "mark_price": 0.1812,
+          "open_interest": 6000,
+          "notional_oi_usd": 108720.0,
+          "paired_combo_id": "SYNTH-01"
+        },
+        {
+          "report_date": "2026-12-23",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "C",
           "expiration": "2027-01-15",
           "strike": 25.0,
-          "mark_price": 0.1632,
+          "mark_price": 0.154,
           "open_interest": 15000,
-          "notional_oi_usd": 244800.0,
-          "paired_combo_id": "SYNTH-01"
+          "notional_oi_usd": 231000.0,
+          "paired_combo_id": "SYNTH-02"
         },
         {
-          "report_date": "2026-12-22",
+          "report_date": "2026-12-23",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "P",
           "expiration": "2027-01-15",
           "strike": 25.0,
-          "mark_price": 4.5381,
+          "mark_price": 3.8064,
           "open_interest": 15000,
-          "notional_oi_usd": 6807150.0,
-          "paired_combo_id": "SYNTH-01"
+          "notional_oi_usd": 5709600.0,
+          "paired_combo_id": "SYNTH-02"
         },
         {
-          "report_date": "2026-12-22",
+          "report_date": "2026-12-23",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "C",
           "expiration": "2027-02-19",
           "strike": 25.01,
-          "mark_price": 0.4343,
+          "mark_price": 0.4922,
           "open_interest": 2510,
-          "notional_oi_usd": 109009.3,
-          "paired_combo_id": "SYNTH-02"
+          "notional_oi_usd": 123542.2,
+          "paired_combo_id": "SYNTH-03"
         },
         {
-          "report_date": "2026-12-22",
+          "report_date": "2026-12-23",
           "raw_symbol": "2GME",
           "root_symbol": "GME",
           "style": "European",
           "option_type": "P",
           "expiration": "2027-02-19",
           "strike": 25.01,
-          "mark_price": 4.6568,
+          "mark_price": 4.1056,
           "open_interest": 2510,
-          "notional_oi_usd": 1168856.8,
-          "paired_combo_id": "SYNTH-02"
+          "notional_oi_usd": 1030505.6,
+          "paired_combo_id": "SYNTH-03"
         },
         {
-          "report_date": "2026-12-22",
+          "report_date": "2026-12-23",
           "raw_symbol": "1GME",
           "root_symbol": "GME",
           "style": "American",
           "option_type": "C",
           "expiration": "2028-01-20",
           "strike": 32.0,
-          "mark_price": 1.7764,
+          "mark_price": 1.8534,
           "open_interest": 7750,
-          "notional_oi_usd": 1376710.0,
+          "notional_oi_usd": 1436385.0,
           "paired_combo_id": null
         }
       ]
@@ -947,7 +973,7 @@
       "_meta": {
         "source": "FINRA / Exchange Bi-Monthly Short Interest (via yfinance)",
         "source_url": "https://finance.yahoo.com/quote/GME",
-        "fetched_at": "2026-12-23T01:38:59Z",
+        "fetched_at": "2026-12-24T01:45:36Z",
         "filing_accession": null,
         "formula_notes": "Short % of Float = Shares Short / Public Float; Days to Cover = Shares Short / Avg Volume.",
         "status": "LIVE",
@@ -966,7 +992,7 @@
       "_meta": {
         "source": "SEC Form 13F Institutional & Mutual Fund Holdings (via yfinance)",
         "source_url": "https://finance.yahoo.com/quote/GME/holders",
-        "fetched_at": "2026-12-23T01:38:59Z",
+        "fetched_at": "2026-12-24T01:45:36Z",
         "filing_accession": null,
         "formula_notes": "Top 15 13F institutions and top 15 mutual funds kept strictly separate to prevent parent/fund double counting.",
         "status": "LIVE",
@@ -978,7 +1004,7 @@
           "holder": "Blackrock Inc.",
           "shares": 37203772,
           "pct_held": 7.37,
-          "value_usd": 764165510.0,
+          "value_usd": 796160706.0,
           "pct_change": 1.25,
           "date_reported": "2026-09-30"
         },
@@ -986,7 +1012,7 @@
           "holder": "Vanguard Capital Management LLC",
           "shares": 18279403,
           "pct_held": 3.62,
-          "value_usd": 375458954.0,
+          "value_usd": 391179217.0,
           "pct_change": -0.36,
           "date_reported": "2026-09-30"
         },
@@ -994,7 +1020,7 @@
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 17251744,
           "pct_held": 3.42,
-          "value_usd": 354350837.0,
+          "value_usd": 369187315.0,
           "pct_change": -0.46,
           "date_reported": "2026-09-30"
         },
@@ -1002,7 +1028,7 @@
           "holder": "State Street Corporation",
           "shares": 13140929,
           "pct_held": 2.6,
-          "value_usd": 269914693.0,
+          "value_usd": 281215875.0,
           "pct_change": 0.71,
           "date_reported": "2026-09-30"
         },
@@ -1010,7 +1036,7 @@
           "holder": "Dimensional Fund Advisors LP",
           "shares": 8644930,
           "pct_held": 1.71,
-          "value_usd": 177566870.0,
+          "value_usd": 185001498.0,
           "pct_change": 25.33,
           "date_reported": "2026-09-30"
         },
@@ -1018,7 +1044,7 @@
           "holder": "Geode Capital Management, LLC",
           "shares": 7462697,
           "pct_held": 1.48,
-          "value_usd": 153283803.0,
+          "value_usd": 159701712.0,
           "pct_change": -2.42,
           "date_reported": "2026-09-30"
         },
@@ -1026,7 +1052,7 @@
           "holder": "Morgan Stanley",
           "shares": 6337563,
           "pct_held": 1.26,
-          "value_usd": 130173549.0,
+          "value_usd": 135623845.0,
           "pct_change": 264.53,
           "date_reported": "2026-09-30"
         },
@@ -1034,7 +1060,7 @@
           "holder": "NORGES BANK",
           "shares": 5201045,
           "pct_held": 1.03,
-          "value_usd": 106829469.0,
+          "value_usd": 111302361.0,
           "pct_change": 30.19,
           "date_reported": "2026-06-30"
         },
@@ -1042,7 +1068,7 @@
           "holder": "Charles Schwab Investment Management, Inc.",
           "shares": 4149117,
           "pct_held": 0.82,
-          "value_usd": 85222866.0,
+          "value_usd": 88791102.0,
           "pct_change": 11.61,
           "date_reported": "2026-09-30"
         },
@@ -1050,7 +1076,7 @@
           "holder": "Jane Street Group, LLC",
           "shares": 3836599,
           "pct_held": 0.76,
-          "value_usd": 78803746.0,
+          "value_usd": 82103217.0,
           "pct_change": 13001.35,
           "date_reported": "2026-09-30"
         }
@@ -1060,7 +1086,7 @@
           "holder": "iShares Trust-iShares Core S&P Mid-Cap ETF",
           "shares": 14677446,
           "pct_held": 2.91,
-          "value_usd": 301474754.0,
+          "value_usd": 314097338.0,
           "pct_change": 0.88,
           "date_reported": "2026-10-31"
         },
@@ -1068,7 +1094,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
           "shares": 12875303,
           "pct_held": 2.55,
-          "value_usd": 264458735.0,
+          "value_usd": 275531479.0,
           "pct_change": 0.45,
           "date_reported": "2026-09-30"
         },
@@ -1076,7 +1102,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Small-Cap Index Fund",
           "shares": 9084499,
           "pct_held": 1.8,
-          "value_usd": 186595617.0,
+          "value_usd": 194408275.0,
           "pct_change": -1.94,
           "date_reported": "2026-09-30"
         },
@@ -1084,7 +1110,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Small-Cap Value Index Fund",
           "shares": 5910170,
           "pct_held": 1.17,
-          "value_usd": 121394897.0,
+          "value_usd": 126477635.0,
           "pct_change": 0.74,
           "date_reported": "2026-09-30"
         },
@@ -1092,7 +1118,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Extended Market Index Fund",
           "shares": 4598332,
           "pct_held": 0.91,
-          "value_usd": 94449743.0,
+          "value_usd": 98404303.0,
           "pct_change": -2.81,
           "date_reported": "2026-09-30"
         },
@@ -1100,7 +1126,7 @@
           "holder": "SPDR S&P MIDCAP 400 ETF TRT-State Street SPDR S&P Mid Cap 400 ETF TRT",
           "shares": 3054773,
           "pct_held": 0.61,
-          "value_usd": 62745040.0,
+          "value_usd": 65372141.0,
           "pct_change": 1.18,
           "date_reported": "2026-10-31"
         },
@@ -1108,7 +1134,7 @@
           "holder": "SPDR SERIES TRUST-State Street SPDR Portfolio S&P 400 Mid Cap ETF",
           "shares": 2225265,
           "pct_held": 0.44,
-          "value_usd": 45706945.0,
+          "value_usd": 47620670.0,
           "pct_change": 3.08,
           "date_reported": "2026-10-31"
         },
@@ -1116,7 +1142,7 @@
           "holder": "iShares Trust-iShares S&P Mid-Cap 400 Value ETF",
           "shares": 2082483,
           "pct_held": 0.41,
-          "value_usd": 42774202.0,
+          "value_usd": 44565135.0,
           "pct_change": -1.11,
           "date_reported": "2026-10-31"
         },
@@ -1124,7 +1150,7 @@
           "holder": "Fidelity Concord Street Trust-Fidelity Extended Market Index Fund",
           "shares": 1830447,
           "pct_held": 0.36,
-          "value_usd": 37597383.0,
+          "value_usd": 39171565.0,
           "pct_change": -2.61,
           "date_reported": "2026-10-31"
         },
@@ -1132,7 +1158,7 @@
           "holder": "iShares Trust-iShares Russell Mid-Cap ETF",
           "shares": 1731623,
           "pct_held": 0.34,
-          "value_usd": 35567538.0,
+          "value_usd": 37056731.0,
           "pct_change": 2.45,
           "date_reported": "2026-10-31"
         }
