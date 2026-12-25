@@ -2,7 +2,7 @@
   "_meta": {
     "source": "FINRA RegSHO + FINRA Weekly ATS + SEC FTD + OCC FLEX + 13F Holders",
     "source_url": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-    "fetched_at": "2026-12-24T01:45:52Z",
+    "fetched_at": "2026-12-25T01:39:53Z",
     "filing_accession": null,
     "formula_notes": null,
     "status": "LIVE",
@@ -14,8 +14,8 @@
     "short_volume": {
       "_meta": {
         "source": "FINRA RegSHO Daily Short Sale Volume (CNMS)",
-        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261223.txt",
-        "fetched_at": "2026-12-24T01:45:48Z",
+        "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261224.txt",
+        "fetched_at": "2026-12-25T01:39:50Z",
         "filing_accession": null,
         "formula_notes": "Short % = ShortVolume / TotalVolume * 100 across FINRA Consolidated NMS TRF/ADF reports.",
         "status": "LIVE",
@@ -23,14 +23,6 @@
         "last_attempted_at": null
       },
       "days": [
-        {
-          "date": "2026-11-11",
-          "short_volume": 6546125.54,
-          "short_exempt_volume": 47432.0,
-          "total_volume": 12171362.37,
-          "short_pct": 53.78,
-          "market": "B,Q,N"
-        },
         {
           "date": "2026-11-12",
           "short_volume": 5399027.9,
@@ -262,6 +254,14 @@
           "total_volume": 7022864.99,
           "short_pct": 42.28,
           "market": "B,Q,N"
+        },
+        {
+          "date": "2026-12-24",
+          "short_volume": 3206035.32,
+          "short_exempt_volume": 12224.0,
+          "total_volume": 5575382.56,
+          "short_pct": 57.5,
+          "market": "B,Q,N"
         }
       ]
     },
@@ -269,7 +269,7 @@
       "_meta": {
         "source": "FINRA OTC Transparency Weekly ATS Summary",
         "source_url": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-        "fetched_at": "2026-12-24T01:45:49Z",
+        "fetched_at": "2026-12-25T01:39:51Z",
         "filing_accession": null,
         "formula_notes": "ATS_W_SMBL aggregate weekly volume plus ATS_W_SMBL_FIRM MPID venue breakdown for week starting 2026-11-30.",
         "status": "LIVE",
@@ -681,7 +681,7 @@
       "_meta": {
         "source": "SEC CNS Fails-to-Deliver Data",
         "source_url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202611b.zip",
-        "fetched_at": "2026-12-24T01:45:50Z",
+        "fetched_at": "2026-12-25T01:39:52Z",
         "filing_accession": null,
         "formula_notes": "Notional USD = Quantity (Fails) × Settlement Price from SEC half-month CNS ZIP archives.",
         "status": "LIVE",
@@ -947,7 +947,7 @@
       "_meta": {
         "source": "OCC Daily Equity FLEX Open Interest Report",
         "source_url": "https://marketdata.theocc.com/flex-reports?reportType=OI&optionType=E&reportDate=20261223",
-        "fetched_at": "2026-12-24T01:45:52Z",
+        "fetched_at": "2026-12-25T01:39:53Z",
         "filing_accession": null,
         "formula_notes": "Notional OI USD = Open Interest × OCC Mark Price × 100. Paired C+P contracts with matching expiry, strike & OI are flagged as synthetic combo blocks.",
         "status": "LIVE",
@@ -4485,7 +4485,7 @@
       "_meta": {
         "source": "FINRA / Exchange Bi-Monthly Short Interest (via yfinance)",
         "source_url": "https://finance.yahoo.com/quote/AAPL",
-        "fetched_at": "2026-12-24T01:45:52Z",
+        "fetched_at": "2026-12-25T01:39:53Z",
         "filing_accession": null,
         "formula_notes": "Short % of Float = Shares Short / Public Float; Days to Cover = Shares Short / Avg Volume.",
         "status": "LIVE",
@@ -4504,7 +4504,7 @@
       "_meta": {
         "source": "SEC Form 13F Institutional & Mutual Fund Holdings (via yfinance)",
         "source_url": "https://finance.yahoo.com/quote/AAPL/holders",
-        "fetched_at": "2026-12-24T01:45:52Z",
+        "fetched_at": "2026-12-25T01:39:53Z",
         "filing_accession": null,
         "formula_notes": "Top 15 13F institutions and top 15 mutual funds kept strictly separate to prevent parent/fund double counting.",
         "status": "LIVE",
@@ -4516,7 +4516,7 @@
           "holder": "Blackrock Inc.",
           "shares": 1157077341,
           "pct_held": 7.96,
-          "value_usd": 396217985403.0,
+          "value_usd": 399966940000.0,
           "pct_change": -0.51,
           "date_reported": "2026-09-30"
         },
@@ -4524,7 +4524,7 @@
           "holder": "Vanguard Capital Management LLC",
           "shares": 955227784,
           "pct_held": 6.57,
-          "value_usd": 327098643078.0,
+          "value_usd": 330193600921.0,
           "pct_change": -0.4,
           "date_reported": "2026-09-30"
         },
@@ -4532,7 +4532,7 @@
           "holder": "State Street Corporation",
           "shares": 622507478,
           "pct_held": 4.28,
-          "value_usd": 213165231132.0,
+          "value_usd": 215182168279.0,
           "pct_change": 1.2,
           "date_reported": "2026-09-30"
         },
@@ -4540,7 +4540,7 @@
           "holder": "Geode Capital Management, LLC",
           "shares": 375209568,
           "pct_held": 2.58,
-          "value_usd": 128483009622.0,
+          "value_usd": 129698696408.0,
           "pct_change": 1.04,
           "date_reported": "2026-09-30"
         },
@@ -4548,7 +4548,7 @@
           "holder": "FMR, LLC",
           "shares": 369988793,
           "pct_held": 2.55,
-          "value_usd": 126695259677.0,
+          "value_usd": 127894031044.0,
           "pct_change": 13.72,
           "date_reported": "2026-09-30"
         },
@@ -4556,7 +4556,7 @@
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 330033504,
           "pct_held": 2.27,
-          "value_usd": 113013370357.0,
+          "value_usd": 114082685759.0,
           "pct_change": -1.22,
           "date_reported": "2026-09-30"
         },
@@ -4564,7 +4564,7 @@
           "holder": "Morgan Stanley",
           "shares": 243948772,
           "pct_held": 1.68,
-          "value_usd": 83535376209.0,
+          "value_usd": 84325775292.0,
           "pct_change": 0.55,
           "date_reported": "2026-09-30"
         },
@@ -4572,7 +4572,7 @@
           "holder": "Berkshire Hathaway, Inc",
           "shares": 227917808,
           "pct_held": 1.57,
-          "value_usd": 78045893324.0,
+          "value_usd": 78784351751.0,
           "pct_change": 0.0,
           "date_reported": "2026-09-30"
         },
@@ -4580,7 +4580,7 @@
           "holder": "JPMORGAN CHASE & CO",
           "shares": 224700949,
           "pct_held": 1.55,
-          "value_usd": 76944344320.0,
+          "value_usd": 77672380058.0,
           "pct_change": -1.78,
           "date_reported": "2026-09-30"
         },
@@ -4588,7 +4588,7 @@
           "holder": "Invesco Ltd.",
           "shares": 191944515,
           "pct_held": 1.32,
-          "value_usd": 65727558865.0,
+          "value_usd": 66349463077.0,
           "pct_change": 2.12,
           "date_reported": "2026-09-30"
         }
@@ -4598,7 +4598,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund",
           "shares": 463159054,
           "pct_held": 3.19,
-          "value_usd": 158599551468.0,
+          "value_usd": 160100196415.0,
           "pct_change": -0.67,
           "date_reported": "2026-09-30"
         },
@@ -4606,7 +4606,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard 500 Index Fund",
           "shares": 382781423,
           "pct_held": 2.63,
-          "value_usd": 131075839874.0,
+          "value_usd": 132316059628.0,
           "pct_change": 0.57,
           "date_reported": "2026-09-30"
         },
@@ -4614,7 +4614,7 @@
           "holder": "iShares Trust-iShares Core S&P 500 ETF",
           "shares": 194606073,
           "pct_held": 1.34,
-          "value_usd": 66638956152.0,
+          "value_usd": 67269483867.0,
           "pct_change": -0.09,
           "date_reported": "2026-10-31"
         },
@@ -4622,7 +4622,7 @@
           "holder": "Fidelity Concord Street Trust-Fidelity 500 Index Fund",
           "shares": 190056528,
           "pct_held": 1.31,
-          "value_usd": 65081055491.0,
+          "value_usd": 65696842585.0,
           "pct_change": 0.21,
           "date_reported": "2026-10-31"
         },
@@ -4630,7 +4630,7 @@
           "holder": "SPDR S&P 500 ETF TRUST-State Street SPDR S&P 500 ETF Trust",
           "shares": 179157845,
           "pct_held": 1.23,
-          "value_usd": 61349019551.0,
+          "value_usd": 61929494686.0,
           "pct_change": 0.05,
           "date_reported": "2026-10-31"
         },
@@ -4638,7 +4638,7 @@
           "holder": "VANGUARD INDEX FUNDS-Vanguard Growth Index Fund",
           "shares": 147198592,
           "pct_held": 1.01,
-          "value_usd": 50405212780.0,
+          "value_usd": 50882139273.0,
           "pct_change": -3.77,
           "date_reported": "2026-09-30"
         },
@@ -4646,7 +4646,7 @@
           "holder": "Invesco QQQ Trust, Series 1",
           "shares": 109972726,
           "pct_held": 0.76,
-          "value_usd": 37657959758.0,
+          "value_usd": 38014273673.0,
           "pct_change": -0.41,
           "date_reported": "2026-10-31"
         },
@@ -4654,7 +4654,7 @@
           "holder": "VANGUARD WORLD FUND-Vanguard Information Technology Index Fund",
           "shares": 85247769,
           "pct_held": 0.59,
-          "value_usd": 29191392914.0,
+          "value_usd": 29467597454.0,
           "pct_change": 6.29,
           "date_reported": "2026-08-31"
         },
@@ -4662,7 +4662,7 @@
           "holder": "VANGUARD INSTITUTIONAL INDEX FUNDS-Vanguard Institutional Index Fund",
           "shares": 77197453,
           "pct_held": 0.53,
-          "value_usd": 26434723265.0,
+          "value_usd": 26684844615.0,
           "pct_change": -3.18,
           "date_reported": "2026-09-30"
         },
@@ -4670,7 +4670,7 @@
           "holder": "SELECT SECTOR SPDR TRT-State Street Technology Select Sector SPDR ETF",
           "shares": 52694955,
           "pct_held": 0.36,
-          "value_usd": 18044333054.0,
+          "value_usd": 18215065802.0,
           "pct_change": 1.31,
           "date_reported": "2026-10-31"
         }

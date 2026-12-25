@@ -2,7 +2,7 @@
   "_meta": {
     "source": "yfinance Equities + Coinbase Spot + FRED US Treasury",
     "source_url": "https://finance.yahoo.com/quote/NVDA",
-    "fetched_at": "2026-12-24T01:46:13Z",
+    "fetched_at": "2026-12-25T01:40:10Z",
     "filing_accession": null,
     "formula_notes": "Daily OHLCV unadjusted; Risk-free rate sourced from FRED DGS3MO CSV.",
     "status": "LIVE",
@@ -12,31 +12,23 @@
   "data": {
     "ticker": "NVDA",
     "quote": {
-      "price": 140.81,
-      "previous_close": 135.9,
-      "change": 4.91,
-      "change_pct": 3.61,
-      "open": 133.91,
-      "day_high": 141.15,
-      "day_low": 133.6065,
-      "volume": 196558036,
-      "avg_volume": 230298619,
-      "market_cap": 3379440000000.0,
+      "price": 141.83,
+      "previous_close": 140.88,
+      "change": 0.95,
+      "change_pct": 0.67,
+      "open": 140.03,
+      "day_high": 143.5684,
+      "day_low": 139.885,
+      "volume": 116821516,
+      "avg_volume": 232248526,
+      "market_cap": 3403920000000.0005,
       "fifty_two_week_high": 243.3699951171875,
       "fifty_two_week_low": 118.25,
-      "dividend_yield": 0.003693,
+      "dividend_yield": 0.003666,
       "currency": "USD",
       "market_state": "POSTPOST"
     },
     "history": [
-      {
-        "time": "2024-12-24",
-        "open": 140.0,
-        "high": 141.9,
-        "low": 138.65,
-        "close": 140.22,
-        "volume": 105157000
-      },
       {
         "time": "2024-12-26",
         "open": 139.7,
@@ -4028,14 +4020,18 @@
         "low": 133.89,
         "close": 134.93,
         "volume": 206874000
+      },
+      {
+        "time": "2026-12-23",
+        "open": 133.91,
+        "high": 141.33,
+        "low": 133.61,
+        "close": 140.81,
+        "volume": 200314100
       }
     ],
     "benchmark_symbol": "SPY",
     "benchmark_history": [
-      {
-        "time": "2024-12-24",
-        "close": 601.3
-      },
       {
         "time": "2024-12-26",
         "close": 601.34
@@ -6031,6 +6027,10 @@
       {
         "time": "2026-12-22",
         "close": 728.7
+      },
+      {
+        "time": "2026-12-23",
+        "close": 734.44
       }
     ],
     "earnings_history": [
