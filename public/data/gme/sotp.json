@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Derived SOTP Engine (SEC XBRL + Live Market Quotes)",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326380.json",
-    "fetched_at": "2026-12-25T01:39:31Z",
+    "fetched_at": "2026-12-26T01:32:46Z",
     "filing_accession": "0001326380-26-000075",
     "formula_notes": "SOTP Floor = (Cash + Marketable Sec + Live MTM Assets + OpCo EV - Debt) / Shares Outstanding.",
     "status": "LIVE",
@@ -26,22 +26,22 @@
     "opco_default_multiple": 6.0,
     "opco_min_multiple": 0.0,
     "opco_max_multiple": 15.0,
-    "gross_assets_mtm_usd": 12956155464.22,
+    "gross_assets_mtm_usd": 12959004260.62,
     "gross_assets_carrying_usd": 14019900000.0,
     "total_debt_par_usd": 4200000000.0,
     "total_debt_adjusted_par_usd": 2800000000.0,
     "total_debt_carrying_usd": 4167800000.0,
     "total_debt_adjusted_usd": 2778200000.0,
-    "net_equity_mtm_usd": 10156155464.22,
+    "net_equity_mtm_usd": 10159004260.62,
     "net_equity_carrying_usd": 11241700000.0,
     "sotp_floor_mtm": 20.12,
     "sotp_floor_carrying": 22.27,
     "sotp_floor_post_exchange": 20.12,
     "sotp_floor_pro_forma_par": 20.12,
     "sotp_floor_pro_forma_carrying": 20.16,
-    "sotp_floor_reported_par": 18.05,
+    "sotp_floor_reported_par": 18.06,
     "sotp_floor_if_converted": 20.12,
-    "margin_of_safety_pct": -9.47,
+    "margin_of_safety_pct": -9.44,
     "components": [
       {
         "id": "cash",
@@ -97,10 +97,10 @@
         "category": "crypto",
         "units": 4710.0,
         "unit_label": "BTC",
-        "live_price": 49398.54,
-        "mtm_value_usd": 232667123.4,
+        "live_price": 50003.38,
+        "mtm_value_usd": 235515919.8,
         "carrying_value_usd": 294100000.0,
-        "mtm_per_share": 0.4608,
+        "mtm_per_share": 0.4665,
         "carrying_per_share": 0.5825,
         "xbrl_tag": null,
         "filing_accession": "0001326380-26-000055",
@@ -215,7 +215,7 @@
       {
         "source": "Bitcoin Treasury Reserve (4,710 BTC)",
         "target": "Gross SOTP Enterprise Value",
-        "value": 232.7
+        "value": 235.5
       },
       {
         "source": "Core Retail & Collectibles OpCo",
@@ -230,7 +230,7 @@
       {
         "source": "Gross SOTP Enterprise Value",
         "target": "Implied SOTP Equity Floor",
-        "value": 10156.2
+        "value": 10159.0
       }
     ],
     "sensitivity_grid": {
@@ -244,47 +244,47 @@
         123.18
       ],
       "col_values": [
-        37048.9,
-        43223.72,
-        49398.54,
-        55573.36,
-        61748.18
+        37502.53,
+        43752.96,
+        50003.38,
+        56253.8,
+        62504.22
       ],
       "matrix": [
         [
-          17.88,
-          17.94,
+          17.89,
+          17.95,
           18.0,
           18.06,
-          18.11
+          18.12
         ],
         [
-          18.94,
+          18.95,
           19.0,
           19.06,
-          19.11,
-          19.17
+          19.12,
+          19.18
         ],
         [
           20.0,
           20.06,
           20.12,
-          20.17,
-          20.23
+          20.18,
+          20.24
         ],
         [
           21.06,
           21.12,
-          21.17,
-          21.23,
-          21.29
+          21.18,
+          21.24,
+          21.3
         ],
         [
           22.12,
           22.18,
-          22.23,
-          22.29,
-          22.35
+          22.24,
+          22.3,
+          22.36
         ]
       ]
     },
@@ -310,7 +310,7 @@
       {
         "id": "cash_investments_pct_mcap",
         "label": "Gross Cash & Investments / Market Cap",
-        "value": 83.27,
+        "value": 83.3,
         "benchmark_range": "10% - 25% (Retail Peer Median)",
         "naics_reference": "Holding-Co / Treasury Coverage",
         "format": "percent",
@@ -319,7 +319,7 @@
       {
         "id": "net_floor_coverage",
         "label": "SOTP Floor / Spot Price",
-        "value": 90.53,
+        "value": 90.56,
         "benchmark_range": "75% - 105% Downside Floor",
         "naics_reference": "Balance Sheet Support",
         "format": "percent",

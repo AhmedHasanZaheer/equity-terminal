@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Terminal Registry Builder",
     "source_url": "config/tickers/",
-    "fetched_at": "2026-12-25T01:40:20Z",
+    "fetched_at": "2026-12-26T01:33:41Z",
     "filing_accession": null,
     "formula_notes": null,
     "status": "LIVE",
@@ -22,14 +22,14 @@
       "spot_price": 22.22,
       "change_pct": 4.12,
       "sotp_floor_mtm": 20.12,
-      "margin_of_safety_pct": -9.47,
-      "net_gex_total_usd": 21370447.27,
-      "front_atm_iv": 41.21,
+      "margin_of_safety_pct": -9.44,
+      "net_gex_total_usd": 21351417.29,
+      "front_atm_iv": 44.39,
       "finra_short_vol_pct": 63.47,
-      "short_pct_float": 9.35,
+      "short_pct_float": 9.73,
       "next_earnings_date": "2026-12-08",
       "overall_status": "LIVE",
-      "last_updated": "2026-12-25T01:39:41Z"
+      "last_updated": "2026-12-26T01:32:57Z"
     },
     {
       "ticker": "AAPL",
@@ -43,13 +43,13 @@
       "change_pct": 0.9,
       "sotp_floor_mtm": 308.46,
       "margin_of_safety_pct": -10.76,
-      "net_gex_total_usd": 939958417.58,
-      "front_atm_iv": 10.62,
+      "net_gex_total_usd": 936065570.08,
+      "front_atm_iv": 12.26,
       "finra_short_vol_pct": 57.5,
       "short_pct_float": 1.14,
       "next_earnings_date": "2027-01-28",
       "overall_status": "LIVE",
-      "last_updated": "2026-12-25T01:39:53Z"
+      "last_updated": "2026-12-26T01:33:12Z"
     },
     {
       "ticker": "MSTR",
@@ -61,15 +61,15 @@
       "default_flagship": false,
       "spot_price": 65.9,
       "change_pct": 7.5,
-      "sotp_floor_mtm": 68.19,
-      "margin_of_safety_pct": 3.48,
-      "net_gex_total_usd": -653583.77,
-      "front_atm_iv": 78.39,
+      "sotp_floor_mtm": 69.66,
+      "margin_of_safety_pct": 5.7,
+      "net_gex_total_usd": -610056.07,
+      "front_atm_iv": 84.67,
       "finra_short_vol_pct": 24.81,
       "short_pct_float": 7.5,
       "next_earnings_date": "2027-02-04",
       "overall_status": "LIVE",
-      "last_updated": "2026-12-25T01:40:07Z"
+      "last_updated": "2026-12-26T01:33:26Z"
     },
     {
       "ticker": "NVDA",
@@ -83,13 +83,13 @@
       "change_pct": 0.67,
       "sotp_floor_mtm": 240.46,
       "margin_of_safety_pct": 69.54,
-      "net_gex_total_usd": 192252782.19,
-      "front_atm_iv": 25.78,
+      "net_gex_total_usd": 192552320.16,
+      "front_atm_iv": 29.79,
       "finra_short_vol_pct": 35.34,
       "short_pct_float": 1.44,
       "next_earnings_date": "2027-02-24",
       "overall_status": "LIVE",
-      "last_updated": "2026-12-25T01:40:20Z"
+      "last_updated": "2026-12-26T01:33:41Z"
     }
   ]
 }

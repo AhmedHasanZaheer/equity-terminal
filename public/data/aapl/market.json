@@ -2,7 +2,7 @@
   "_meta": {
     "source": "yfinance Equities + Coinbase Spot + FRED US Treasury",
     "source_url": "https://finance.yahoo.com/quote/AAPL",
-    "fetched_at": "2026-12-25T01:39:43Z",
+    "fetched_at": "2026-12-26T01:33:00Z",
     "filing_accession": null,
     "formula_notes": "Daily OHLCV unadjusted; Risk-free rate sourced from FRED DGS3MO CSV.",
     "status": "LIVE",
@@ -16,17 +16,17 @@
       "previous_close": 342.59,
       "change": 3.08,
       "change_pct": 0.9,
-      "open": 343.62,
+      "open": 343.58,
       "day_high": 345.83,
-      "day_low": 342.6005,
-      "volume": 12929927,
-      "avg_volume": 44443244,
-      "market_cap": 5023339351940.0,
+      "day_low": 342.6,
+      "volume": 12929900,
+      "avg_volume": 44173139,
+      "market_cap": 5023339547074.279,
       "fifty_two_week_high": 360.8299865722656,
       "fifty_two_week_low": 243.4199981689453,
       "dividend_yield": 0.003067,
       "currency": "USD",
-      "market_state": "POSTPOST"
+      "market_state": "CLOSED"
     },
     "history": [
       {
@@ -4028,6 +4028,14 @@
         "low": 340.38,
         "close": 342.43,
         "volume": 24436300
+      },
+      {
+        "time": "2026-12-24",
+        "open": 343.58,
+        "high": 345.83,
+        "low": 342.6,
+        "close": 345.67,
+        "volume": 12929900
       }
     ],
     "benchmark_symbol": "SPY",
@@ -6031,6 +6039,10 @@
       {
         "time": "2026-12-23",
         "close": 734.44
+      },
+      {
+        "time": "2026-12-24",
+        "close": 740.23
       }
     ],
     "earnings_history": [

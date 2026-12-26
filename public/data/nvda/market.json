@@ -2,7 +2,7 @@
   "_meta": {
     "source": "yfinance Equities + Coinbase Spot + FRED US Treasury",
     "source_url": "https://finance.yahoo.com/quote/NVDA",
-    "fetched_at": "2026-12-25T01:40:10Z",
+    "fetched_at": "2026-12-26T01:33:28Z",
     "filing_accession": null,
     "formula_notes": "Daily OHLCV unadjusted; Risk-free rate sourced from FRED DGS3MO CSV.",
     "status": "LIVE",
@@ -16,17 +16,17 @@
       "previous_close": 140.88,
       "change": 0.95,
       "change_pct": 0.67,
-      "open": 140.03,
-      "day_high": 143.5684,
-      "day_low": 139.885,
-      "volume": 116821516,
-      "avg_volume": 232248526,
-      "market_cap": 3403920000000.0005,
+      "open": 140.02,
+      "day_high": 143.57,
+      "day_low": 139.88,
+      "volume": 116821500,
+      "avg_volume": 232675095,
+      "market_cap": 3403920043945.3125,
       "fifty_two_week_high": 243.3699951171875,
       "fifty_two_week_low": 118.25,
       "dividend_yield": 0.003666,
       "currency": "USD",
-      "market_state": "POSTPOST"
+      "market_state": "CLOSED"
     },
     "history": [
       {
@@ -4028,6 +4028,14 @@
         "low": 133.61,
         "close": 140.81,
         "volume": 200314100
+      },
+      {
+        "time": "2026-12-24",
+        "open": 140.02,
+        "high": 143.57,
+        "low": 139.88,
+        "close": 141.83,
+        "volume": 116821500
       }
     ],
     "benchmark_symbol": "SPY",
@@ -6031,6 +6039,10 @@
       {
         "time": "2026-12-23",
         "close": 734.44
+      },
+      {
+        "time": "2026-12-24",
+        "close": 740.23
       }
     ],
     "earnings_history": [

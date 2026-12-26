@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AAPL&region=US&lang=en-US",
-    "fetched_at": "2026-12-25T01:39:53Z",
+    "fetched_at": "2026-12-26T01:33:12Z",
     "filing_accession": "0001140361-26-049485",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,7 +11,97 @@
   },
   "data": [
     {
-      "id": "rss-4-39913",
+      "id": "rss-0-86469",
+      "published_at": "2026-12-25T21:48:35Z",
+      "title": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-42124",
+      "published_at": "2026-12-25T21:02:45Z",
+      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-10-65206",
+      "published_at": "2026-12-25T18:03:01Z",
+      "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/25/the-best-4-stocks-to-own-for-2027-that-aren-t-nvidia/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-11-78421",
+      "published_at": "2026-12-25T14:34:01Z",
+      "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-17-44884",
+      "published_at": "2026-12-25T12:37:48Z",
+      "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-95213",
+      "published_at": "2026-12-25T12:07:05Z",
+      "title": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-35833",
+      "published_at": "2026-12-25T12:06:18Z",
+      "title": "Apple Could “Become the Kings of Local AI,” Says Hugging Face’s CEO. That’s Why It Can Skip the Capex Race",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/apple-could-become-the-kings-of-local-ai-says-hugging-faces-ceo-thats-why-it-can-skip-the-capex-race?ref=yahoofinance&tlnk=yf-261225-mjhcp799&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-61054",
+      "published_at": "2026-12-25T11:11:01Z",
+      "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-23185",
+      "published_at": "2026-12-25T10:02:50Z",
+      "title": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-12-92779",
+      "published_at": "2026-12-25T09:30:02Z",
+      "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-50498",
       "published_at": "2026-12-24T21:57:02Z",
       "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
       "tag": "News",
@@ -20,7 +110,7 @@
       "summary": null
     },
     {
-      "id": "rss-5-18140",
+      "id": "rss-6-83601",
       "published_at": "2026-12-24T21:20:02Z",
       "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
       "tag": "News",
@@ -29,7 +119,7 @@
       "summary": null
     },
     {
-      "id": "rss-11-6099",
+      "id": "rss-13-78085",
       "published_at": "2026-12-24T21:20:02Z",
       "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
       "tag": "News",
@@ -38,7 +128,7 @@
       "summary": null
     },
     {
-      "id": "rss-6-395",
+      "id": "rss-7-44023",
       "published_at": "2026-12-24T21:10:23Z",
       "title": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
       "tag": "News",
@@ -47,7 +137,7 @@
       "summary": null
     },
     {
-      "id": "rss-7-18589",
+      "id": "rss-8-65107",
       "published_at": "2026-12-24T20:04:46Z",
       "title": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
       "tag": "News",
@@ -56,7 +146,7 @@
       "summary": null
     },
     {
-      "id": "rss-12-18269",
+      "id": "rss-14-79846",
       "published_at": "2026-12-24T18:35:40Z",
       "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
       "tag": "News",
@@ -65,7 +155,7 @@
       "summary": null
     },
     {
-      "id": "rss-16-11403",
+      "id": "rss-18-10228",
       "published_at": "2026-12-24T18:32:00Z",
       "title": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?",
       "tag": "News",
@@ -74,7 +164,7 @@
       "summary": null
     },
     {
-      "id": "rss-0-86513",
+      "id": "rss-9-44999",
       "published_at": "2026-12-24T18:24:43Z",
       "title": "Apple reclaims title as most valuable company, re-approaches $5T",
       "tag": "News",
@@ -83,7 +173,7 @@
       "summary": null
     },
     {
-      "id": "rss-17-29154",
+      "id": "rss-19-23268",
       "published_at": "2026-12-24T17:38:44Z",
       "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
       "tag": "News",
@@ -92,102 +182,12 @@
       "summary": null
     },
     {
-      "id": "rss-13-14148",
+      "id": "rss-15-81140",
       "published_at": "2026-12-24T17:38:28Z",
       "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-8-76126",
-      "published_at": "2026-12-24T17:28:07Z",
-      "title": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
-      "tag": "Earnings",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-keeps-400-apple-172807310.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-91190",
-      "published_at": "2026-12-24T17:06:00Z",
-      "title": "Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.cryptoprowl.com/releases/russias-sberbank-launches-bitcoin-ether-trading-in-banking-app-8536?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-9-43773",
-      "published_at": "2026-12-24T16:45:05Z",
-      "title": "How Long Has The KOMP ETF Taken To Recover?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.trefis.com/stock/komp/articles/638374/how-long-has-state-street-s-komp-etf-taken-to-recover/2026-12-24?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-18-17129",
-      "published_at": "2026-12-24T15:53:41Z",
-      "title": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/24/michael-burry-ditched-his-nvidia-calls-and-bought-broadcom/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-10-73028",
-      "published_at": "2026-12-24T15:37:29Z",
-      "title": "Nvidia Made $94 Billion More Than Apple and Is Worth $1.6 Trillion Less",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/24/nvidia-made-94-billion-more-than-apple-and-is-worth-1-6-trillion-less/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-1-98277",
-      "published_at": "2026-12-24T15:07:21Z",
-      "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-2-61232",
-      "published_at": "2026-12-24T14:57:02Z",
-      "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-3-82038",
-      "published_at": "2026-12-24T14:45:00Z",
-      "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
-      "tag": "Earnings",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-19-49197",
-      "published_at": "2026-12-24T14:39:53Z",
-      "title": "Wow, it's the Dow back above 50K — what investors should glean from this rally",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/video/wow-its-the-dow-back-above-50k--what-investors-should-glean-from-this-rally-143953135.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-15-59099",
-      "published_at": "2026-12-24T14:30:30Z",
-      "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.trefis.com/stock/qcom/articles/638283/should-qualcomm-stock-holders-sell-over-a-halved-number/2026-12-24?.tsrc=rss",
       "summary": null
     },
     {

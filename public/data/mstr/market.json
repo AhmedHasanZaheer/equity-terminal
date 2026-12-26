@@ -2,7 +2,7 @@
   "_meta": {
     "source": "yfinance Equities + Coinbase Spot + FRED US Treasury",
     "source_url": "https://finance.yahoo.com/quote/MSTR",
-    "fetched_at": "2026-12-25T01:39:56Z",
+    "fetched_at": "2026-12-26T01:33:14Z",
     "filing_accession": null,
     "formula_notes": "Daily OHLCV unadjusted; Risk-free rate sourced from FRED DGS3MO CSV.",
     "status": "LIVE",
@@ -16,17 +16,17 @@
       "previous_close": 61.3,
       "change": 4.6,
       "change_pct": 7.5,
-      "open": 63.835,
-      "day_high": 66.325,
+      "open": 63.86,
+      "day_high": 66.33,
       "day_low": 62.51,
-      "volume": 34265664,
-      "avg_volume": 25491352,
-      "market_cap": 28708196445.7,
+      "volume": 34265700,
+      "avg_volume": 25741139,
+      "market_cap": 28708197110.422783,
       "fifty_two_week_high": 197.0,
       "fifty_two_week_low": 51.650001525878906,
       "dividend_yield": 0.0,
       "currency": "USD",
-      "market_state": "POSTPOST"
+      "market_state": "CLOSED"
     },
     "history": [
       {
@@ -4028,6 +4028,14 @@
         "low": 58.44,
         "close": 61.41,
         "volume": 29312300
+      },
+      {
+        "time": "2026-12-24",
+        "open": 63.86,
+        "high": 66.33,
+        "low": 62.51,
+        "close": 65.9,
+        "volume": 34265700
       }
     ],
     "benchmark_symbol": "SPY",
@@ -6031,6 +6039,10 @@
       {
         "time": "2026-12-23",
         "close": 734.44
+      },
+      {
+        "time": "2026-12-24",
+        "close": 740.23
       }
     ],
     "earnings_history": [
@@ -6069,12 +6081,12 @@
         "label": "Bitcoin Treasury Reserve (851,305 BTC)",
         "asset_type": "crypto",
         "quote_symbol": "BTC-USD",
-        "price": 49393.3,
+        "price": 50015.36,
         "previous_close": null,
         "change_pct": null,
         "source": "Coinbase Public Spot API",
         "source_url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
-        "fetched_at": "2026-12-25T01:39:56Z"
+        "fetched_at": "2026-12-26T01:33:14Z"
       }
     },
     "risk_free_rate": {
