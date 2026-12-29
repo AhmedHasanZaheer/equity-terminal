@@ -2,7 +2,7 @@
   "_meta": {
     "source": "SEC EDGAR Submissions, XBRL CompanyFacts & Form 4 XML",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
-    "fetched_at": "2026-12-26T01:33:28Z",
+    "fetched_at": "2026-12-29T03:57:18Z",
     "filing_accession": "0001045810-26-000101",
     "formula_notes": "Quarterly duration facts filtered to 65-110 day windows; Q4 derived from 10-K annual minus Q1-Q3; Form 4 XML parsed directly from EDGAR archives.",
     "status": "LIVE",
@@ -578,6 +578,24 @@
     ],
     "filings": [
       {
+        "accession": "0001219888-26-000004",
+        "form": "4",
+        "filing_date": "2026-12-28",
+        "report_date": "2026-12-23",
+        "primary_document": "xslF345X06/wk-form4_1798494426.xml",
+        "description": "FORM 4",
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/xslF345X06/wk-form4_1798494426.xml"
+      },
+      {
+        "accession": "0001197649-26-000017",
+        "form": "4",
+        "filing_date": "2026-12-28",
+        "report_date": "2026-12-22",
+        "primary_document": "xslF345X06/wk-form4_1798494380.xml",
+        "description": "FORM 4",
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/xslF345X06/wk-form4_1798494380.xml"
+      },
+      {
         "accession": "0001696841-26-000022",
         "form": "4",
         "filing_date": "2026-12-16",
@@ -873,27 +891,43 @@
         "primary_document": "xslF345X06/wk-form4_1788387031.xml",
         "description": "FORM 4",
         "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000012/xslF345X06/wk-form4_1788387031.xml"
-      },
-      {
-        "accession": "0001696841-26-000010",
-        "form": "4",
-        "filing_date": "2026-09-02",
-        "report_date": "2026-08-31",
-        "primary_document": "xslF345X06/wk-form4_1788386836.xml",
-        "description": "FORM 4",
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000010/xslF345X06/wk-form4_1788386836.xml"
-      },
-      {
-        "accession": "0001045810-26-000075",
-        "form": "10-Q",
-        "filing_date": "2026-08-26",
-        "report_date": "2026-07-26",
-        "primary_document": "nvda-20260726.htm",
-        "description": "10-Q",
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
       }
     ],
     "insider_transactions": [
+      {
+        "filing_date": "2026-12-28",
+        "transaction_date": "2026-12-23",
+        "accession": "0001219888-26-000004",
+        "owner_name": "HUDSON DAWN E",
+        "owner_title": "Director",
+        "is_director": true,
+        "is_officer": false,
+        "is_ten_percent": false,
+        "transaction_code": "G",
+        "acquired_disposed": "D",
+        "shares": 35000.0,
+        "price_per_share": 0.0,
+        "notional_usd": 0.0,
+        "shares_owned_after": 335098.0,
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/xslF345X06/wk-form4_1798494426.xml"
+      },
+      {
+        "filing_date": "2026-12-28",
+        "transaction_date": "2026-12-22",
+        "accession": "0001197649-26-000017",
+        "owner_name": "HUANG JEN HSUN",
+        "owner_title": "President and CEO",
+        "is_director": true,
+        "is_officer": true,
+        "is_ten_percent": false,
+        "transaction_code": "G",
+        "acquired_disposed": "D",
+        "shares": 933000.0,
+        "price_per_share": 0.0,
+        "notional_usd": 0.0,
+        "shares_owned_after": 500655849.0,
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/xslF345X06/wk-form4_1798494380.xml"
+      },
       {
         "filing_date": "2026-12-16",
         "transaction_date": "2026-12-14",
@@ -1165,40 +1199,6 @@
         "notional_usd": 0.0,
         "shares_owned_after": 250395.0,
         "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000009/xslF345X06/wk-form4_1796940574.xml"
-      },
-      {
-        "filing_date": "2026-12-10",
-        "transaction_date": "2026-12-08",
-        "accession": "0001588670-26-000016",
-        "owner_name": "Kress Colette",
-        "owner_title": "EVP & Chief Financial Officer",
-        "is_director": false,
-        "is_officer": true,
-        "is_ten_percent": false,
-        "transaction_code": "A",
-        "acquired_disposed": "A",
-        "shares": 209946.0,
-        "price_per_share": 0.0,
-        "notional_usd": 0.0,
-        "shares_owned_after": 3037269.0,
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000016/xslF345X06/wk-form4_1796940517.xml"
-      },
-      {
-        "filing_date": "2026-12-09",
-        "transaction_date": "2026-12-07",
-        "accession": "0001818224-26-000008",
-        "owner_name": "Dabiri John",
-        "owner_title": "Director",
-        "is_director": true,
-        "is_officer": false,
-        "is_ten_percent": false,
-        "transaction_code": "S",
-        "acquired_disposed": "D",
-        "shares": 439.0,
-        "price_per_share": 129.72,
-        "notional_usd": 56947.08,
-        "shares_owned_after": 14935.0,
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/xslF345X06/wk-form4_1796852890.xml"
       }
     ]
   }

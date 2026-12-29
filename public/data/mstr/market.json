@@ -2,7 +2,7 @@
   "_meta": {
     "source": "yfinance Equities + Coinbase Spot + FRED US Treasury",
     "source_url": "https://finance.yahoo.com/quote/MSTR",
-    "fetched_at": "2026-12-26T01:33:14Z",
+    "fetched_at": "2026-12-29T03:57:01Z",
     "filing_accession": null,
     "formula_notes": "Daily OHLCV unadjusted; Risk-free rate sourced from FRED DGS3MO CSV.",
     "status": "LIVE",
@@ -12,39 +12,23 @@
   "data": {
     "ticker": "MSTR",
     "quote": {
-      "price": 65.9,
-      "previous_close": 61.3,
-      "change": 4.6,
-      "change_pct": 7.5,
-      "open": 63.86,
-      "day_high": 66.33,
-      "day_low": 62.51,
-      "volume": 34265700,
-      "avg_volume": 25741139,
-      "market_cap": 28708197110.422783,
+      "price": 63.6,
+      "previous_close": 64.98,
+      "change": -1.38,
+      "change_pct": -2.12,
+      "open": 63.01,
+      "day_high": 64.21,
+      "day_low": 62.24,
+      "volume": 26104500,
+      "avg_volume": 25892306,
+      "market_cap": 27706240518.077217,
       "fifty_two_week_high": 197.0,
       "fifty_two_week_low": 51.650001525878906,
       "dividend_yield": 0.0,
       "currency": "USD",
-      "market_state": "CLOSED"
+      "market_state": "POSTPOST"
     },
     "history": [
-      {
-        "time": "2024-12-26",
-        "open": 350.31,
-        "high": 351.8,
-        "low": 340.0,
-        "close": 341.05,
-        "volume": 13249000
-      },
-      {
-        "time": "2024-12-27",
-        "open": 342.3,
-        "high": 342.71,
-        "low": 323.2,
-        "close": 330.0,
-        "volume": 13778500
-      },
       {
         "time": "2024-12-30",
         "open": 319.4,
@@ -4036,18 +4020,18 @@
         "low": 62.51,
         "close": 65.9,
         "volume": 34265700
+      },
+      {
+        "time": "2026-12-28",
+        "open": 63.01,
+        "high": 64.21,
+        "low": 62.24,
+        "close": 63.6,
+        "volume": 26104500
       }
     ],
     "benchmark_symbol": "SPY",
     "benchmark_history": [
-      {
-        "time": "2024-12-26",
-        "close": 601.34
-      },
-      {
-        "time": "2024-12-27",
-        "close": 595.01
-      },
       {
         "time": "2024-12-30",
         "close": 588.22
@@ -6043,6 +6027,10 @@
       {
         "time": "2026-12-24",
         "close": 740.23
+      },
+      {
+        "time": "2026-12-28",
+        "close": 738.58
       }
     ],
     "earnings_history": [
@@ -6081,28 +6069,28 @@
         "label": "Bitcoin Treasury Reserve (851,305 BTC)",
         "asset_type": "crypto",
         "quote_symbol": "BTC-USD",
-        "price": 50015.36,
+        "price": 49092.92,
         "previous_close": null,
         "change_pct": null,
         "source": "Coinbase Public Spot API",
         "source_url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
-        "fetched_at": "2026-12-26T01:33:14Z"
+        "fetched_at": "2026-12-29T03:57:01Z"
       }
     },
     "risk_free_rate": {
       "series_id": "DGS3MO",
       "label": "US Treasury 3M Constant Maturity",
-      "rate_pct": 4.45,
-      "rate_decimal": 0.0445,
-      "observation_date": "2026-12-22",
+      "rate_pct": 4.46,
+      "rate_decimal": 0.0446,
+      "observation_date": "2026-12-24",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO"
     },
     "treasury_10y": {
       "series_id": "DGS10",
       "label": "US Treasury 10Y Constant Maturity",
-      "rate_pct": 5.02,
-      "rate_decimal": 0.0502,
-      "observation_date": "2026-12-22",
+      "rate_pct": 5.04,
+      "rate_decimal": 0.0504,
+      "observation_date": "2026-12-24",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
     }
   }

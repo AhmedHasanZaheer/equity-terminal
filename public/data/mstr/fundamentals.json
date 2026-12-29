@@ -2,7 +2,7 @@
   "_meta": {
     "source": "SEC EDGAR Submissions, XBRL CompanyFacts & Form 4 XML",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050446.json",
-    "fetched_at": "2026-12-26T01:33:14Z",
+    "fetched_at": "2026-12-29T03:57:00Z",
     "filing_accession": "0001050446-26-000060",
     "formula_notes": "Quarterly duration facts filtered to 65-110 day windows; Q4 derived from 10-K annual minus Q1-Q3; Form 4 XML parsed directly from EDGAR archives.",
     "status": "LIVE",
@@ -524,6 +524,15 @@
     ],
     "filings": [
       {
+        "accession": "0001193125-26-509243",
+        "form": "8-K",
+        "filing_date": "2026-12-28",
+        "report_date": "2026-12-28",
+        "primary_document": "mstr-20261228.htm",
+        "description": "8-K",
+        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm"
+      },
+      {
         "accession": "0001193125-26-506821",
         "form": "4",
         "filing_date": "2026-12-22",
@@ -828,15 +837,6 @@
         "primary_document": "mstr-20260914.htm",
         "description": "8-K",
         "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526396093/mstr-20260914.htm"
-      },
-      {
-        "accession": "0001193125-26-389858",
-        "form": "8-K",
-        "filing_date": "2026-09-14",
-        "report_date": "2026-09-14",
-        "primary_document": "mstr-20260914.htm",
-        "description": "8-K",
-        "edgar_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526389858/mstr-20260914.htm"
       }
     ],
     "insider_transactions": [
