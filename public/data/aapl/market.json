@@ -2,7 +2,7 @@
   "_meta": {
     "source": "yfinance Equities + Coinbase Spot + FRED US Treasury",
     "source_url": "https://finance.yahoo.com/quote/AAPL",
-    "fetched_at": "2026-12-30T02:07:06Z",
+    "fetched_at": "2026-12-31T01:52:52Z",
     "filing_accession": null,
     "formula_notes": "Daily OHLCV unadjusted; Risk-free rate sourced from FRED DGS3MO CSV.",
     "status": "LIVE",
@@ -12,31 +12,23 @@
   "data": {
     "ticker": "AAPL",
     "quote": {
-      "price": 343.4,
-      "previous_close": 343.71,
-      "change": -0.31,
-      "change_pct": -0.09,
-      "open": 344.31,
-      "day_high": 345.17,
-      "day_low": 341.63,
-      "volume": 20554218,
-      "avg_volume": 44106535,
-      "market_cap": 4990351298800.0,
+      "price": 339.98,
+      "previous_close": 342.76,
+      "change": -2.78,
+      "change_pct": -0.81,
+      "open": 342.43,
+      "day_high": 343.18,
+      "day_low": 338.12,
+      "volume": 27437720,
+      "avg_volume": 43634033,
+      "market_cap": 4940651236360.0,
       "fifty_two_week_high": 360.8299865722656,
       "fifty_two_week_low": 243.4199981689453,
-      "dividend_yield": 0.003087,
+      "dividend_yield": 0.003118,
       "currency": "USD",
       "market_state": "POSTPOST"
     },
     "history": [
-      {
-        "time": "2024-12-30",
-        "open": 252.23,
-        "high": 253.5,
-        "low": 250.75,
-        "close": 252.2,
-        "volume": 35557500
-      },
       {
         "time": "2024-12-31",
         "open": 252.44,
@@ -4028,14 +4020,18 @@
         "low": 342.7,
         "close": 343.76,
         "volume": 22996200
+      },
+      {
+        "time": "2026-12-29",
+        "open": 344.31,
+        "high": 345.18,
+        "low": 341.63,
+        "close": 343.4,
+        "volume": 20693500
       }
     ],
     "benchmark_symbol": "SPY",
     "benchmark_history": [
-      {
-        "time": "2024-12-30",
-        "close": 588.22
-      },
       {
         "time": "2024-12-31",
         "close": 586.08
@@ -6031,6 +6027,10 @@
       {
         "time": "2026-12-28",
         "close": 738.58
+      },
+      {
+        "time": "2026-12-29",
+        "close": 736.27
       }
     ],
     "earnings_history": [
@@ -6067,17 +6067,17 @@
     "risk_free_rate": {
       "series_id": "DGS3MO",
       "label": "US Treasury 3M Constant Maturity",
-      "rate_pct": 4.5,
-      "rate_decimal": 0.045,
-      "observation_date": "2026-12-28",
+      "rate_pct": 4.47,
+      "rate_decimal": 0.0447,
+      "observation_date": "2026-12-29",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO"
     },
     "treasury_10y": {
       "series_id": "DGS10",
       "label": "US Treasury 10Y Constant Maturity",
-      "rate_pct": 5.04,
-      "rate_decimal": 0.0504,
-      "observation_date": "2026-12-28",
+      "rate_pct": 5.07,
+      "rate_decimal": 0.0507,
+      "observation_date": "2026-12-29",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
     }
   }
