@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSTR&region=US&lang=en-US",
-    "fetched_at": "2026-12-31T01:53:19Z",
+    "fetched_at": "2027-01-01T02:02:50Z",
     "filing_accession": "0001193125-26-509243",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,7 +11,106 @@
   },
   "data": [
     {
-      "id": "rss-0-67280",
+      "id": "rss-0-9548",
+      "published_at": "2027-01-01T01:25:52Z",
+      "title": "MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-37446",
+      "published_at": "2026-12-31T16:46:28Z",
+      "title": "Strategy Expands Position in Snowflake (SNOW) as High-Upside Enterprise AI Beneficiary",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/ai/articles/strategy-expands-position-snowflake-snow-164628157.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-64003",
+      "published_at": "2026-12-31T16:36:42Z",
+      "title": "A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/a-judge-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-thats-a-setback-for-coinbase?ref=yahoofinance&tlnk=yf-261231-682qcxrf&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-84708",
+      "published_at": "2026-12-31T16:30:52Z",
+      "title": "Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/ai/articles/strategy-increased-nvidia-corp-nvda-163052555.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-92940",
+      "published_at": "2026-12-31T16:30:04Z",
+      "title": "Strategy's Real Risk: Even 1.5x Bitcoin Swings Since 2024",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.trefis.com/stock/mstr/articles/640866/strategy-s-real-risk-even-1-5x-bitcoin-swings-since-2024/2026-12-31?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-13-96566",
+      "published_at": "2026-12-31T16:24:32Z",
+      "title": "Bitcoin gets some year-end relief after a historically brutal 2026",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-gets-some-year-end-relief-after-a-historically-brutal-2026-162432554.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-42319",
+      "published_at": "2026-12-31T16:20:17Z",
+      "title": "Strategy Soars 5% as Bitcoin Tops $51,000 After US Agencies Say Encryption Assessment “Has Not Changed”",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/strategy-soars-5-as-bitcoin-tops-51000-after-us-agencies-say-encryption-assessment-has-not-changed?ref=yahoofinance&tlnk=yf-261231-pg73vq44&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-60938",
+      "published_at": "2026-12-31T15:30:00Z",
+      "title": "How MicroStrategy, BlackRock and Tesla handled Bitcoin crash in 2026",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.thestreet.com/crypto/markets/how-microstrategy-blackrock-and-tesla-handled-bitcoin-crash-in-2026?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-42941",
+      "published_at": "2026-12-31T14:38:10Z",
+      "title": "Strategy and Robinhood Markets Are Down 40%+ From Their Highs: Which Is the Better Buy?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/strategy-and-robinhood-markets-are-down-40-from-their-highs-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-fj6hw53r&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-7-61412",
+      "published_at": "2026-12-31T12:22:00Z",
+      "title": "Strategy vs. Riot Platforms: Which Bitcoin Stock Has the Edge in 2027?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-vs-riot-platforms-bitcoin-122200947.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-8-7144",
+      "published_at": "2026-12-30T22:15:00Z",
+      "title": "Why Strategy’s Stretch Stock Could Be ‘Borderline Worse Than Debt’",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://unchainedcrypto.com/why-strategys-stretch-stock-could-be-borderline-worse-than-debt/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-9-59788",
       "published_at": "2026-12-30T19:42:00Z",
       "title": "Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?",
       "tag": "Earnings",
@@ -20,7 +119,7 @@
       "summary": null
     },
     {
-      "id": "rss-16-92372",
+      "id": "rss-17-78443",
       "published_at": "2026-12-30T18:23:45Z",
       "title": "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'",
       "tag": "News",
@@ -29,7 +128,7 @@
       "summary": null
     },
     {
-      "id": "rss-11-1337",
+      "id": "rss-14-31075",
       "published_at": "2026-12-30T18:05:50Z",
       "title": "Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms.",
       "tag": "News",
@@ -38,7 +137,7 @@
       "summary": null
     },
     {
-      "id": "rss-1-94881",
+      "id": "rss-10-14039",
       "published_at": "2026-12-30T16:40:41Z",
       "title": "Strategy Is Down 21% in a Month. What Will It Take to Get MSTR Stock Back to $80?",
       "tag": "News",
@@ -47,7 +146,7 @@
       "summary": null
     },
     {
-      "id": "rss-12-21571",
+      "id": "rss-15-53161",
       "published_at": "2026-12-30T15:25:26Z",
       "title": "Bitmine Is Down 63% From Its January High. What Will It Take to Get Back to $34?",
       "tag": "News",
@@ -56,7 +155,7 @@
       "summary": null
     },
     {
-      "id": "rss-2-42638",
+      "id": "rss-11-31612",
       "published_at": "2026-12-30T10:35:11Z",
       "title": "How to Play MicroStrategy Stock as Shares Plunge 15% Over the Past Month",
       "tag": "News",
@@ -65,7 +164,7 @@
       "summary": null
     },
     {
-      "id": "rss-17-19438",
+      "id": "rss-18-63599",
       "published_at": "2026-12-29T22:16:52Z",
       "title": "Tony G Corp. (CSE: TONY) Announces Significant Digital Asset and Equity Acquisitions",
       "tag": "News",
@@ -74,84 +173,12 @@
       "summary": null
     },
     {
-      "id": "rss-3-57625",
+      "id": "rss-12-9721",
       "published_at": "2026-12-29T21:50:04Z",
       "title": "Why Strategy (MSTR) Dipped More Than Broader Market Today",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://finance.yahoo.com/markets/stocks/articles/why-strategy-mstr-dipped-more-215004767.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-18-77625",
-      "published_at": "2026-12-29T19:56:49Z",
-      "title": "Coinbase's Estimated $86 Million Theft Is A Small Bill",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.trefis.com/stock/coin/articles/639754/coinbase-s-estimated-86-million-theft-is-a-small-bill/2026-12-29?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-4-80078",
-      "published_at": "2026-12-29T19:32:41Z",
-      "title": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/29/saylors-strategy-spent-10-times-more-buying-back-preferred-stock-than-buying-bitcoin/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-45551",
-      "published_at": "2026-12-29T18:03:53Z",
-      "title": "Bitcoin's 45% crash may be masking an even bigger threat to crypto",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/crypto/article/bitcoins-45-crash-may-be-masking-an-even-bigger-threat-to-crypto-180353214.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-5-60660",
-      "published_at": "2026-12-29T14:06:39Z",
-      "title": "Strategy (MSTR) Stock Is Under Pressure From New US China Chip Curbs",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-stock-under-pressure-140639372.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-6-39533",
-      "published_at": "2026-12-29T14:02:09Z",
-      "title": "Strategy’s CEO Says STRC “Can Absolutely Be a Multi-Trillion-Dollar Product.” Common Holders Foot the Dividend Bill",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/strategys-ceo-says-strc-can-absolutely-be-a-multi-trillion-dollar-product-common-holders-foot-the-dividend-bill?ref=yahoofinance&tlnk=yf-261229-m5rhqj4g&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-18753",
-      "published_at": "2026-12-29T12:46:56Z",
-      "title": "Quantum Means “a Weakening of Elliptic Curve Cryptography,” Not a Break. Coinbase Still Has Time to Upgrade",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/quantum-means-a-weakening-of-elliptic-curve-cryptography-not-a-break-coinbase-still-has-time-to-upgrade?ref=yahoofinance&tlnk=yf-261229-95xf28hh&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-7-18920",
-      "published_at": "2026-12-29T10:18:43Z",
-      "title": "Strategy Should “Admit Its Business Model Failed,” per Peter Schiff. Adam Back Says Buy More Bitcoin. Who’s Right?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/strategy-should-admit-its-business-model-failed-per-peter-schiff-adam-back-says-buy-more-bitcoin-whos-right?ref=yahoofinance&tlnk=yf-261229-36332grr&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-19-29675",
-      "published_at": "2026-12-28T22:16:55Z",
-      "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?.tsrc=rss",
       "summary": null
     },
     {
@@ -162,42 +189,6 @@
       "source": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm",
       "summary": "Report date: 2026-12-28"
-    },
-    {
-      "id": "rss-8-25792",
-      "published_at": "2026-12-28T19:51:53Z",
-      "title": "Peter Schiff Sees a Disaster Brewing at MicroStrategy After Latest Bitcoin Move",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://beincrypto.com/peter-schiff-microstrategy-strc-bitcoin-warning/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-9-58504",
-      "published_at": "2026-12-28T19:19:00Z",
-      "title": "Strategy Pauses Bitcoin Buying to Fund $243 Million STRC Buyback, Strive Adds 94 BTC",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.cryptoprowl.com/releases/strategy-pauses-bitcoin-buying-to-fund-243-million-strc-buyback-strive-adds-94-btc-8547?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-10-51384",
-      "published_at": "2026-12-28T17:33:39Z",
-      "title": "Strategy Falls 4% as Bitcoin Slides Below $50K: Schiff Says Saylor “Forced Shareholders to Sell Their Bitcoin”",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/strategy-falls-4-as-bitcoin-slides-below-50k-schiff-says-saylor-forced-shareholders-to-sell-their-bitcoin?ref=yahoofinance&tlnk=yf-261228-xqfhv892&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-15-54371",
-      "published_at": "2026-12-28T16:58:21Z",
-      "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html?.tsrc=rss",
-      "summary": null
     },
     {
       "id": "sec-0001193125-26-506821",
