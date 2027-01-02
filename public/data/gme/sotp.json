@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Derived SOTP Engine (SEC XBRL + Live Market Quotes)",
     "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326380.json",
-    "fetched_at": "2027-01-01T02:02:11Z",
+    "fetched_at": "2027-01-02T02:09:52Z",
     "filing_accession": "0001326380-26-000075",
     "formula_notes": "SOTP Floor = (Cash + Marketable Sec + Live MTM Assets + OpCo EV - Debt) / Shares Outstanding.",
     "status": "LIVE",
@@ -26,22 +26,22 @@
     "opco_default_multiple": 6.0,
     "opco_min_multiple": 0.0,
     "opco_max_multiple": 15.0,
-    "gross_assets_mtm_usd": 12825024200.35,
+    "gross_assets_mtm_usd": 12816279896.95,
     "gross_assets_carrying_usd": 14019900000.0,
     "total_debt_par_usd": 4200000000.0,
     "total_debt_adjusted_par_usd": 2800000000.0,
     "total_debt_carrying_usd": 4167800000.0,
     "total_debt_adjusted_usd": 2778200000.0,
-    "net_equity_mtm_usd": 10025024200.35,
+    "net_equity_mtm_usd": 10016279896.95,
     "net_equity_carrying_usd": 11241700000.0,
-    "sotp_floor_mtm": 19.86,
+    "sotp_floor_mtm": 19.84,
     "sotp_floor_carrying": 22.27,
-    "sotp_floor_post_exchange": 19.86,
-    "sotp_floor_pro_forma_par": 19.86,
-    "sotp_floor_pro_forma_carrying": 19.9,
-    "sotp_floor_reported_par": 17.79,
-    "sotp_floor_if_converted": 19.86,
-    "margin_of_safety_pct": -4.9,
+    "sotp_floor_post_exchange": 19.84,
+    "sotp_floor_pro_forma_par": 19.84,
+    "sotp_floor_pro_forma_carrying": 19.88,
+    "sotp_floor_reported_par": 17.78,
+    "sotp_floor_if_converted": 19.84,
+    "margin_of_safety_pct": -4.99,
     "components": [
       {
         "id": "cash",
@@ -97,10 +97,10 @@
         "category": "crypto",
         "units": 4710.0,
         "unit_label": "BTC",
-        "live_price": 49102.57,
-        "mtm_value_usd": 231273104.7,
+        "live_price": 47246.03,
+        "mtm_value_usd": 222528801.3,
         "carrying_value_usd": 294100000.0,
-        "mtm_per_share": 0.4581,
+        "mtm_per_share": 0.4408,
         "carrying_per_share": 0.5825,
         "xbrl_tag": null,
         "filing_accession": "0001326380-26-000055",
@@ -215,7 +215,7 @@
       {
         "source": "Bitcoin Treasury Reserve (4,710 BTC)",
         "target": "Gross SOTP Enterprise Value",
-        "value": 231.3
+        "value": 222.5
       },
       {
         "source": "Core Retail & Collectibles OpCo",
@@ -230,7 +230,7 @@
       {
         "source": "Gross SOTP Enterprise Value",
         "target": "Implied SOTP Equity Floor",
-        "value": 10025.0
+        "value": 10016.3
       }
     ],
     "sensitivity_grid": {
@@ -244,47 +244,47 @@
         119.44
       ],
       "col_values": [
-        36826.93,
-        42964.75,
-        49102.57,
-        55240.39,
-        61378.21
+        35434.52,
+        41340.28,
+        47246.03,
+        53151.78,
+        59057.54
       ],
       "matrix": [
         [
-          17.69,
-          17.75,
-          17.8,
-          17.86,
-          17.92
+          17.68,
+          17.73,
+          17.79,
+          17.84,
+          17.9
         ],
         [
-          18.72,
-          18.77,
-          18.83,
-          18.89,
-          18.94
+          18.7,
+          18.76,
+          18.81,
+          18.87,
+          18.92
         ],
         [
-          19.74,
-          19.8,
-          19.86,
-          19.91,
-          19.97
+          19.73,
+          19.78,
+          19.84,
+          19.89,
+          19.95
         ],
         [
-          20.77,
-          20.82,
-          20.88,
-          20.94,
-          21.0
+          20.75,
+          20.81,
+          20.86,
+          20.92,
+          20.98
         ],
         [
-          21.79,
-          21.85,
-          21.91,
-          21.97,
-          22.02
+          21.78,
+          21.84,
+          21.89,
+          21.95,
+          22.0
         ]
       ]
     },
@@ -310,7 +310,7 @@
       {
         "id": "cash_investments_pct_mcap",
         "label": "Gross Cash & Investments / Market Cap",
-        "value": 87.37,
+        "value": 87.29,
         "benchmark_range": "10% - 25% (Retail Peer Median)",
         "naics_reference": "Holding-Co / Treasury Coverage",
         "format": "percent",
@@ -319,7 +319,7 @@
       {
         "id": "net_floor_coverage",
         "label": "SOTP Floor / Spot Price",
-        "value": 95.1,
+        "value": 95.01,
         "benchmark_range": "75% - 105% Downside Floor",
         "naics_reference": "Balance Sheet Support",
         "format": "percent",

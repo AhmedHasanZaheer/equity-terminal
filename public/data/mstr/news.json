@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSTR&region=US&lang=en-US",
-    "fetched_at": "2027-01-01T02:02:50Z",
+    "fetched_at": "2027-01-02T02:10:33Z",
     "filing_accession": "0001193125-26-509243",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,7 +11,43 @@
   },
   "data": [
     {
-      "id": "rss-0-9548",
+      "id": "rss-0-66190",
+      "published_at": "2027-01-01T17:08:23Z",
+      "title": "Is Strategy (MSTR) A Bargain After Bitcoin’s 45% Slide?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bargain-bitcoin-45-170823895.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-41338",
+      "published_at": "2027-01-01T15:09:18Z",
+      "title": "‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2027/01/01/i-buy-bitcoin-on-every-floor-says-michael-saylor-strategy-stock-plunged-58-in-2026-as-bitcoins-slide-weighed-on-mstr/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-26602",
+      "published_at": "2027-01-01T14:21:17Z",
+      "title": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/opinion-bitcoin-wont-ever-hit-an-all-time-high-again-per-jason-calacanis-strategy-holders-have-the-most-at-stake?ref=yahoofinance&tlnk=yf-270101-fcjpv297&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-14-82710",
+      "published_at": "2027-01-01T13:00:00Z",
+      "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-54533",
       "published_at": "2027-01-01T01:25:52Z",
       "title": "MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
       "tag": "News",
@@ -20,7 +56,7 @@
       "summary": null
     },
     {
-      "id": "rss-1-37446",
+      "id": "rss-4-28132",
       "published_at": "2026-12-31T16:46:28Z",
       "title": "Strategy Expands Position in Snowflake (SNOW) as High-Upside Enterprise AI Beneficiary",
       "tag": "News",
@@ -29,7 +65,7 @@
       "summary": null
     },
     {
-      "id": "rss-16-64003",
+      "id": "rss-17-54081",
       "published_at": "2026-12-31T16:36:42Z",
       "title": "A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase",
       "tag": "News",
@@ -38,7 +74,7 @@
       "summary": null
     },
     {
-      "id": "rss-2-84708",
+      "id": "rss-5-86897",
       "published_at": "2026-12-31T16:30:52Z",
       "title": "Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands",
       "tag": "News",
@@ -47,7 +83,7 @@
       "summary": null
     },
     {
-      "id": "rss-3-92940",
+      "id": "rss-6-86975",
       "published_at": "2026-12-31T16:30:04Z",
       "title": "Strategy's Real Risk: Even 1.5x Bitcoin Swings Since 2024",
       "tag": "News",
@@ -56,7 +92,7 @@
       "summary": null
     },
     {
-      "id": "rss-13-96566",
+      "id": "rss-15-60062",
       "published_at": "2026-12-31T16:24:32Z",
       "title": "Bitcoin gets some year-end relief after a historically brutal 2026",
       "tag": "News",
@@ -65,7 +101,7 @@
       "summary": null
     },
     {
-      "id": "rss-4-42319",
+      "id": "rss-7-93512",
       "published_at": "2026-12-31T16:20:17Z",
       "title": "Strategy Soars 5% as Bitcoin Tops $51,000 After US Agencies Say Encryption Assessment “Has Not Changed”",
       "tag": "News",
@@ -74,7 +110,7 @@
       "summary": null
     },
     {
-      "id": "rss-5-60938",
+      "id": "rss-8-95146",
       "published_at": "2026-12-31T15:30:00Z",
       "title": "How MicroStrategy, BlackRock and Tesla handled Bitcoin crash in 2026",
       "tag": "News",
@@ -83,7 +119,7 @@
       "summary": null
     },
     {
-      "id": "rss-6-42941",
+      "id": "rss-9-24597",
       "published_at": "2026-12-31T14:38:10Z",
       "title": "Strategy and Robinhood Markets Are Down 40%+ From Their Highs: Which Is the Better Buy?",
       "tag": "News",
@@ -92,7 +128,7 @@
       "summary": null
     },
     {
-      "id": "rss-7-61412",
+      "id": "rss-10-63815",
       "published_at": "2026-12-31T12:22:00Z",
       "title": "Strategy vs. Riot Platforms: Which Bitcoin Stock Has the Edge in 2027?",
       "tag": "News",
@@ -101,7 +137,7 @@
       "summary": null
     },
     {
-      "id": "rss-8-7144",
+      "id": "rss-11-98318",
       "published_at": "2026-12-30T22:15:00Z",
       "title": "Why Strategy’s Stretch Stock Could Be ‘Borderline Worse Than Debt’",
       "tag": "News",
@@ -110,7 +146,7 @@
       "summary": null
     },
     {
-      "id": "rss-9-59788",
+      "id": "rss-12-20727",
       "published_at": "2026-12-30T19:42:00Z",
       "title": "Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?",
       "tag": "Earnings",
@@ -119,7 +155,7 @@
       "summary": null
     },
     {
-      "id": "rss-17-78443",
+      "id": "rss-18-15197",
       "published_at": "2026-12-30T18:23:45Z",
       "title": "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'",
       "tag": "News",
@@ -128,7 +164,7 @@
       "summary": null
     },
     {
-      "id": "rss-14-31075",
+      "id": "rss-16-80681",
       "published_at": "2026-12-30T18:05:50Z",
       "title": "Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms.",
       "tag": "News",
@@ -137,48 +173,12 @@
       "summary": null
     },
     {
-      "id": "rss-10-14039",
+      "id": "rss-13-96430",
       "published_at": "2026-12-30T16:40:41Z",
       "title": "Strategy Is Down 21% in a Month. What Will It Take to Get MSTR Stock Back to $80?",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://www.tikr.com/blog/strategy-is-down-23-in-a-month-what-will-it-take-to-get-mstr-stock-back-to-80?ref=yahoofinance&tlnk=yf-261230-6365wj92&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-15-53161",
-      "published_at": "2026-12-30T15:25:26Z",
-      "title": "Bitmine Is Down 63% From Its January High. What Will It Take to Get Back to $34?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/bitmine-is-down-63-from-its-january-high-what-will-it-take-to-get-back-to-34?ref=yahoofinance&tlnk=yf-261230-693946hm&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-11-31612",
-      "published_at": "2026-12-30T10:35:11Z",
-      "title": "How to Play MicroStrategy Stock as Shares Plunge 15% Over the Past Month",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.barchart.com/story/news/9476126/how-to-play-microstrategy-stock-as-shares-plunge-15-over-the-past-month?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-18-63599",
-      "published_at": "2026-12-29T22:16:52Z",
-      "title": "Tony G Corp. (CSE: TONY) Announces Significant Digital Asset and Equity Acquisitions",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://canadianmarkets.news/tony-g-corp-cse-tony-announces-significant-digital-asset-and-equity-acquisitions/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-12-9721",
-      "published_at": "2026-12-29T21:50:04Z",
-      "title": "Why Strategy (MSTR) Dipped More Than Broader Market Today",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-strategy-mstr-dipped-more-215004767.html?.tsrc=rss",
       "summary": null
     },
     {

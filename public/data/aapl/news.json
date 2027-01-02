@@ -2,7 +2,7 @@
   "_meta": {
     "source": "Yahoo Finance RSS + SEC EDGAR Filings",
     "source_url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AAPL&region=US&lang=en-US",
-    "fetched_at": "2027-01-01T02:02:36Z",
+    "fetched_at": "2027-01-02T02:10:18Z",
     "filing_accession": "0001140361-26-049908",
     "formula_notes": "Merged chronologically from free Yahoo/Google News RSS + SEC EDGAR 10-K/10-Q/8-K/Form 4 filings.",
     "status": "LIVE",
@@ -11,183 +11,183 @@
   },
   "data": [
     {
-      "id": "rss-12-4825",
+      "id": "rss-9-54779",
+      "published_at": "2027-01-02T00:19:24Z",
+      "title": "Corning Will “Triple Production” at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/corning-will-triple-production-at-harrodsburg-and-grow-its-workforce-50-says-its-ceo?ref=yahoofinance&tlnk=yf-270101-98m939jh&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-0-5440",
+      "published_at": "2027-01-01T21:06:45Z",
+      "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-210645981.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-10-42831",
+      "published_at": "2027-01-01T19:15:01Z",
+      "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-1-12133",
+      "published_at": "2027-01-01T18:00:00Z",
+      "title": "How Much Risk is AI Market Concentration Posing?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-2-68821",
+      "published_at": "2027-01-01T17:45:43Z",
+      "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2027/01/01/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two-billion-devices-im-still-buying/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-3-10949",
+      "published_at": "2027-01-01T17:29:44Z",
+      "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.barchart.com/story/news/9506594/apple-stock-is-treading-water-but-this-aapl-play-has-made-serious-money?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-11-58538",
+      "published_at": "2027-01-01T16:07:44Z",
+      "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
+      "tag": "Earnings",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-4-21968",
+      "published_at": "2027-01-01T15:12:44Z",
+      "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-12-33967",
+      "published_at": "2027-01-01T14:22:47Z",
+      "title": "A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://247wallst.com/investing/2027/01/01/a-congressman-on-the-panel-investigating-nvidia-just-sold-nvidia-stock/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-14-62102",
+      "published_at": "2027-01-01T13:31:45Z",
+      "title": "$100,000 In Micron Became $811,000. Hold A Third Year?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.trefis.com/stock/mu/articles/638192/100-000-in-micron-became-811-000-hold-a-third-year/2027-01-01?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-15-70480",
+      "published_at": "2027-01-01T13:25:19Z",
+      "title": "Stocks Rose Four Years Running. Should You Sell Some?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.trefis.com/stock/spy/articles/640966/stocks-rose-four-years-running-should-you-sell-some/2027-01-01?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-16-82955",
+      "published_at": "2027-01-01T13:20:33Z",
+      "title": "Death Cross: Should You Sell Your Stocks?",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.trefis.com/stock/spy/articles/640963/death-cross-should-you-sell-your-stocks/2027-01-01?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-5-79867",
+      "published_at": "2027-01-01T12:51:01Z",
+      "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-17-49651",
+      "published_at": "2027-01-01T12:40:31Z",
+      "title": "Living On AOM? One Fall Took $200,000 Off $1M",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.trefis.com/stock/aom/articles/640860/living-on-aom-one-fall-took-200-000-off-1-million/2026-12-31?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-18-78327",
+      "published_at": "2027-01-01T12:37:49Z",
+      "title": "Cloud AI Today - NexusTek Gains Recognition in Secure AI Productivity",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-nexustek-gains-123749552.html?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-6-46033",
+      "published_at": "2027-01-01T10:51:46Z",
+      "title": "Apple Reportedly Agreed to Samsung’s 30% Phone DRAM Hike Despite a Record $14.5 Billion Inventory. Micron’s Phone Memory Pricing Holds",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/apple-reportedly-agreed-to-samsungs-30-phone-dram-hike-despite-a-record-14-5-billion-inventory-microns-phone-memory-pricing-holds?ref=yahoofinance&tlnk=yf-270101-rvrxxx7w&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-7-69652",
+      "published_at": "2027-01-01T10:05:10Z",
+      "title": "“20% of the World” Will Access AI Through an Apple Device, per Dan Ives. That’s Great News for Apple’s Services",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.tikr.com/blog/20-of-the-world-will-access-ai-through-an-apple-device-per-dan-ives-thats-great-news-for-apples-services?ref=yahoofinance&tlnk=yf-270101-288pp85m&.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-13-92100",
+      "published_at": "2027-01-01T08:35:01Z",
+      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-8-59449",
+      "published_at": "2027-01-01T06:42:02Z",
+      "title": "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock",
+      "tag": "News",
+      "source": "Yahoo Finance RSS",
+      "url": "https://www.fool.com/investing/2027/01/01/my-top-5-stocks-to-buy-for-2027-include-only-1-tech-stock/?.tsrc=rss",
+      "summary": null
+    },
+    {
+      "id": "rss-19-22270",
       "published_at": "2027-01-01T00:11:11Z",
       "title": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
       "tag": "News",
       "source": "Yahoo Finance RSS",
       "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-13-3154",
-      "published_at": "2026-12-31T22:36:02Z",
-      "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-2-67202",
-      "published_at": "2026-12-31T20:47:00Z",
-      "title": "Apple’s $249 AirPods may be causing an unexpected iPhone problem",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.thestreet.com/investing/apple-airpods-pro3-may-cause-unexpected-iphone-storage-problem?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-14-36685",
-      "published_at": "2026-12-31T20:00:52Z",
-      "title": "How the Mag 7 became the Lag 7 in 2026",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-8-19677",
-      "published_at": "2026-12-31T19:30:08Z",
-      "title": "Congresswoman Bought and Sold Millions in Stocks Since 2019 and She’s Only Just Now Sharing What She Traded",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/congresswoman-bought-sold-millions-stocks-193008474.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-3-87492",
-      "published_at": "2026-12-31T19:27:18Z",
-      "title": "Apple Is Paying Up for Memory Chips. Here’s Why Its Services Business Matters More Than Ever.",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.barchart.com/story/news/9497884/apple-is-paying-up-for-memory-chips-heres-why-its-services-business-matters-more-than-ever?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-15-8160",
-      "published_at": "2026-12-31T18:32:02Z",
-      "title": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/31/berkshire-is-beating-the-sp-500-by-23-points-since-september/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-4-42532",
-      "published_at": "2026-12-31T17:07:21Z",
-      "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/apple-will-reportedly-pay-samsung-about-30-more-for-phone-dram-so-much-for-cheap-chinese-memory-rescuing-apple?ref=yahoofinance&tlnk=yf-261231-m44pfm6w&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-16-66224",
-      "published_at": "2026-12-31T16:40:09Z",
-      "title": "Snap Stock's Real Test Is Its February Ad Sales",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.trefis.com/stock/snap/articles/640804/snap-stock-s-real-test-is-its-february-ad-sales/2026-12-31?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-5-47319",
-      "published_at": "2026-12-31T16:30:04Z",
-      "title": "Apple Near Its High: Too Late To Buy?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.trefis.com/stock/aapl/articles/640891/apple-stock-is-near-its-high-too-late-to-buy/2026-12-31?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-0-32024",
-      "published_at": "2026-12-31T15:55:36Z",
-      "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-17-24621",
-      "published_at": "2026-12-31T15:47:35Z",
-      "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/31/inflation-protected-treasuries-now-yield-more-than-ibm-and-qualcomm-before-inflation-is-even-factored-in/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-18-36672",
-      "published_at": "2026-12-31T15:33:27Z",
-      "title": "This Technology Stock Could Have More Upside Than Wall Street Currently Expects",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/31/this-technology-stock-could-have-more-upside-than-wall-street-currently-expects/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-9-32254",
-      "published_at": "2026-12-31T15:33:01Z",
-      "title": "Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/31/qualcomm-vs-western-digital-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-10-52359",
-      "published_at": "2026-12-31T15:00:47Z",
-      "title": "Verizon hiking prices on 11 cellphone plans starting next week — some families could pay $240 more a year",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://nypost.com/2026/12/31/business/verizon-hiking-prices-on-11-cellphone-plans-starting-next-week-some-families-could-pay-240-more-a-year/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-19-11082",
-      "published_at": "2026-12-31T14:55:56Z",
-      "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/31/nvidia-is-down-27-in-2026-as-the-megaspeed-chip-probe-hangs-over-the-stock-what-will-it-take-to-get-nvda-stock-back-to-175/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-11-92993",
-      "published_at": "2026-12-31T14:51:06Z",
-      "title": "George Soros and 6 Other Big Funds Bought IREN Last Quarter. Stanley Druckenmiller and 9 Others Sold. Who’s Right?",
-      "tag": "Earnings",
-      "source": "Yahoo Finance RSS",
-      "url": "https://www.tikr.com/blog/george-soros-and-6-other-big-funds-bought-iren-last-quarter-stanley-druckenmiller-and-9-others-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-4rj628c7&.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-6-71660",
-      "published_at": "2026-12-31T14:47:31Z",
-      "title": "Jim Cramer Says Apple’s 2016 Selloff Shows the Danger of Confusing a Falling Stock With a Failing Business",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/2026/12/31/jim-cramer-says-apples-2016-selloff-shows-the-danger-of-confusing-a-falling-stock-with-a-failing-business/?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-1-2763",
-      "published_at": "2026-12-31T14:00:00Z",
-      "title": "What Apple needs to do — and not just say — about AI in 2027",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html?.tsrc=rss",
-      "summary": null
-    },
-    {
-      "id": "rss-7-4401",
-      "published_at": "2026-12-31T13:53:22Z",
-      "title": "These 2 ETFs Offer Very Different Ways to Play Apple in 2027",
-      "tag": "News",
-      "source": "Yahoo Finance RSS",
-      "url": "https://247wallst.com/investing/etf/2026/12/31/these-2-etfs-offer-very-different-ways-to-play-apple-in-2027/?.tsrc=rss",
       "summary": null
     },
     {

@@ -2,7 +2,7 @@
   "_meta": {
     "source": "yfinance Equities + Coinbase Spot + FRED US Treasury",
     "source_url": "https://finance.yahoo.com/quote/GME",
-    "fetched_at": "2027-01-01T02:02:10Z",
+    "fetched_at": "2027-01-02T02:09:51Z",
     "filing_accession": null,
     "formula_notes": "Daily OHLCV unadjusted; Risk-free rate sourced from FRED DGS3MO CSV.",
     "status": "LIVE",
@@ -16,17 +16,17 @@
       "previous_close": 20.87,
       "change": 0.01,
       "change_pct": 0.05,
-      "open": 20.885,
-      "day_high": 21.03,
+      "open": 20.89,
+      "day_high": 21.04,
       "day_low": 20.8,
-      "volume": 3230892,
-      "avg_volume": 8715053,
-      "market_cap": 10542001785.84,
+      "volume": 3244900,
+      "avg_volume": 8596903,
+      "market_cap": 10542001362.123526,
       "fifty_two_week_high": 28.299999237060547,
       "fifty_two_week_low": 17.790000915527344,
       "dividend_yield": 0.0,
       "currency": "USD",
-      "market_state": "POSTPOST"
+      "market_state": "CLOSED"
     },
     "history": [
       {
@@ -4028,6 +4028,14 @@
         "low": 20.66,
         "close": 20.91,
         "volume": 4149100
+      },
+      {
+        "time": "2026-12-31",
+        "open": 20.89,
+        "high": 21.04,
+        "low": 20.8,
+        "close": 20.88,
+        "volume": 3244900
       }
     ],
     "benchmark_symbol": "SPY",
@@ -6031,6 +6039,10 @@
       {
         "time": "2026-12-30",
         "close": 729.61
+      },
+      {
+        "time": "2026-12-31",
+        "close": 723.41
       }
     ],
     "earnings_history": [
@@ -6067,19 +6079,19 @@
         "change_pct": 0.24,
         "source": "yfinance Equity Quote",
         "source_url": "https://finance.yahoo.com/quote/EBAY",
-        "fetched_at": "2027-01-01T02:02:10Z"
+        "fetched_at": "2027-01-02T02:09:51Z"
       },
       "btc_treasury": {
         "id": "btc_treasury",
         "label": "Bitcoin Treasury Reserve (4,710 BTC)",
         "asset_type": "crypto",
         "quote_symbol": "BTC-USD",
-        "price": 49102.57,
+        "price": 47246.03,
         "previous_close": null,
         "change_pct": null,
         "source": "Coinbase Public Spot API",
         "source_url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
-        "fetched_at": "2027-01-01T02:02:10Z"
+        "fetched_at": "2027-01-02T02:09:51Z"
       }
     },
     "risk_free_rate": {

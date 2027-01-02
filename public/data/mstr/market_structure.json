@@ -2,7 +2,7 @@
   "_meta": {
     "source": "FINRA RegSHO + FINRA Weekly ATS + SEC FTD + OCC FLEX + 13F Holders",
     "source_url": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-    "fetched_at": "2027-01-01T02:02:49Z",
+    "fetched_at": "2027-01-02T02:10:33Z",
     "filing_accession": null,
     "formula_notes": null,
     "status": "LIVE",
@@ -15,7 +15,7 @@
       "_meta": {
         "source": "FINRA RegSHO Daily Short Sale Volume (CNMS)",
         "source_url": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261231.txt",
-        "fetched_at": "2027-01-01T02:02:47Z",
+        "fetched_at": "2027-01-02T02:10:30Z",
         "filing_accession": null,
         "formula_notes": "Short % = ShortVolume / TotalVolume * 100 across FINRA Consolidated NMS TRF/ADF reports.",
         "status": "LIVE",
@@ -269,7 +269,7 @@
       "_meta": {
         "source": "FINRA OTC Transparency Weekly ATS Summary",
         "source_url": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-        "fetched_at": "2027-01-01T02:02:47Z",
+        "fetched_at": "2027-01-02T02:10:30Z",
         "filing_accession": null,
         "formula_notes": "ATS_W_SMBL aggregate weekly volume plus ATS_W_SMBL_FIRM MPID venue breakdown for week starting 2026-12-07.",
         "status": "LIVE",
@@ -673,7 +673,7 @@
       "_meta": {
         "source": "SEC CNS Fails-to-Deliver Data",
         "source_url": "https://www.sec.gov/files/data/fails-deliver-data/cnsfails202612a.zip",
-        "fetched_at": "2027-01-01T02:02:48Z",
+        "fetched_at": "2027-01-02T02:10:31Z",
         "filing_accession": null,
         "formula_notes": "Notional USD = Quantity (Fails) × Settlement Price from SEC half-month CNS ZIP archives.",
         "status": "LIVE",
@@ -975,7 +975,7 @@
       "_meta": {
         "source": "OCC Daily Equity FLEX Open Interest Report",
         "source_url": "https://marketdata.theocc.com/flex-reports?reportType=OI&optionType=E&reportDate=20261231",
-        "fetched_at": "2027-01-01T02:02:49Z",
+        "fetched_at": "2027-01-02T02:10:33Z",
         "filing_accession": null,
         "formula_notes": "Notional OI USD = Open Interest × OCC Mark Price × 100. Paired C+P contracts with matching expiry, strike & OI are flagged as synthetic combo blocks.",
         "status": "LIVE",
@@ -1471,7 +1471,7 @@
       "_meta": {
         "source": "FINRA / Exchange Bi-Monthly Short Interest (via yfinance)",
         "source_url": "https://finance.yahoo.com/quote/MSTR",
-        "fetched_at": "2027-01-01T02:02:49Z",
+        "fetched_at": "2027-01-02T02:10:33Z",
         "filing_accession": null,
         "formula_notes": "Short % of Float = Shares Short / Public Float; Days to Cover = Shares Short / Avg Volume.",
         "status": "LIVE",
@@ -1490,7 +1490,7 @@
       "_meta": {
         "source": "SEC Form 13F Institutional & Mutual Fund Holdings (via yfinance)",
         "source_url": "https://finance.yahoo.com/quote/MSTR/holders",
-        "fetched_at": "2027-01-01T02:02:49Z",
+        "fetched_at": "2027-01-02T02:10:33Z",
         "filing_accession": null,
         "formula_notes": "Top 15 13F institutions and top 15 mutual funds kept strictly separate to prevent parent/fund double counting.",
         "status": "LIVE",
